@@ -322,62 +322,80 @@ def http_get(url: str, timeout: int = 20, retries: int = 2) -> bytes:
     return b""
 
 
-def query_pubmed_for_formula(pm_query: str, max_pmids: int = 80):
-    """Returns list of dicts: {pmid, year, pub_types, meshes: [(ui, term)]}."""
-    esearch_url = (
-        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?"
-        f"db=pubmed&term={urllib.parse.quote(pm_query)}&retmax={max_pmids}&sort=pub+date&retmode=json"
-    )
-    ncbi_throttle()
-    data = json.loads(http_get(esearch_url))
-    pmids = data.get("esearchresult", {}).get("idlist", [])
-    total_count = int(data.get("esearchresult", {}).get("count", 0))
+def query_pubmed_for_formula(pm_query: str, max_pmids: int | None = None):
+    """Returns (total_count, articles) with full pagination by default (no 80-record cap)."""
+    all_pmids = []
+    retstart = 0
+    page_size = 500
+    total_count = 0
+    while True:
+        retmax = page_size if max_pmids is None else min(page_size, max_pmids - len(all_pmids))
+        if retmax <= 0:
+            break
+        esearch_url = (
+            "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?"
+            f"db=pubmed&term={urllib.parse.quote(pm_query)}&retstart={retstart}&retmax={retmax}&sort=pub+date&retmode=json"
+        )
+        ncbi_throttle()
+        data = json.loads(http_get(esearch_url))
+        res = data.get("esearchresult", {})
+        total_count = int(res.get("count", 0))
+        batch = res.get("idlist", [])
+        if not batch:
+            break
+        all_pmids.extend(batch)
+        retstart += len(batch)
+        if retstart >= total_count:
+            break
+    pmids = list(dict.fromkeys(all_pmids))
     if not pmids:
         return total_count, []
 
-    ncbi_throttle()
-    efetch_url = (
-        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?"
-        f"db=pubmed&id={','.join(pmids)}&retmode=xml"
-    )
-    xml_bytes = http_get(efetch_url, timeout=30)
-    root = ET.fromstring(xml_bytes)
-
     articles = []
-    for art in root.findall(".//PubmedArticle"):
-        pmid_el = art.find(".//MedlineCitation/PMID")
-        pmid = pmid_el.text.strip() if pmid_el is not None and pmid_el.text else ""
+    for i in range(0, len(pmids), 150):
+        chunk = pmids[i : i + 150]
+        ncbi_throttle()
+        efetch_url = (
+            "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?"
+            f"db=pubmed&id={','.join(chunk)}&retmode=xml"
+        )
+        xml_bytes = http_get(efetch_url, timeout=45)
+        root = ET.fromstring(xml_bytes)
 
-        year = None
-        for yp in [
-            ".//Article/Journal/JournalIssue/PubDate/Year",
-            ".//Article/ArticleDate/Year",
-            ".//MedlineCitation/DateCompleted/Year",
-        ]:
-            el = art.find(yp)
-            if el is not None and el.text and el.text.isdigit():
-                year = int(el.text)
-                break
-        if year is None:
-            md = art.find(".//Article/Journal/JournalIssue/PubDate/MedlineDate")
-            if md is not None and md.text:
-                m = re.search(r"(19|20)\d{2}", md.text)
-                if m:
-                    year = int(m.group(0))
+        for art in root.findall(".//PubmedArticle"):
+            pmid_el = art.find(".//MedlineCitation/PMID")
+            pmid = pmid_el.text.strip() if pmid_el is not None and pmid_el.text else ""
 
-        pub_types = [
-            pt.text.strip()
-            for pt in art.findall(".//PublicationTypeList/PublicationType")
-            if pt.text
-        ]
-        meshes = []
-        for mh in art.findall(".//MeshHeadingList/MeshHeading/DescriptorName"):
-            ui = mh.attrib.get("UI", "").strip()
-            term = (mh.text or "").strip()
-            if ui and term:
-                meshes.append((ui, term))
-        if pmid and year and meshes:
-            articles.append({"pmid": pmid, "year": year, "pub_types": pub_types, "meshes": meshes})
+            year = None
+            for yp in [
+                ".//Article/Journal/JournalIssue/PubDate/Year",
+                ".//Article/ArticleDate/Year",
+                ".//MedlineCitation/DateCompleted/Year",
+            ]:
+                el = art.find(yp)
+                if el is not None and el.text and el.text.isdigit():
+                    year = int(el.text)
+                    break
+            if year is None:
+                md = art.find(".//Article/Journal/JournalIssue/PubDate/MedlineDate")
+                if md is not None and md.text:
+                    m = re.search(r"(19|20)\d{2}", md.text)
+                    if m:
+                        year = int(m.group(0))
+
+            pub_types = [
+                pt.text.strip()
+                for pt in art.findall(".//PublicationTypeList/PublicationType")
+                if pt.text
+            ]
+            meshes = []
+            for mh in art.findall(".//MeshHeadingList/MeshHeading/DescriptorName"):
+                ui = mh.attrib.get("UI", "").strip()
+                term = (mh.text or "").strip()
+                if ui and term:
+                    meshes.append((ui, term))
+            if pmid and year and meshes:
+                articles.append({"pmid": pmid, "year": year, "pub_types": pub_types, "meshes": meshes})
     return total_count, articles
 
 
@@ -460,7 +478,7 @@ def main():
     def fetch_one(item):
         pid, cn, py, pm_q, ct_q = item
         try:
-            total_pm, articles = query_pubmed_for_formula(pm_q, max_pmids=80)
+            total_pm, articles = query_pubmed_for_formula(pm_q, max_pmids=None)
             trials = []
             if total_pm > 0:
                 trials = query_clinicaltrials_for_formula(ct_q)
@@ -533,7 +551,8 @@ def main():
                 any(k in pt.lower() for k in ["clinical trial", "randomized", "meta-analysis", "observational"])
                 for pt in art.get("pub_types", [])
             )
-            is_grounded = is_clin or bool(art_uis & GROUNDED_MESH_UIS) or not bool(art_uis & INSILICO_MESH_UIS)
+            # Require affirmative clinical publication type or experimental/clinical MeSH term (no fallback pass-through)
+            is_grounded = is_clin or bool(art_uis & GROUNDED_MESH_UIS)
 
             matched_d_in_art = set()
             for ui, term in art.get("meshes", []):

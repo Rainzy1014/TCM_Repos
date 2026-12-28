@@ -50,14 +50,16 @@ SYSTEM_PROMPT = """你是一名严谨的中药方剂学与系统药理学专家�
 
 
 def load_api_config():
-    src = open(LLM_SCRIPT_PATH, "r", encoding="utf-8").read()
-    key = os.getenv("LLM_API_KEY") or re.findall(r'LLM_API_KEY\s*=\s*"([^"]+)"', src)[-1]
-    base = (os.getenv("LLM_API_BASE") or re.findall(r'LLM_API_BASE\s*=\s*"([^"]+)"', src)[-1]).rstrip("/")
+    key = os.getenv("LLM_API_KEY", "").strip()
+    base = os.getenv("LLM_API_BASE", "").strip().rstrip("/")
+    if not key or not base:
+        raise RuntimeError(
+            "Please set environment variables LLM_API_KEY and LLM_API_BASE "
+            "(OpenAI-compatible endpoint, e.g., DashScope) before running upstream LLM extraction."
+        )
     headers = {
         "Authorization": f"Bearer {key}",
         "Content-Type": "application/json",
-        "X-PLATFORM": "dashscope",
-        "X-SMOOTH-TIME": "5",
     }
     return base, headers
 

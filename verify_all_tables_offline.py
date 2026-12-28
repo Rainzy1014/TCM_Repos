@@ -62,6 +62,7 @@ R8 = ROOT / "results" / "stage8_holistic_proof"
 R11 = ROOT / "results" / "stage11_code_audit_revision"
 R12 = ROOT / "results" / "stage12_round2_revision"
 R13 = ROOT / "results" / "stage13_round3_revision"
+R14 = ROOT / "results" / "stage14_multi_reviewer_revision"
 PAPER = ROOT / "paper"
 
 PREPRINT_RE = re.compile(
@@ -590,22 +591,68 @@ def verify_structured_latex() -> None:
     if bib_keys != cited_keys or len(bib_keys) != 33:
         fail(f"BibTeX mismatch: bib={len(bib_keys)}, cited={len(cited_keys)}, diff={bib_keys ^ cited_keys}")
 
-    # 2. Structured row-level assertions on Main Table II (4-col Clean-Test Core Table)
+    # 2. Structured row-level assertions on Main Table II (5-col Stage 14 Core Table)
     m_t2 = re.search(r"\\label\{tab:unified_summary\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t2:
         fail("Could not parse Main Table II")
     t2 = m_t2.group(0)
     for row_key, expected_cells in [
-        ("B2} Whole-Formula", ["0.3023", "0.2903", "0.1959"]),
-        ("B2-untrunc", ["0.3012", "0.2894", "0.1982"]),
-        ("A1-cov-full", ["0.2309", "0.2219", "0.1334"]),
-        ("A1-untrunc", ["0.2389", "0.2295", "0.1495"]),
-        ("A2-AttnPool", ["0.2417", "0.2364", "0.1564"]),
-        ("Herb-IDF kNN", ["0.2888", "0.2732", "0.1584"]),
+        ("B2} Whole-Formula", ["0.3023", "0.2738", "0.2548", "0.1952"]),
+        ("B2-untrunc", ["0.3012", "0.2757", "0.2584", "0.1952"]),
+        ("A1-cov-full", ["0.2309", "0.1915", "0.2263", "0.1838"]),
+        ("A1-untrunc", ["0.2389", "0.2054", "0.2214", "0.1824"]),
+        ("A2-AttnPool", ["0.2417", "0.2275", "0.2199", "0.1734"]),
+        ("A2-SetTransformer", ["0.1652", "0.1278", "0.1716", "0.1450"]),
+        ("Herb-IDF kNN", ["0.2888", "0.2727", "0.2654", "0.1622"]),
     ]:
         line = next((l for l in t2.splitlines() if row_key in l), "")
         if not line or any(c not in line for c in expected_cells):
             fail(f"Main Table II structured row check failed for {row_key}: {line!r}")
+
+    # 2b. Verify Stage 14 offline rank packs (5-fold 297P CV, Uncapped Temporal 833 pairs, & CS-466 100% audit)
+    z14_cv = np.load(R14 / "stage14b_5fold_cv_297_ranks_int16.npz")
+    z14_tm = np.load(R14 / "stage14b_uncapped_temporal_ranks_int16.npz")
+    folds = json.loads((R14 / "cold_start_5fold_splits.json").read_text(encoding="utf-8"))
+    sp_pub = json.loads((R14 / "temporal_uncapped_pubyear_split.json").read_text(encoding="utf-8"))
+    p_to_row14 = {int(p): i for i, p in enumerate(z14_cv["labeled_p_indices"])}
+
+    def ndcg_oof(r_arr, sp_list):
+        vals = []
+        for sp in sp_list:
+            tr = {int(k): set(v) for k, v in sp["train"].items()}
+            va = {int(k): set(v) for k, v in sp["val"].items()}
+            for k, ds in sp["test"].items():
+                if not ds:
+                    continue
+                p_id = int(k)
+                r = r_arr[:, p_to_row14[p_id], :]
+                masked = sorted((tr.get(p_id, set()) | va.get(p_id, set())) - set(ds))
+                kept = np.delete(r, masked, axis=1) if masked else r
+                pr = (kept[:, None, :] < r[:, ds, None]).sum(axis=-1)
+                ideal = (1.0 / np.log2(2.0 + np.arange(min(10, len(ds))))).sum()
+                vals.append(float(((pr < 10) / np.log2(2.0 + pr)).sum(axis=1).mean() / ideal))
+        return round(float(np.mean(vals)), 4)
+
+    for mkey, exp_cv, exp_tm in [
+        ("B2_WholeFull", 0.2548, 0.1952),
+        ("B2_untrunc", 0.2584, 0.1952),
+        ("A1_cov_full", 0.2263, 0.1838),
+        ("A1_untrunc", 0.2214, 0.1824),
+        ("A2_AttnPool", 0.2199, 0.1734),
+        ("A2_SetTransformer", 0.1716, 0.1450),
+        ("Herb_IDF_kNN", 0.2654, 0.1622),
+    ]:
+        got_cv = ndcg_oof(z14_cv[f"oof_5fold__{mkey}"], folds)
+        got_tm = ndcg_oof(z14_tm[f"uncapped_pubyear__{mkey}"], [sp_pub])
+        if abs(got_cv - exp_cv) > 0.0002 or abs(got_tm - exp_tm) > 0.0002:
+            fail(f"Stage 14 recompute mismatch for {mkey}: cv={got_cv} (exp {exp_cv}), tm={got_tm} (exp {exp_tm})")
+
+    # Verify CS-466 100%-coverage verbatim audit counts
+    with open(R14 / "cs466_full_verbatim_audit.tsv", encoding="utf-8") as f:
+        cs466_rows = list(csv.DictReader(f, delimiter="\t"))
+    if len(cs466_rows) != 466 or sum(r["dual_valid_empirical"] == "True" for r in cs466_rows) != 214 or sum(r["dual_orig_empirical"] == "True" for r in cs466_rows) != 164:
+        fail("Stage 14C CS-466 audit count mismatch!")
+    ok("Tier 2b: Stage 14 offline recomputation PASSED (5-fold 297P CV, Uncapped Temporal 833P, & CS-466 214/164 audit)")
 
     # 3. Structured row-level assertions on Table S8 (tab:S8_retro) — ALL 10 real random-30 + 5 showcase PMIDs!
     m_s8 = re.search(r"\\label\{tab:S8_retro\}.*?\\end\{tabular\}", supp_tex, re.S)

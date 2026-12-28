@@ -9,9 +9,9 @@
 \usepackage[hidelinks]{hyperref}
 
 \graphicspath{{figures/}}
-\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
-\setlength{\dbltextfloatsep}{6pt plus 2pt minus 2pt}
-\setlength{\dblfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{5pt plus 1pt minus 1pt}
+\setlength{\dbltextfloatsep}{5pt plus 1pt minus 1pt}
+\setlength{\dblfloatsep}{4pt plus 1pt minus 1pt}
 
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -21,7 +21,7 @@
 
 \title{Supplementary Material for ``Whole-Formula Representations Improve Cold-Start Disease Ranking for Multi-Herb Prescription Repositioning: A Controlled Comparison and Retrospective Audit''}
 
-\author{Run Zhu (Corresponding author; e-mail: rainzy1617234498@outlook.com)\\Beijing University of Agriculture, Beijing 102206, China\\Public Release: \url{https://github.com/Rainzy1014/TCM_Repos} (tag \texttt{v1.0-jbhi-submission})}
+\author{Run Zhu (Corresponding author; e-mail: rainzy1617234498@outlook.com)\\Beijing University of Agriculture, Beijing 102206, China\\Public Release: \url{https://github.com/Rainzy1014/TCM_Repos} (tag \texttt{v1.1-jbhi-submission})}
 
 \maketitle
 
@@ -32,11 +32,12 @@ All source databases, schema audits, and split protocols are documented below:
     \item \textbf{GB/T 31773 Schema Audit:} Inspecting \texttt{SQL\_Source\_Code\_20190830.sql} confirms 0/8,478 \texttt{Prescription\_Compatibility} rows store non-NULL \texttt{Dosage}, while 41/1,085 GB/T formulas (33/1,058 in-graph; 9/288 labeled: \textit{Xiao/Da/Huangqi Jianzhong Tang} [\textit{Yi Tang}/maltose], \textit{Huanglian Ejiao Tang} \& \textit{Painong San} [egg yolk], \textit{Zhigancao} \& \textit{Tongqiao Huoxue Tang} [wine], \textit{Xuanbi}, \textit{Zeqi Tang}) place non-botanical ingredients in \texttt{Other\_Ingredients}.
     \item \textbf{3-Tier Twin Verbatim Audit \& Source Overlap:} Querying 1,257/1,258 formulas on PubMed/CT.gov (Dec 2026) yields 1,744 literature/trial-recorded $(P,D)$ pairs (Tier 1: 52 NCT; Tier 2: 250 Clin/RCT; Tier 3: 1,442 Exp/Obs). Auditing all 896 similar-herb exclusive assertions verbatim (885 dual-judged; 11 \texttt{deepseek-v3} \texttt{MISSING} rows excluded; $\kappa=0.862$) yields \textbf{514 text-verified}, \textbf{403 dual-empirical (\texttt{has\_results})}, and \textbf{316 strict unmodified-original empirical} records (218/316 [69.0\%] single-PMID/NCT; 71 review/\textit{in silico}, 6 protocol, 34 evidence-discordant, 194 substring collisions, 74 sequelae). Split breakdowns: Cold-Start 354 $\to$ 184/145/114; Warm 281 $\to$ 162/121/89; Temporal 636 $\to$ 373/301/241. Across the 60-pair stratified corpus audit (T1: 6/15, T2: 15/20, T3: 16/25), Horvitz--Thompson tier-weighted validity is \textbf{64.9\%} (95\% CI 48.7\%--79.9\%, FPC SE 8.2\%). Train/test \texttt{evidence\_id} overlap occurs on 198/426 (Warm), 123/466 (Cold-Start), and 94/907 (Temporal) pairs; cross-split substring collisions occur on 100/93/45 train pairs.
     \item \textbf{Homology Splits ($<0.35$ \& $<0.45$) \& Temporal Year Definitions:} Standard Cold-Start has 48/74 (64.9\%) test formulas with a training neighbor at Jaccard $\ge 0.35$, and 32/466 test labels across 24 formulas involving train-unseen diseases. Connected components at $\ge 0.35$ yield 98 clusters (Train: 2 [182, 2]; Test: 59, max 0.3333); at $\ge 0.45$ yield 174 clusters (Train: 74; Test: 63, max 0.4444). Temporal ($\ge 2023$) partitions by database publication year (2027 print-issue years reflect epub ahead-of-print indexed by Dec 2026, e.g., \texttt{PMID:43057498}); a local electronic-date sensitivity across the 167 \texttt{first\_year=2023} pairs finds 24/167 (14.4\%, 17 PMIDs) with PubMed Electronic \texttt{ArticleDate} $\le 2022$, and excluding those 24 pairs on frozen 3-seed ranks (883 test pairs, 229 formulas) preserves ordering (\texttt{B2} 0.2003 vs.\ \texttt{A1-untrunc} 0.1924 vs.\ \texttt{A2-AttnPool} 0.1897; no retraining).
+    \item \textbf{PubMed Cap Resolution, Affirmative Filter, \& 100\% CS-466 Audit:} All 1,692/1,692 PubMed-only pairs already contain $\ge 1$ PMID satisfying affirmative clinical or experimental MeSH criteria (removing the fallback non-\textit{in-silico} branch loses 0/1,744 pairs). Initial harvesting used \texttt{retmax=80} sorted by reverse publication date, capping 26/1,257 formulas (505/1,744 pairs, 103/466 Cold-Start, 334/907 Temporal, 10/30 external). Full uncapped pagination across all 26 formulas (1986--2027) expands the corpus to 1,911 pairs ($+167$: 157 $\le 2022$), shifts 86/907 (9.5\%) Temporal $\ge 2023$ pairs to $\le 2022$ (91/907 using earliest Electronic/PubDate), and yields rebuilt uncapped Temporal splits (PubDate: 949/129/833 pairs, 228 test $P$; Earliest: 952/131/828). Separately, auditing 100\% of all 466 Cold-Start test pairs verbatim (606 PMIDs, 11 NCTs, 0 API errors; $\kappa_{\text{emp}}=0.816$, $\kappa_{\text{orig}}=0.842$, 214/214 Qwen \& 210/214 DeepSeek literal quotes) yields 378 drop-wrong-formula (70$P$), 214 dual-empirical (62$P$), and 164 strict unmodified-original empirical pairs (58$P$).
 \end{itemize}
 
 \begin{figure*}[t]
     \centering
-    \includegraphics[width=0.70\textwidth]{figS1_dataset_profile.pdf}
+    \includegraphics[width=0.54\textwidth]{figS1_dataset_profile.pdf}
     \caption{Supplementary dataset profile. \textbf{A:} Log-scale entity and edge counts. \textbf{B:} Top-10 hub-herb skew led by \textit{Glycyrrhiza} (47.8\%). \textbf{C:} 1,744 literature/trial-recorded $(P,D)$ pairs across three tiers (64.9\% audited valid; 8.0\% audited review/\textit{in silico} residual in twins). \textbf{D:} Split pair counts.}
     \label{fig:S1_dataset}
 \end{figure*}
@@ -44,11 +45,11 @@ All source databases, schema audits, and split protocols are documented below:
 \section{Zero-Drop Controls, Baselines, Adjudication, \& Offline Reproducibility}
 Every formula $p$ is stripped of its classical name, source book, and modern disease terms ($T=0.1$, Dec 2026 DashScope API). Role scores combine categorical and continuous LLM outputs identically across all experiments (including scalar-role ablations \texttt{C3b}/\texttt{C3c}/\texttt{C4b}) as $r_{h,p}=0.55\,b_{\text{role}}+0.45\,w_{h,p}$ (96.5\%--96.7\% edge coverage; 292/324 herbs in $\ge 3$ formulas shift weight $\ge 0.25$) and weight only $\mathbf{M}_{PH}$.
 
-\textbf{Zero-Drop Per-Herb \& Untruncated Whole-Formula Controls:} Budgeting every canonical herb name plus its core efficacy clause before joining isolated \texttt{qwen4-max} single-herb summaries (494/494 herbs) verifies \textbf{0/1,294 missing canonical herb markers} across all four per-herb controls: \texttt{A1-cov-mech} (106.2c), length-calibrated \texttt{A1-cov-full} (153.2c), random-order \texttt{A1-cov-rand} (153.5c), and untruncated \texttt{A1-untrunc} (\textbf{219.5c}). To verify that \texttt{B2}'s default 8-herb cap (affecting 491/1,294 formulas with $>8$ herbs) does not bias comparisons, \textbf{\texttt{B2-untrunc}} includes all role-tagged canonical herbs without truncation (\textbf{0/1,294 missing}, mean 202.3c, median 199.0c). \texttt{A2-MeanPool} and learnable gated attention set-pooling \texttt{A2-AttnPool} pool isolated single-herb embeddings with 0\% drop.
+\textbf{Zero-Drop Per-Herb, Set-Transformer, \& Untruncated Controls:} Budgeting canonical herb names plus core efficacy clauses before joining isolated \texttt{qwen4-max} single-herb summaries (494/494 herbs) verifies \textbf{0/1,294 missing canonical herbs} across \texttt{A1-cov-mech} (106.2c), \texttt{A1-cov-full} (153.2c), \texttt{A1-cov-rand} (153.5c), and \texttt{A1-untrunc} (219.5c). Untruncated \textbf{\texttt{B2-untrunc}} removes the 8-herb cap (0/1,294 missing, mean 202.3c). For set aggregation over isolated herb embeddings (0\% drop), we test \texttt{A2-MeanPool}, gated attention \texttt{A2-AttnPool}, and 2-layer 4-head cross-herb \textbf{\texttt{A2-SetTransformer}} (pre-LN self-attention + FFN + gated pooling).
 
-\textbf{TCMM-Inspired Adaptation \& Adjudication Governance:} Our 5-layer \texttt{TCMM}-Inspired baseline propagates IDF-weighted sparse adjacency paths across $P\!\to\!H\!\to\!I\!\to\!T$ (direct), 1-hop PPI, and 2-hop PPI channels (initial path weights $[0.15, 0.10, 0.05]$, learnable), stacks 64-d truncated SVD embeddings of formula herb/target and disease target profiles ($192\!\to\!128\!\to\!64$ and $128\!\to\!128\!\to\!64$ MLPs + $0.35\times$ residual ID embeddings), and trains under identical 90-epoch BPR+BCE loss (0 $P$--$D$ edges). Under our blinded external adjudication protocol, \emph{both} \texttt{qwen4-max} and \texttt{deepseek-v3} ($T=0.0$) must independently mark \texttt{qualifying=True} (any single-judge disagreement defaults to non-qualifying); preprints (\texttt{journal=PPR}, preprint publication types, or preprint DOIs) are deterministically excluded, API errors are hard-blocked (\texttt{assert=0}), and author audit inspected all 301 dual-qualifying positives and boundary/disputed records. On Gen-1 WF vs.\ kNN, English-only unmodified-formula hits were already 36 vs.\ 20 (exact sign-flip $p=0.0231$); adding CNKI Core raised counts to 50 vs.\ 27 ($+14$/$+7$; all qualifying 37 vs.\ 20 $\to$ 55 vs.\ 33, $+18$/$+13$), while the impact of Chinese coverage on English-only Gen-2 remains unknown. Gen-2 adjudicates 2,175 non-preprint records in a dedicated Gen-2 cache with zero Gen-1 judge import (279 with stored input SHA-256 hashes; $\kappa_{\text{qual}}=0.8645$).
+\textbf{TCMM-Inspired Adaptation \& Adjudication Governance:} Our 5-layer \texttt{TCMM}-Inspired baseline propagates IDF-weighted paths ($P\!\to\!H\!\to\!I\!\to\!T$, 1-hop and 2-hop PPI), stacks 64-d SVD embeddings with $0.35\times$ residual IDs, and trains under identical 90-epoch BPR+BCE loss (0 $P$--$D$ edges). Under blinded adjudication ($T=0.0$), \emph{both} \texttt{qwen4-max} and \texttt{deepseek-v3} must mark \texttt{qualifying=True}; preprints are deterministically excluded, API errors hard-blocked (\texttt{assert=0}), and author audit inspected all 301 dual positives and boundary entries. On Gen-1 WF vs.\ kNN, English original hits were 36 vs.\ 20 (flip $p=0.0231$); adding CNKI Core raised counts to 50 vs.\ 27 ($+14$/$+7$; all 37 vs.\ 20 $\to$ 55 vs.\ 33, $+18$/$+13$), while Chinese coverage's impact on English-only Gen-2 (2,175 records in dedicated Gen-2 cache, zero Gen-1 import, 279 SHA-256 hashes, $\kappa_{\text{qual}}=0.8645$) remains unknown.
 
-\textbf{Offline Verification \& Curated Release Scope:} The curated release (\texttt{TCM\_Repos}, tag \texttt{v1.0-jbhi-submission}) provides frozen three-seed rankings, candidate lists, evidence ledgers, and an offline verification script (\texttt{verify\_all\_tables\_offline.py}) that independently recomputes selected ranking metrics (verified within 4-decimal table rounding / $2\times 10^{-4}$ tolerance) and validates key evidence-audit results without GPU, network access, or API keys: (i) \textbf{Integrity, Audit, \& LaTeX Sync} verifying \texttt{git ls-files} SHA-256 checksums (zero cached bytecode), 0/5,176 missing herbs, 0 API errors, 0 preprints, 896-pair tiers, Gen-1 (686) and Gen-2 (2,175 + frozen 4-arm lists \& 243-pair statuses), live-audited Table~S8 PMIDs, CNKI literal quote self-test, and structured LaTeX cells; (ii) \textbf{Selected Offline Recomputation} from three \texttt{int16} 3-seed rank packs (\texttt{stage12\_ranks\_part1\_cs\_warm\_int16.npz}, \texttt{stage12\_ranks\_part2\_temp\_homol\_tt\_int16.npz}, and \texttt{stage13b\_b2\_untrunc\_ranks\_int16.npz}) covering overall, clean-test, size-stratified, DiD, and T316 pair/family/component checks; and (iii) \textbf{Reference Scripts} (\texttt{src/stage11*.py}--\texttt{stage13*.py}), noting that full upstream retraining, certain plotting scripts, and raw English abstract quote checks require larger raw/local inputs or an optional local abstract-cache hook outside the curated release.
+\textbf{Offline Verification \& Curated Release Scope:} The curated release (\texttt{TCM\_Repos}, tag \texttt{v1.1-jbhi-submission}) provides frozen three-seed rankings, 5-fold CV and uncapped-Temporal rank packs, candidate lists, evidence ledgers, and an offline verification script (\texttt{verify\_all\_tables\_offline.py}) that independently recomputes selected ranking metrics (verified within 4-decimal table rounding / $2\times 10^{-4}$ tolerance) and validates key evidence-audit results without GPU, network access, or API keys: (i) \textbf{Integrity, Audit, \& LaTeX Sync} verifying \texttt{git ls-files} SHA-256 checksums (zero cached bytecode), 0/5,176 missing herbs, 0 API errors, 0 preprints, 896-pair and 466-pair CS tiers, Gen-1 (686) and Gen-2 (2,175), live-audited Table~S8 PMIDs, CNKI literal quotes, and structured LaTeX cells; (ii) \textbf{Selected Offline Recomputation} from five \texttt{int16} 3-seed rank packs (Stages 12--14B: original splits, \texttt{B2-untrunc}, 5-fold 297-formula CV, and rebuilt uncapped Temporal); and (iii) \textbf{Reference Scripts} (\texttt{pipeline/01--04}, \texttt{src/stage2--14}, zero syntax/undefined-name errors across all public \texttt{.py} files), noting that full upstream retraining, some plotting scripts, and raw English abstract quote checks require larger raw/local inputs or an optional local abstract-cache hook outside the curated release.
 
 \section{Unified Benchmarks, Clean-Test/Size/Holm Tables, \& Two-Generation Ledgers}
 Tables~\ref{tab:S1_full}--\ref{tab:S6_112audit} and Fig.~\ref{fig:S2_bench} report complete 3-seed benchmarks, Homology $<0.45$, side-by-side T514/T316 multi-unit Holm tables (with Clean-Test sensitivity, Formula-Size $\le 8$ vs.\ $>8$, and \texttt{B2-untrunc}), Clinical/Cold-Disease/Recognition tables, and both external audit generations.
@@ -57,8 +58,8 @@ Tables~\ref{tab:S1_full}--\ref{tab:S6_112audit} and Fig.~\ref{fig:S2_bench} repo
 \centering
 \caption{Complete Unified Single-Source Open-World Benchmark Across Four Splits (3-Seed Exact Metrics Reconciled From Saved Rank Packs)}
 \label{tab:S1_full}
-\footnotesize
-\setlength{\tabcolsep}{3.0pt}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lcccccccc@{}}
 \toprule
@@ -122,23 +123,31 @@ Additional classical baselines (Warm/CS/Temp NDCG@10): NetProx-PPI (0.0104/0.014
 
 \begin{table*}[t]
 \centering
-\caption{Baseline Architecture Reconciliation (Left) \& Homology Threshold Sensitivity at Jaccard $<0.45$ (74 Train / 63 Test Clusters, 335 Pairs; Right)}
+\caption{Stage 14 Strengthening: 5-Fold Cold-Start CV (All 297 Formulas, 3 Seeds), Rebuilt Uncapped-PubMed Temporal Retraining (228 Formulas / 833 Pairs), 100\%-Audited CS-466 Tiers, \& Homology $<0.45$ Sensitivity}
 \label{tab:S2_recon}
-\scriptsize
-\setlength{\tabcolsep}{2.6pt}
+\footnotesize
+\setlength{\tabcolsep}{3.0pt}
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}lllll||lcccc@{}}
+\begin{tabular}{@{}l|ccccc|cc|cc|cc@{}}
 \toprule
-\textbf{Variant} & \textbf{Macro Adapter} & \textbf{Scorer} & \textbf{ID-Drop / $u_p$} & \textbf{Comm.\ Mod.} & \textbf{Model on Homology $<0.45$ (63 test cl.)} & \textbf{R@10} & \textbf{NDCG@10} & \textbf{AUPRC} & \textbf{AUROC} \\
+\textbf{Model (\texttt{1L-Linear} unless noted)} & \textbf{5F Mean$\pm$SD} & \textbf{OOF 297} & \textbf{Uncap.\ 271} & \textbf{LowH 105} & \textbf{vs \texttt{B2u} $p$} & \textbf{CS466 Emp.} & \textbf{CS466 Orig.} & \textbf{Unc.\ Temp.} & \textbf{Earl.\ 828} & \textbf{Excl26 CS} & \textbf{Excl26 Tmp} \\
 \midrule
-\texttt{1L-Linear NoComm} & 1-Layer Linear+LN+GELU & $\mathbf{x}_p^{(2)\top}\mathbf{x}_d^{(2)}/\sqrt{d}$ & $0.0$ / $1.0\,u_p$ & OFF & Herb-Jaccard / Herb-IDF kNN & 0.2659 / 0.2650 & 0.2466 / \textbf{0.2508} & 0.2202 / \textbf{0.2244} & 0.9387 / 0.9395 \\
-\texttt{Ctrl MLP NoComm 0.0} & 2-Layer MLP (128$\to$64) & JK-Net + Macro Cos. & $0.0$ / $0.5\,u_p$ & OFF & Vanilla HGT / Stage 1 (No LLM) & 0.2045 / 0.2412 & 0.1445 / 0.1898 & 0.1220 / 0.1644 & 0.9354 / 0.9536 \\
-\texttt{Ctrl MLP NoComm 0.35} & 2-Layer MLP (128$\to$64) & JK-Net + Macro Cos. & $0.35$ / $0.5\,u_p$ & OFF & \textbf{1L-Linear HGT+LLM (NoComm)} & \textbf{0.2653} & 0.2220 & 0.1857 & 0.9363 \\
-\texttt{CommTCM-LLM} & 2-Layer MLP (128$\to$64) & JK-Net + Comm + Macro & $0.35$ / $0.5\,u_p$ & ON & Ctrl MLP NoComm (Drop 0.35) & 0.2355 & 0.1885 & 0.1663 & \textbf{0.9660} \\
-\multicolumn{5}{l||}{\textit{Explanation:} 1L-Linear avoids 2-layer bottleneck \& ID-dropout, boosting Top-10 at lower AUROC.} & CommTCM-LLM (\texttt{qwen4-max}) & 0.2398 & 0.1924 & 0.1687 & 0.9653 \\
+\textbf{\texttt{B2} Whole-Formula} & 0.2548$\pm$.024 & 0.2548 & 0.2314 & 0.2341 & 0.0260 & \textbf{0.2597} & 0.2738 & \textbf{0.1952} & \textbf{0.1946} & \textbf{0.2798} & \textbf{0.1928} \\
+\textbf{\texttt{B2-untrunc} (0\% Drop)} & \textbf{0.2584}$\pm$.024 & \textbf{0.2584} & \textbf{0.2355} & 0.2380 & --- & 0.2591 & \textbf{0.2757} & \textbf{0.1952} & 0.1944 & --- & --- \\
+\texttt{A1-cov-full} (0\% Drop) & 0.2263$\pm$.022 & 0.2263 & 0.2035 & 0.2153 & $7.3{\times}10^{-9}$ & 0.1814 & 0.1915 & 0.1838 & 0.1836 & 0.2115 & 0.1827 \\
+\texttt{A1-untrunc} (0\% Drop) & 0.2213$\pm$.021 & 0.2214 & 0.1987 & 0.1990 & $4.3{\times}10^{-10}$ & 0.1890 & 0.2054 & 0.1824 & 0.1821 & 0.2184 & 0.1844 \\
+\texttt{A2-AttnPool} (0\% Drop) & 0.2199$\pm$.020 & 0.2199 & 0.1993 & 0.2110 & $7.9{\times}10^{-7}$ & 0.2140 & 0.2275 & 0.1734 & 0.1729 & 0.2256 & 0.1824 \\
+\texttt{A2-SetTransformer} & 0.1716$\pm$.020 & 0.1716 & 0.1542 & 0.1813 & $7.9{\times}10^{-16}$ & 0.1265 & 0.1278 & 0.1450 & 0.1445 & --- & --- \\
+\texttt{Two-Tower B2} (No Graph) & 0.1640$\pm$.019 & 0.1640 & 0.1462 & 0.1687 & $4.1{\times}10^{-15}$ & --- & --- & 0.1340 & 0.1339 & --- & --- \\
+\texttt{Herb-IDF kNN} (No Train) & 0.2652$\pm$.050 & 0.2654 & 0.2413 & \textbf{0.2616} & 0.9100 & 0.2470 & 0.2727 & 0.1622 & 0.1620 & 0.2660 & --- \\
 \bottomrule
 \end{tabular}%
 }
+
+\vspace{2pt}
+\begin{minipage}{\textwidth}\raggedright\scriptsize
+\textbf{5-Fold CV \& Uncapped Temporal:} 5 disjoint test folds (59--60 $P$/fold, 3 seeds; \texttt{B2u} per-fold NDCG@10: 0.2371/0.2513/0.2747/0.2909/0.2381; \texttt{B2}/\texttt{B2u} beat all 4 per-herb controls \& Two-Tower in 5/5 folds; train-unseen-$D$ Top-10 hits: 0/87 across all 8 models). Rebuilt uncapped Temporal (949/129/833 pairs, 228 $P$): \texttt{B2} beats kNN ($+0.0331$, $p=0.0105$). Excluding 26 PubMed-capped formulas on Gen-1 external (20 $P$): WF 25 vs.\ kNN 8 original hits (flip $p=0.0078$). \textbf{Homology $<0.45$ (63 test cl., 335 pairs; R@10 / NDCG@10 / AUROC):} Herb-IDF kNN 0.2650/\textbf{0.2508}/0.9395; Stage 1 0.2412/0.1898/0.9536; 1L-Linear \textbf{0.2653}/0.2220/0.9363; Ctrl MLP (0.35) 0.2355/0.1885/\textbf{0.9660}; CommTCM (\texttt{qwen4-max}) 0.2398/0.1924/0.9653 (beats kNN AUROC $p=0.0494$, not matched Ctrl MLP). \textbf{Architecture Note:} \texttt{1L-Linear} uses 1-layer adapter \& $p_{\text{drop}}=0$ (favoring Top-10); \texttt{Ctrl MLP}/\texttt{CommTCM} use 2-layer MLP \& $p_{\text{drop}}=0.35$ (favoring PU AUROC).
+\end{minipage}
 \end{table*}
 
 \begin{table*}[t]
@@ -275,7 +284,7 @@ Excluded Preprints & 4 Research Square / bioRxiv PPR records & Excl. & Preprint 
 
 \begin{figure*}[t]
     \centering
-    \includegraphics[width=0.72\textwidth]{figS2_benchmark_robustness.pdf}
+    \includegraphics[width=0.60\textwidth]{figS2_benchmark_robustness.pdf}
     \caption{Unified open-world benchmark bar charts (Mean $\pm$ SD, 3 seeds), separating Top-10 Screening (NDCG@10) from Full-Universe Ranking (AUPRC, AUROC). \texttt{1L-Linear (NoComm)} plots the \texttt{NoComm, NoDrop} variant; flagship \texttt{WholeFull B2} reaches 0.3023 Cold-Start NDCG@10 (Table~S1).}
     \label{fig:S2_bench}
 \end{figure*}
@@ -344,14 +353,14 @@ Xiexin $\to$ Ulcerative Colitis (\#5; 2013 PM) & Scutellaria / Baicalein & STAT3
 
 \begin{figure*}[t]
     \centering
-    \includegraphics[width=0.72\textwidth]{figS3_drylab_validation.pdf}
+    \includegraphics[width=0.62\textwidth]{figS3_drylab_validation.pdf}
     \caption{De-contaminated paired dry-lab controls and auxiliary structure-based prioritization. \textbf{A:} Feature-decontaminated \texttt{No-PPI-Clean} paired $N=20$ STRING v12 proximity ($Z=-5.25$ vs.\ $-3.07$, 15/20 closer, formula-paired flip $p=0.0028$; 7 unique top diseases, disease-clustered flip $p=0.0313 / 0.0469$). \textbf{B:} Matched-statistic Reactome All-Levels control (\texttt{With-Reactome-Text} $p=0.110$ vs.\ \texttt{No-Reactome-Text} $p=0.063$; inconclusive). \textbf{C:} Scoped AutoDock Vina 1.2.7 scores with redocking (\texttt{5IKR} $0.78\,\text{\AA}$, \texttt{2PRG} $1.82\,\text{\AA}$) and decoy mean ($-3.80$). \textbf{D:} RDKit ADMET/BOILED-Egg space.}
     \label{fig:S3_drylab}
 \end{figure*}
 
 \begin{figure*}[t]
     \centering
-    \includegraphics[width=0.66\textwidth]{figS4_docking_pocket_2x2.pdf}
+    \includegraphics[width=0.54\textwidth]{figS4_docking_pocket_2x2.pdf}
     \caption{Scoped $2\times 2$ 3D atomic docking pocket interaction maps (AutoDock Vina 1.2.7; candidate prioritization only, not clinical proof).}
     \label{fig:S4_docking}
 \end{figure*}

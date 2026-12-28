@@ -1,0 +1,29 @@
+{
+  "runtime_sec": 232.4,
+  "capped_formulas_count": 26,
+  "orig_total_pairs": 1744,
+  "uncapped_total_pairs": 1911,
+  "shared_pairs": 1744,
+  "newly_recovered_historical_pairs": 167,
+  "new_pairs_le2022": 157,
+  "new_pairs_ge2023": 10,
+  "lost_pairs_after_removing_fallback": 0,
+  "shared_pairs_with_earlier_pub_year": 140,
+  "orig_temporal_test_total": 907,
+  "orig_temporal_test_from_26_capped": 334,
+  "orig_temporal_test_shifted_to_le2022_pub": 86,
+  "orig_temporal_test_shifted_to_le2021_pub": 78,
+  "orig_temporal_test_shifted_to_le2022_earliest": 91,
+  "rebuilt_temporal_pubyear": {
+    "train_pairs": 949,
+    "val_pairs": 129,
+    "test_pairs": 833,
+    "test_formulas": 228
+  },
+  "rebuilt_temporal_earliest": {
+    "train_pairs": 952,
+    "val_pairs": 131,
+    "test_pairs": 828,
+    "test_formulas": 228
+  }
+}
