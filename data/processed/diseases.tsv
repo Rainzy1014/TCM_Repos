@@ -1,0 +1,1750 @@
+disease_idx	doid	disease_name	mesh_ids	umls_ids	icd10_ids	synonyms	num_targets
+0	AmyCo:16	AmyCo:16					5
+1	AmyCo:17	AmyCo:17					12
+2	AmyCo:22	AmyCo:22					5
+3	AmyCo:23	AmyCo:23					2
+4	AmyCo:24	AmyCo:24					2
+5	AmyCo:25	AmyCo:25					4
+6	AmyCo:26	AmyCo:26					5
+7	AmyCo:27	AmyCo:27					3
+8	AmyCo:28	AmyCo:28					3
+9	AmyCo:29	AmyCo:29					8
+10	AmyCo:33	AmyCo:33					4
+11	AmyCo:63	AmyCo:63					4
+12	AmyCo:67	AmyCo:67					2
+13	AmyCo:8	AmyCo:8					6
+14	DOID:0050032	mineral metabolism disease					5
+15	DOID:0050120	hemophagocytic lymphohistiocytosis	D051359	C0024291	D76.1	haemophagocytic syndrome	3
+16	DOID:0050136	systemic mycosis					4
+17	DOID:0050155	sensory system disease					169
+18	DOID:0050156	idiopathic pulmonary fibrosis	D054990	C1800706	J84.112	cryptogenic fibrosing alveolitis|FIBROCYSTIC PULMONARY DYSPLASIA|IDIOPATHIC PULMONARY FIBROSIS, FAMILIAL	56
+19	DOID:0050161	lower respiratory tract disease		C0029581			74
+20	DOID:0050177	monogenic disease					393
+21	DOID:0050211	swine influenza					2
+22	DOID:0050328	congenital hypothyroidism	D003409	C0010308|C0342200	E00.1|E03.1		20
+23	DOID:0050331	lacrimoauriculodentodigital syndrome 1				Lacrimo-auriculo-dento-digital syndrome 1|LEVY-HOLLISTER SYNDROME	3
+24	DOID:0050335	bradyopsia	C564243	C1842073		prolonged electroretinal response suppression	2
+25	DOID:0050336	hypophosphatemia	D017674				2
+26	DOID:0050338	primary bacterial infectious disease					11
+27	DOID:0050425	restless legs syndrome	D012148	C0035258	G25.81	WED|Willis-Ekbom disease|Wittmaack-Ekbom syndrome	6
+28	DOID:0050427	xeroderma pigmentosum	D014983	C0043346	Q82.1		9
+29	DOID:0050428	nonepidermolytic palmoplantar keratoderma	C563422	C1833030		diffuse nonepidermolytic palmomplantar keratoderma|NEPPK|Thost-Unna Syndrome|tylosis|Unna-Thost Syndrome	3
+30	DOID:0050431	arrhythmogenic right ventricular cardiomyopathy	D019571	C0349788		arrhythmogenic right ventricular dysplasia|arrhythmogenic right ventricular dysplasia/cardiomyopathy|ARVC|ARVC cardiomyopathy|ARVD|right ventricular ACM	13
+31	DOID:0050434	Andersen-Tawil syndrome	D050030	C1563715		ANDERSEN CARDIODYSRHYTHMIC PERIODIC PARALYSIS|Andersen syndrome|Long QT syndrome 7|LQT7|Potassium-Sensitive Cardiodysrhythmic Type	2
+32	DOID:0050439	Usher syndrome	D052245		Q99.81|Q99.813		11
+33	DOID:0050440	familial partial lipodystrophy	D052496	C0271694|C1720859|C1720860|C1720861		Dunnigan Syndrome|Koberling-Dunnigan Syndrome	7
+34	DOID:0050445	X-linked hypophosphatemic rickets	D053098	C0733682|C1845168|C3540852		Hypophosphatemia, Vitamin D-Resistant Rickets|hypophosphatemic rickets X-linked dominant|Vitamin D-Resistant Rickets, X-Linked|X-linked dominant hypophosphatemic rickets|X-linked hypophosphatemia	2
+35	DOID:0050448	white sponge nevus	D053529	C1721005		hereditary mucosal leukokeratosis|white sponge nevus of Cannon	2
+36	DOID:0050449	pachyonychia congenita	D053549	C0265334|C1706595|C1721007		Jackson-Lawler Type Pachyonychia Congenita|Jadassohn-Lewandowsky Syndrome|Pachyonychia Congenita Type 1|PACHYONYCHIA CONGENITA, JADASSOHN-LEWANDOWSKY TYPE	5
+37	DOID:0050450	Gitelman syndrome	D053579	C0268450		HYPOMAGNESEMIA-HYPOKALEMIA, PRIMARY RENOTUBULAR, WITH HYPOCALCIURIA	2
+38	DOID:0050451	Brugada syndrome	D053840	C1142166|C1721096	I49.8	Bangungut|Brugada type idiopathic ventricular fibrillation|Dream disease|Pokkuri death syndrome|sudden unexplained nocturnal death syndrome|SUNDS	19
+39	DOID:0050452	mevalonic aciduria	D054078	C0342731|C0398691|C1959626	M04.1	Mevalonate Kinase Deficiency	4
+40	DOID:0050453	lissencephaly	D054082	C0266463|C0266483	Q04.3		38
+41	DOID:0050454	periventricular nodular heterotopia	D054091	C1848213|C1868720		periventricular heterotopia	3
+42	DOID:0050460	Wolf-Hirschhorn syndrome	D054877	C0796117|C1956097	Q93.3	4p deletion syndrome|chromosome 4p16.3 deletion syndrome|PITT SYNDROME|Pitt-Rogers-Danks Syndrome	4
+43	DOID:0050466	Loeys-Dietz syndrome	D055947	C1836635|C2697932			5
+44	DOID:0050467	erythrokeratodermia variabilis	D056266	C0265961|C1851480		Erythrokeratodermia Figurata Variabilis|Greither Disease	4
+45	DOID:0050472	monilethrix	D056734	C0546966	Q84.1		4
+46	DOID:0050475	Weill-Marchesani syndrome	D056846	C0265313|C1869114|C1869115		congenital mesodermal dystrophy|GEMSS syndrome|Marchesani-Weill Syndrome|Mesodermal Dysmorphodystrophy, Congenital|Spherophakia Brachymorphia Syndrome	4
+47	DOID:0050477	Liddle syndrome	D056929	C0221043		Liddle's syndrome|Pseudoaldosteronism	2
+48	DOID:0050524	maturity-onset diabetes of the young	C562772	C0342276		Mason-type diabetes|MODY	14
+49	DOID:0050534	congenital stationary night blindness	C537743	C1306122		congenital essential nyctalopia	14
+50	DOID:0050535	exudative vitreoretinopathy		C0004608	H35.00	familial exudative vitreoretinopathy|FEVR	7
+51	DOID:0050540	Charcot-Marie-Tooth disease type 3				DEJERINE-SOTTAS NEUROPATHY|DEJERINE-SOTTAS SYNDROME	4
+52	DOID:0050541	Charcot-Marie-Tooth disease type 4					3
+53	DOID:0050544	hypermethioninemia	C564683				3
+54	DOID:0050545	visceral heterotaxy				heterotaxia|situs ambiguus	20
+55	DOID:0050548	hereditary sensory and autonomic neuropathy	D009477	C0027889	G60.8	hereditary sensory neuropathy|HSAN|HSN	2
+56	DOID:0050557	congenital muscular dystrophy		C2937300			31
+57	DOID:0050560	Walker-Warburg syndrome	D058494			cerebroocular dysplasia-muscular dystrophy syndrome|HARD syndrome	13
+58	DOID:0050561	Lennox-Gastaut syndrome	D065768			Lennox syndrome	8
+59	DOID:0050563	nonsyndromic deafness	C580334			nonsyndromic hearing loss|nonsyndromic hereditary hearing loss	144
+60	DOID:0050565	autosomal recessive nonsyndromic deafness			H90.3		2
+61	DOID:0050567	orofacial cleft					2
+62	DOID:0050568	spondylocostal dysostosis				costovertebral dysplasia|Jarcho-Levin syndrome|spondylothoracic dysostosis|spondylothoracic dysplasia	6
+63	DOID:0050572	cone-rod dystrophy			H35.5	cone-rod retinal dystrophy	42
+64	DOID:0050573	2-hydroxyglutaric aciduria	C535306				4
+65	DOID:0050576	Senior-Loken syndrome	C537580		Q61.5	Loken Senior syndrome|renal-retinal syndrome	6
+66	DOID:0050577	cranioectodermal dysplasia	C562966			Levin syndrome|Sensenbrenner syndrome	4
+67	DOID:0050585	congenital generalized lipodystrophy					7
+68	DOID:0050589	inflammatory bowel disease	D015212	C0021390			26
+69	DOID:0050590	severe congenital neutropenia			D70		9
+70	DOID:0050591	tooth agenesis	D000848	C0399352	K00.0	familial tooth agenesis|hypodontia|oligodontia|selective tooth agenesis	2
+71	DOID:0050592	asphyxiating thoracic dystrophy			Q77.2	Jeune syndrome|short-rib thoracic dysplasia with or without polydactyly|thoracic pelvic phalangeal dystrophy	11
+72	DOID:0050593	primary congenital glaucoma					2
+73	DOID:0050602	triple-A syndrome				AAAS|Achalasia-Addisonianism-Alacrimia syndrome|Allgrove Syndrome	3
+74	DOID:0050615	respiratory system cancer					36
+75	DOID:0050629	Aicardi-Goutieres syndrome		C0393591	G31.8	AGS|Cree encephalitis|pseudotoxoplasmosis syndrome	9
+76	DOID:0050632	oculocutaneous albinism	D016115		E70.3		11
+77	DOID:0050635	alternating hemiplegia of childhood	C536589		G98	AHC	2
+78	DOID:0050636	hereditary systemic amyloidosis 2				AMYLOIDOSIS, FAMILIAL RENAL|familial visceral amyloidosis|German type amyloidosis|OSTERTAG TYPE AMYLOIDOSIS|systemic nonneuropathic amyloidosis	11
+79	DOID:0050637	Finnish type amyloidosis				AGel amyloidosis|AMYLOIDOSIS, MERETOJA TYPE|gelsolin amyloidosis|Lattice corneal dystrophy type II	9
+80	DOID:0050639	primary cutaneous amyloidosis				familial primary localized cutaneous amyloidosis|PCA	14
+81	DOID:0050644	arterial calcification of infancy	C537440			generalized arterial calcification of infancy|idiopathic infantile arterial calcification|infantile arteriosclerosis	2
+82	DOID:0050650	familial atrial fibrillation				ATFB	21
+83	DOID:0050661	vitelliform macular dystrophy	D057826	C0339510	H35.5	VMD	2
+84	DOID:0050674	congenital bile acid synthesis defect			K76.8	3-beta-hydroxy-delta-5-C27-steroid oxidoreductase deficiency|CBA|cholestasis with delta(4)-3-oxosteroid-5-beta-reductase deficiency	2
+85	DOID:0050685	small cell carcinoma		C0334239		intermediate cell small cell carcinoma|Small cell carcinoma - intermediate cell|Small cell carcinoma, intermediate cell	2
+86	DOID:0050686	organ system cancer	D009371				168
+87	DOID:0050687	cell type cancer					98
+88	DOID:0050699	Dent disease	D057973	C0878681		Dent's disease|X-linked hypercalciuric nephrocalcinosis	2
+89	DOID:0050700	cardiomyopathy	D009202	C0033141|C0036529|C0878544	I42	Cardiomyopathies	123
+90	DOID:0050701	electroclinical syndrome				electro-clinical syndrome	5
+91	DOID:0050706	variable age at onset electroclinical syndrome					2
+92	DOID:0050710	3-methylcrotonyl-CoA carboxylase deficiency	C535308			3-Methylcrotonylglycinuria|3MCC deficiency|BMCC deficiency	2
+93	DOID:0050712	AGAT deficiency				arginine glycine amidinotransferase deficiency|Cerebral creatine deficiency syndrome 3	2
+94	DOID:0050718	vitamin metabolic disorder					3
+95	DOID:0050728	glycogen metabolism disorder					9
+96	DOID:0050730	coenzyme Q10 deficiency disease				COENZYME Q10 DEFICIENCY, PRIMARY	9
+97	DOID:0050731	vitamin B12 deficiency	D014806			cobalamin deficiency|hypocobalaminemia	2
+98	DOID:0050735	X-linked monogenic disease					8
+99	DOID:0050736	autosomal dominant disease					149
+100	DOID:0050737	autosomal recessive disease					153
+101	DOID:0050742	nicotine dependence	D014029	C0028043	F17	tobacco use disorder	4
+102	DOID:0050743	mature T-cell and NK-cell lymphoma				mature T-cell and natural killer cell lymphoma|NK-T cell lymphoma	5
+103	DOID:0050744	anaplastic large cell lymphoma					2
+104	DOID:0050745	diffuse large B-cell lymphoma	D016403			DLBCL	2
+105	DOID:0050747	DOID:0050747					3
+106	DOID:0050748	marginal zone lymphoma	D018442			marginal zone B-cell lymphoma	2
+107	DOID:0050749	peripheral T-cell lymphoma	D016411				5
+108	DOID:0050753	cerebellar ataxia	D002524				18
+109	DOID:0050755	spinocerebellar ataxia with axonal neuropathy 2				AOA2|ataxia with oculomotor apraxia type 2|autosomal recessive spinocerebellar ataxia 1|autosomal recessive spinocerebellar ataxia with axonal neuropathy 2|SCAN2|SCAR1|spinocerebellar ataxia with axonal neuropathy type 2	5
+110	DOID:0050757	deafness-dystonia-optic neuronopathy syndrome	C535808			Deafness Dystonia Optic Atrophy Syndrome|Deafness Dystonia Optic Neuronopathy Syndrome|deafness dystonia syndrome|Dystonia Deafness Syndrome|Jensen syndrome|Mohr-Tranebjaerg syndrome	2
+111	DOID:0050771	pheochromocytoma	D010673			phaeochromocytoma	6
+112	DOID:0050773	paraganglioma	D010235	C0030421		chemodectoma|glomus body tumor	9
+113	DOID:0050777	Joubert syndrome			Q04.3	JBTS	44
+114	DOID:0050778	Meckel syndrome		C0265215	Q61.9	Meckel-Gruber syndrome	8
+115	DOID:0050782	Zollinger-Ellison syndrome	D015043	C0043515	E16.4		3
+116	DOID:0050787	juvenile polyposis syndrome	C537702				2
+117	DOID:0050791	persistent Mullerian duct syndrome	C536665	C1849930		persistent Muellerian duct syndrome	2
+118	DOID:0050793	short QT syndrome					4
+119	DOID:0050795	cone dystrophy	D000077765			retinal cone dystrophy	3
+120	DOID:0050799	guanidinoacetate methyltransferase deficiency	C537622			Cerebral creatine deficiency syndrome 2|GAMT deficiency	2
+121	DOID:0050811	congenital adrenal hyperplasia	D000312	C0701163	E25	adrenal hyperplasia 1|congenital lipoid adrenal hyperplasia|lipoid CAH	2
+122	DOID:0050817	Stargardt disease	D000080362			STARGARDT DISEASE 1	4
+123	DOID:0050828	artery disease					71
+124	DOID:0050832	pyrimidine metabolic disorder					2
+125	DOID:0050855	renal fibrosis					2
+126	DOID:0050857	Perrault syndrome					6
+127	DOID:0050872	large cell neuroendocrine carcinoma					2
+128	DOID:0050881	inclusion body myopathy with Paget disease of bone and frontotemporal dementia	C563476			IBMPFD|inclusion body myopathy with Paget's disease of bone and frontotemporal dementia	3
+129	DOID:0050890	synucleinopathy				alpha Synucleinopathies|Synucleinopathies	20
+130	DOID:0050902	medulloblastoma	D008527|D018242	C0025149|C0206663|C1334410		brain medulloblastoma|CNS PNET|CPNET|infratentorial primitive neuroectodermal tumor|localized primitive neuroectodermal tumor|Medulloblastoma, histologically defined	4
+131	DOID:0050908	myelodysplastic syndrome	D009190	C2713368			4
+132	DOID:0050950	autosomal recessive cerebellar ataxia					3
+133	DOID:0050951	hereditary ataxia					19
+134	DOID:0050997	cerebellar ataxia, impaired intellectual development, and dysequilibrium syndrome		C0394006		CAMRQ|CAMRQ syndrome|cerebellar ataxia and mental retardation with or without quadrupedal locomotion|cerebellar ataxia, mental retardation, and disequilibrium syndrome|cerebellar ataxia, mental retardation, and dysequilibrium syndrome|DES|disequilibrium syndrome|dysequilibrium syndrome	4
+135	DOID:0060004	autoimmune disease of central nervous system					8
+136	DOID:0060005	autoimmune disease of endocrine system					5
+137	DOID:0060009	MHC class I deficiency				bare lymphocyte syndrome type I|BLS, TYPE I|BLSI|HLA CLASS I DEFICIENCY	3
+138	DOID:0060010	Omenn syndrome			D81.8	combined immunodeficiency with hypereosinophilia	6
+139	DOID:0060013	X-linked severe combined immunodeficiency	D053632	C1279481		gamma chain deficiency|SCID-X1|thymic epithelial hypoplasia|XSCID	2
+140	DOID:0060029	autoimmune disease of exocrine system					2
+141	DOID:0060031	autoimmune disease of gastrointestinal tract					7
+142	DOID:0060032	autoimmune disease of musculoskeletal system					45
+143	DOID:0060036	intrinsic cardiomyopathy					19
+144	DOID:0060037	developmental disorder of mental health					14
+145	DOID:0060038	specific developmental disorder					9
+146	DOID:0060039	autoimmune disease of skin and connective tissue					24
+147	DOID:0060040	pervasive developmental disorder		C0154451		Pervasive Child Development Disorders|pervasive development disorder	7
+148	DOID:0060041	autism spectrum disorder	D000067877				43
+149	DOID:0060050	autoimmune disease of blood					2
+150	DOID:0060051	autoimmune disease of cardiovascular system					2
+151	DOID:0060056	hypersensitivity reaction disease					5
+152	DOID:0060058	lymphoma	D008223	C0024299|C0598798	C85.9	lymphoid cancer	29
+153	DOID:0060060	non-Hodgkin lymphoma	D008228	C0024305	C85.9		18
+154	DOID:0060061	primary cutaneous T-cell non-Hodgkin lymphoma	D016410			cutaneous T cell lymphoma|cutaneous T-cell lymphoma	4
+155	DOID:0060063	sideroblastic anemia 1				sideroblastic anaemia 1|X-linked sideroblastic anaemia|X-linked sideroblastic anemia|XLSA	2
+156	DOID:0060083	immune system cancer					29
+157	DOID:0060084	cell type benign neoplasm					12
+158	DOID:0060085	organ system benign neoplasm					17
+159	DOID:0060089	endocrine organ benign neoplasm					8
+160	DOID:0060100	musculoskeletal system cancer				skeletal system cancer	12
+161	DOID:0060116	sensory system cancer					11
+162	DOID:0060118	thoracic disease					40
+163	DOID:0060121	integumentary system benign neoplasm					4
+164	DOID:0060122	integumentary system cancer					5
+165	DOID:0060158	acquired metabolic disease					56
+166	DOID:0060159	organic acidemia				organic acid metabolism disorder|organic aciduria	5
+167	DOID:0060162	dentatorubral-pallidoluysian atrophy	D020191	C0751781		DRPLA|Haw River Syndrome|Naito-Oyanagi disease	5
+168	DOID:0060167	seasonal affective disorder	D016574			winter depression	7
+169	DOID:0060170	generalized epilepsy with febrile seizures plus	C565808		G40.3	GEFS+	7
+170	DOID:0060178	familial hemiplegic migraine	D020325	C0477373	G43.8		4
+171	DOID:0060180	colitis	D003092	C0009319	K52.9		15
+172	DOID:0060196	amyotrophic lateral sclerosis type 4			G12.2	ALS4|amyotrophic lateral sclerosis 4|amyotrophic lateral sclerosis 4, juvenile|dHMN with upper motor neuron signs|distal hereditary motor neuropathy with pyramidal features|distal hereditary motor neuropathy with upper motor neuron signs	2
+173	DOID:0060221	Maffucci syndrome	D004687		Q78.4		2
+174	DOID:0060224	atrial fibrillation	D001281	C0004238		A-fib|AFib	15
+175	DOID:0060225	3MC syndrome			Q87.8	craniofacial-ulnar-renal syndrome|oculopalatoskeletal syndrome	3
+176	DOID:0060227	Adams-Oliver syndrome	C538225	C0265268		Adams Oliver syndrome	6
+177	DOID:0060229	Baraitser-Winter syndrome					2
+178	DOID:0060232	branchiootic syndrome	C537104	C4273131		BO syndrome|BOR|branchiootic dysplasia	3
+179	DOID:0060233	cardiofaciocutaneous syndrome	C535579		Q87.8	cardio-facial-cutaneous syndrome|CFC syndrome	4
+180	DOID:0060234	Carpenter syndrome	C563187	C1275078		acrocephalopolysyndactyly type II	2
+181	DOID:0060236	xanthinuria		C0220988		classic xanthinuria|hereditary xanthinuria|xanthine dehydrogenase deficiency|xanthine oxidase deficiency	2
+182	DOID:0060239	Van der Woude syndrome	C536528	C0175697	Q38.0	lip-pit syndrome	2
+183	DOID:0060240	UV-sensitive syndrome	C563466				3
+184	DOID:0060241	3-M syndrome	C535314	C1848862|C3280146		dolichospondylic dysplasia|gloomy face syndrome|Le Merrer syndrome|Miller-McKusick-Malvaux syndrome|three M syndrome|Yakut short stature syndrome	3
+185	DOID:0060248	Simpson-Golabi-Behmel syndrome type 1	C537340	C0796154		bulldog syndrome|DGSX Golabi-Rosen syndrome|Golabi-Rosen syndrome|Sara Angers syndrome|SGB syndrome|Simpson dysmorphia syndrome|X-linked dysplasia gigantism syndrome	4
+186	DOID:0060254	Robinow syndrome	C562492	C0265205	Q87.19	acral dysostosis with facial and genital abnormalities|fetal face syndrome|Robinow dwarfism	8
+187	DOID:0060256	Dowling-Degos disease	C562924	C0406811|C3714534		dark dot disease|reticular pigment anomaly of flexures	4
+188	DOID:0060264	pontocerebellar hypoplasia	C580383	C0266468		PCH	10
+189	DOID:0060284	paroxysmal nocturnal hemoglobinuria	D006457	C0019050|C0024790|C0086774	D59.5|D59.6		3
+190	DOID:0060285	parietal foramina	C566826	C1868598		Caitlin marks|enlarged parietal foramina|hereditary cranium bifidum	2
+191	DOID:0060294	cold-induced sweating syndrome	C536214	C1832409		Crisponi syndrome|Sohar-Crisponi syndrome	2
+192	DOID:0060306	Meier-Gorlin syndrome	C538012	C1868684		ear-patella-short stature syndrome	5
+193	DOID:0060307	autosomal dominant intellectual developmental disorder				autosomal dominant mental retardation|autosomal dominant non-syndromic mental retardation	3
+194	DOID:0060314	persistent generalized lymphadenopathy				PGL	2
+195	DOID:0060318	acute promyelocytic leukemia	D015473	C0023487	C92.4	acute myeloblastic leukaemia type 3|acute myeloblastic leukemia type 3|acute myeloid leukaemia M3|acute myeloid leukemia M3|acute promyelocytic leukaemia	8
+196	DOID:0060340	ciliopathy					32
+197	DOID:0060358	multiple acyl-CoA dehydrogenase deficiency	D054069	C0268596|C1856401|C1856403|C1856405	E71.313	electron transfer flavoprotein deficiency|electron transfer flavoprotein ubiquinone oxidoreductase deficiency|glutaric acidemia type 2|glutaric aciduria type 2|MAD deficiency|MADD	5
+198	DOID:0060366	Hennekam syndrome	C537255	C0340834		Hennekam lymphangiectasia-lymphedema syndrome|lymphedem-lymphangiectasia-intellectual disability syndrome	3
+199	DOID:0060379	acrofacial dysostosis					2
+200	DOID:0060388	chromosomal deletion syndrome					21
+201	DOID:0060404	chromosome 17q12 deletion syndrome			Q93.5	17q12 microdeletion syndrome	2
+202	DOID:0060407	chromosome 18q deletion syndrome	C536580		Q93.5	18q- syndrome|deletion 18q|monosomy 18q	3
+203	DOID:0060410	chromosome 1p36 deletion syndrome	C535362	C1842870		1p36 deletion syndrome|deletion 1p36|monosomy 1p36|subtelomeric 1p36 deletion	9
+204	DOID:0060411	chromosome 1q21.1 deletion syndrome			Q93.5	1q21.1 microdeletion syndrome|monosomy 1q21.1	8
+205	DOID:0060426	chromosome 19p13.13 deletion syndrome					6
+206	DOID:0060429	chromosomal duplication syndrome					14
+207	DOID:0060440	epithelial and subepithelial dystrophy					3
+208	DOID:0060449	gelatinous drop-like corneal dystrophy	C535480	C0339273		corneal amyloidosis|GDCD|primary familial amyloidosis of the cornea|subepithelial amyloidosis of the cornea	3
+209	DOID:0060451	Meesmann corneal dystrophy	D053559	C0339277	H18.52	juvenile hereditary epithelial dystrophy|MECD|Stocker-Holt dystrophy	2
+210	DOID:0060464	Feingold syndrome	C537734		Q87.8	digital anomalies with short palpebral fissures and atresia of esophagus or duodenum|FGLDS|microcephaly-digital anomalies-normal intelligence syndrome|microcephaly-oculo-digito-esophageal-duodenal syndrome|MODED syndrome|oculo-digito-esophageal-duodenal syndrome|ODED syndrome	3
+211	DOID:0060465	fibrochondrogenesis	C562524	C0265282			2
+212	DOID:0060469	Miller-Dieker lissencephaly syndrome	D054221	C0265219	Q93.88	MDS|Miller-Dieker syndrome	3
+213	DOID:0060473	Kabuki syndrome	C537705	C0796004	Q89.81	Kabuki make up syndrome|KMS|Niikawa-Kuroki syndrome	2
+214	DOID:0060479	Shwachman-Diamond syndrome	D000081003		D61.0	pancreatic insufficiency and bone marrow dysfunction|Shwachman syndrome|Shwachman-Bodian-Diamond syndrome|Shwachman-Diamond type metaphyseal dysplasia	4
+215	DOID:0060496	respiratory allergy				airway allergy	5
+216	DOID:0060502	gastrointestinal allergy					2
+217	DOID:0060513	fish allergy					2
+218	DOID:0060536	mitochondrial complex I deficiency	C537475	C1838979		isolated mitochondrial respiratory chain complex I deficiency|isolated NADH-coenzyme Q reductase deficiency|isolated NADH-CoQ reductase deficiency|isolated NADH-ubiquinone reductase deficiency	42
+219	DOID:0060564	spinal disease					8
+220	DOID:0060589	Yunis-Varon syndrome	C536719	C1857663		cleidocranial dysplasia with micrognathia, absent thumbs, and distal aphalangia|cleidocranial dysplasia-micrognathia-absent thumbs syndrome	2
+221	DOID:0060610	megacystis-microcolon-intestinal hypoperistalsis syndrome	C536138	C1608393		Berdon syndrome|Megacystis microcolon intestinal hypoperistalsis syndrome|megacystis-microcolon-intestinal hypoperistalsis syndrome, MMIH|visceral myopathy	4
+222	DOID:0060639	permanent neonatal diabetes mellitus	C563425			PDMI|permanent diabetes mellitus of infancy|PNDM	5
+223	DOID:0060645	chronic recurrent multifocal osteomyelitis	C535456		M86.3	chronic multifocal osteomyelitis|CRMO	3
+224	DOID:0060655	autosomal recessive congenital ichthyosis	D017490	C0079154		ARCI|lamellar ichthyosis|non bullous congenital ichthyosiform erythroderma	10
+225	DOID:0060669	cerebral cavernous malformation				cavernous angiomatous malformations|cerebral capillary malformations|familial cavernous angioma	3
+226	DOID:0060673	Peters anomaly	C537884		Q13.4		5
+227	DOID:0060674	catecholaminergic polymorphic ventricular tachycardia	C536334		I47.2		8
+228	DOID:0060681	autosomal dominant nocturnal frontal lobe epilepsy	C579932			ENFL	9
+229	DOID:0060695	hyperekplexia	D000071017		G25.8	congenital stiff man syndrome|familial startle disease|hereditary hyperekplexia|Kok disease|startle disease	3
+230	DOID:0060704	lymphoproliferative syndrome				Combined immunodeficiency due to ITK deficiency	2
+231	DOID:0060713	autosomal recessive congenital ichthyosis 4B			Q80.4	ARCI4B|harlequin ichthyosis|harlequin type ichthyosis congenita|harlequin type ichthyosis fetalis	3
+232	DOID:0060733	junctional epidermolysis bullosa with pyloric atresia			Q81.8	Carmi syndrome|epidermolysis bullosa junctionalis with pyloric atresia|JEB-PA|junctional epidermolysis bullosa-pyloric atresia syndrome	3
+233	DOID:0060748	familial temporal lobe epilepsy 1				ETL1|partial epilepsy with auditory features	4
+234	DOID:0060775	microvillus inclusion disease	C537470		P78.3	congenital familial protracted diarrhea with enterocyte brush-border abnormalities|congenital microvillus atrophy|Davidson disease|diarrhea 2 with microvillus atrophy|intractable diarrhea of infancy|MVD	2
+235	DOID:0060794	hypomyelinating leukodystrophy 7			G11.1	ataxia-delayed dentition-hypomyelination syndrome; odontoleukodystrophy|dentoleukoencephalopathy|HLD7|hypomyelination-cerebellar atrophy-hypoplasia of the corpus callosum syndrome|leukodystrophy with oligodontia|leukoencephalopathy-ataxia-hypodontia-hypomyelination syndrome|TACH syndrome|tremor-ataxia-central hypomyelination syndrome	2
+236	DOID:0060831	Griscelli syndrome			E70.3	Chediak-Higashi-like syndrome|Griscelli-Prunieras syndrome|partial albinism-immunodeficiency syndrome	4
+237	DOID:0060844	Norrie disease	C537849	C0266526		atrophia bulborum hereditaria|Episkopi blindness|Norrie-Warburg disease	2
+238	DOID:0060851	pemphigus vulgaris	D010392	C0030809	L10.0	familial pemphigus vulgaris	2
+239	DOID:0060856	right atrial isomerism			Q20.6	asplenia with cardiovascular anomalies|Ivemark syndrome	20
+240	DOID:0060857	septooptic dysplasia	D025962	C0338503		De Morsier syndrome|septo-optic dysplasia|SOD	4
+241	DOID:0060861	microphthalmia with limb anomalies	C537769		Q87.2	anophthalmia-syndactyly syndrome|MLA|OAS|ophthalmoacromelic syndrome|Waardenburg anophthalmia syndrome	4
+242	DOID:0060868	leukoencephalopathy with vanishing white matter			E75.2	CACH|CACH/VWM|childhood ataxia with central nervous system hypomyelination|ovarioleukodystrophy|vanishing white matter leukodystrophy	5
+243	DOID:0060870	isolated growth hormone deficiency	D004393	C0013338	E23.0	congenital IGHD|congenital isolated GH deficiency|congenital isolated growth hormone deficiency|familial isolated growth hormone deficiency|IGHD|non-acquired isolated growth hormone deficiency	3
+244	DOID:0060877	bullous congenital ichthyosiform erythroderma	D053560	C0432306		bullous type ichthyosis|ichthyosis bullosa of Siemens|superficial epidermolytic ichthyosis	2
+245	DOID:0060888	transient myeloproliferative syndrome			D47.7	MST|TAM|transient abnormal myelopoiesis|transient leukemia|transient leukemia of Down syndrome|transient myeloproliferative disease	2
+246	DOID:0060894	early-onset Parkinson's disease				early-onset Parkinson disease|Young-onset Parkinson disease	2
+247	DOID:0060901	lymphoplasmacytic lymphoma	D008258	C0024419|C2936755	C88.0	lymphoplasmacytic lymphoma with IgM gammopathy|Waldenstroem's macroglobulinemia|Waldenstrom Macroglobulinemia	2
+248	DOID:0060903	thrombosis	D013927				15
+249	DOID:0060941	interstitial lung disease 1				Idiopathic pulmonary fibrosis	25
+250	DOID:0060963	DOID:0060963					3
+251	DOID:0070004	myeloid neoplasm					12
+252	DOID:0070027	CST3-related cerebral amyloid angiopathy				Amyloidosis VI|Amyloidosis, Cerebroarterial, Icelandic Type|Cerebral Hemorrhage, Hereditary, with Amyloidosis, Icelandic Variant|HCHWA|Hereditary Cerebral Hemorrhage with Amyloidosis, Icelandic Variant	4
+253	DOID:0070028	APP-related cerebral amyloid angiopathy				Amyloidosis, Cerebroarterial, App-Related|Amyloidosis, Hereditary, With Cerebral Hemorrhage, Dutch Variant|Cerebral Amyloid Angiopathy, App-Related, Arctic Variant|Cerebral Amyloid Angiopathy, App-Related, Dutch Variant|Cerebral Amyloid Angiopathy, App-Related, Flemish Variant|Cerebral Amyloid Angiopathy, App-Related, Iowa Variant|Cerebral Amyloid Angiopathy, App-Related, Italian Variant|HCHWAD	5
+254	DOID:0070029	ITM2B-related cerebral amyloid angiopathy 1				Cerebral Amyloid Angiopathy, British Type|Familial British Dementia|FBD|Presenile Dementia with Spastic Ataxia	12
+255	DOID:0070030	ITM2B-related cerebral amyloid angiopathy 2				Cerebellar Ataxia, Cataract, Deafness, and Dementia Or Psychosis|Familial Danish Dementia|FDD|Heredopathia Ophthalmootoencephalica|HOOE	13
+256	DOID:0070098	oculocutaneous albinism type IV				OCA4	2
+257	DOID:0070161	hereditary sensory and autonomic neuropathy type 2		C0020072		hereditary sensory and autonomic neuropathy type II|hereditary sensory neuropathy type 2|hereditary sensory neuropathy type II|HSAN2|HSN2	4
+258	DOID:0070162	hereditary sensory and autonomic neuropathy type 1		C0020071		hereditary sensory and autonomic neuropathy type I|hereditary sensory neuropathy type 1|hereditary sensory neuropathy type I|HSAN1|HSN1	2
+259	DOID:0070198	Miyoshi muscular dystrophy	C537480			Miyoshi myopathy	2
+260	DOID:0070221	progressive familial intrahepatic cholestasis		C0268312		Byler disease|PFIC	3
+261	DOID:0070227	intrahepatic cholestasis of pregnancy	C535932			gravidic intrahepatic cholestasis|ICP|pregnancy related cholestasis|recurrent intrahepatic cholestasis of pregnancy	5
+262	DOID:0070230	benign recurrent intrahepatic cholestasis				BRIC|Summerskill-Walshe-Tygstrup syndrome	2
+263	DOID:0070296	autosomal recessive primary microcephaly				MCPH	9
+264	DOID:0070329	mitochondrial DNA depletion syndrome				mtDNA depletion syndrome	3
+265	DOID:0070330	multiple mitochondrial dysfunctions syndrome	C565304			fatal multiple mitochondrial dysfunction syndrome	2
+266	DOID:0070348	spinal muscular atrophy with lower extremity predominant				spinal muscular atrophy with lower extremity predominance	2
+267	DOID:0070431	hyperphosphatasia with impaired intellectual development syndrome	C565495	C1855923		HPMRS|hyperphosphatasia with mental retardation syndrome|Mabry disease|Mabry syndrome	3
+268	DOID:0070476	diphthamide deficiency syndrome				craniofacial dysplasia-short stature-ectodermal anomalies-intellectual disability syndrome|DEDSSH|developmental delay with short stature, dysmorphic facial features, and sparse hair	2
+269	DOID:0080000	muscular disease					38
+270	DOID:0080001	bone disease	D001847	C0005940	M89.9	skeletal disease	87
+271	DOID:0080005	bone remodeling disease					14
+272	DOID:0080006	bone development disease					37
+273	DOID:0080007	bone deterioration disease					5
+274	DOID:0080009	X-linked dominant disease					2
+275	DOID:0080010	bone structure disease					4
+276	DOID:0080011	bone resorption disease	D001862				5
+277	DOID:0080012	X-linked recessive disease					5
+278	DOID:0080014	chromosomal disease					35
+279	DOID:0080033	craniometaphyseal dysplasia					2
+280	DOID:0080043	achondrogenesis	C579878				3
+281	DOID:0080046	Stickler syndrome					7
+282	DOID:0080070	mucolipidosis II alpha/beta				I-cell disease|inclusion-cell disease|mucolipidosis II	2
+283	DOID:0080071	mucolipidosis III alpha/beta				mucolipidosis III|pseudo-Hurler polydystrophy	2
+284	DOID:0080072	intestinal pseudo-obstruction	D007418	C0021847		Chronic intestinal pseudo-obstruction|neuronal intestinal dysplasia	5
+285	DOID:0080102	congenital myopathy 4A				autosomal dominant congenital myopathy 4A|CFTD|congenital fiber-type disproportion	6
+286	DOID:0080108	myoglobinuria	D009212				2
+287	DOID:0080110	contractures, pterygia, and spondylocarpotarsal fusion syndrome	C537377			multiple pterygium syndrome	4
+288	DOID:0080123	mitochondrial DNA depletion syndrome 4b				mitochondrial neurogastrointestinal encephalopathy syndrome	3
+289	DOID:0080143	congenital fibrosis of the extraocular muscles	C580012				4
+290	DOID:0080154	short chain acyl-CoA dehydrogenase deficiency				SCADD	2
+291	DOID:0080165	myeloid and lymphoid neoplasms associated with PDGFRA rearrangement				Myeloid and Lymphoid Neoplasms with PDGFRA Rearrangement	2
+292	DOID:0080172	poor metabolism of thiopurines	C536512			thiopurine S-methyltransferase deficiency|TPMT deficiency	2
+293	DOID:0080199	colorectal carcinoma	D015179	C0009402			2
+294	DOID:0080205	congenital anomalies of the kidney and urinary tract	C566906			CAKUT|congenital anomalies of kidney and urinary tract|MCDK|Multicystic kidney dysplasia|Renal or urinary tract malformation	17
+295	DOID:0080208	metabolic dysfunction-associated steatotic liver disease	D065626			MAFLD|MASLD|metabolic dysfunction-associated fatty liver disease|metabolic dysfunction-related steatotic liver disease|metabolic-associated fatty liver disease|NAFL|NAFLD|non-alcoholic fatty liver	10
+296	DOID:0080299	partial lipodystrophy					3
+297	DOID:0080301	atypical hemolytic-uremic syndrome	D065766				9
+298	DOID:0080307	myofibrillar myopathy	C580316				8
+299	DOID:0080315	megalencephalic leukoencephalopathy with subcortical cysts	C536141	C1858854	G93.42	megalencephalic leukodystrophy megalencephaly-cystic leukodystorphy syndrome|vacuolating megalencephalic leukoencephalopathy with subcortical cysts	2
+300	DOID:0080322	polycystic kidney disease					3
+301	DOID:0080344	blepharocheilodontic syndrome	C536188			Blepharo-cheilo-odontic syndrome	2
+302	DOID:0080354	Phelan-McDermid syndrome	C536801			22q13.3 deletion syndrome|monosomy 22q13 syndrome	3
+303	DOID:0080355	hepatobiliary system cancer					28
+304	DOID:0080366	desmoid tumor	D018222				2
+305	DOID:0080377	peroxisomal biogenesis disorder					4
+306	DOID:0080439	developmental and epileptic encephalopathy 14				DEE14|early infantile epileptic encephalopathy 14	25
+307	DOID:0080488	mucolipidosis					3
+308	DOID:0080524	thyroid gland adenocarcinoma					2
+309	DOID:0080525	differentiated high-grade thyroid carcinoma				differentiated thyroid gland carcinoma	2
+310	DOID:0080531	dedifferentiated liposarcoma					2
+311	DOID:0080535	hypermanganesemia with dystonia					2
+312	DOID:0080541	hyperprolinemia					2
+313	DOID:0080551	Naxos disease	C538346				3
+314	DOID:0080577	polygenic disease					8
+315	DOID:0080578	digenic disease					8
+316	DOID:0080599	Coronavirus infectious disease					17
+317	DOID:0080600	COVID-19	D000086382	C5203670	U07.1	2019 Novel Coronavirus (2019-nCoV)|2019-nCoV infection|COVID19|SARS-CoV-2 infection	17
+318	DOID:0080620	familial glucocorticoid deficiency					5
+319	DOID:0080632	Fazio-Londe disease	D010244			riboflavin transporter deficiency neuronopathy	2
+320	DOID:0080665	warfarin resistance					7
+321	DOID:0080666	warfarin sensitivity	C567080				5
+322	DOID:0080688	mosaic variegated aneuploidy syndrome	C536987				3
+323	DOID:0080690	RASopathy				RAS/mitogen-activated protein kinase syndrome	8
+324	DOID:0080697	Opitz GBBB syndrome				Opitz G/BBB Syndrome|Opitz GBBB syndrome type I	3
+325	DOID:0080745	polymyositis	D017285				2
+326	DOID:0080764	hereditary diffuse gastric cancer	D013274				2
+327	DOID:0080784	urinary tract infection	D014552		N39.0	UTI	2
+328	DOID:0080796	core binding factor acute myeloid leukemia					10
+329	DOID:0080809	chronic asthma					4
+330	DOID:0080811	extrinsic asthma				atopic asthma	4
+331	DOID:0080831	subjective cognitive decline					2
+332	DOID:0080832	mild cognitive impairment					3
+333	DOID:0080841	pemphigoid					2
+334	DOID:0080850	pemphigus foliaceus	D010392	C0263313	L10.2	pemphigus foliaceous	2
+335	DOID:0080851	IgA pemphigus		C1274167			3
+336	DOID:0080852	paraneoplastic pemphigus		C1112570	L10.81		2
+337	DOID:0080855	Parkinsonism					3
+338	DOID:0080883	vitamin D-dependent rickets		C0221468	E55.0		4
+339	DOID:0080918	polymicrogyria	D065706				2
+340	DOID:0080926	7q11.23 duplication syndrome				7q11.23 microduplication syndrome|chromosome 7q11.23 duplication syndrome|William-Beuren region duplication syndrome	2
+341	DOID:0080933	immunoglobulin light chain amyloidosis	D000075363		E85.81	AL amyloidosis|Amyloidosis primary systemic|Light chain amyloidosis|Primary AL amyloidosis|Primary systemic AL amyloidosis|Primary systemic amyloidosis|Systemic AL amyloidsis	2
+342	DOID:0080942	anauxetic dysplasia	C538256				2
+343	DOID:0080957	primary hypoalphalipoproteinemia 1				familial HDL deficiency|familial hypoalphalipoproteinemia	2
+344	DOID:0080991	congenital myopathy 1B				autosomal recessive congenital myopathy 1B|multiminicore disease	2
+345	DOID:0081013	severe COVID-19					5
+346	DOID:0081044	frontonasal dysplasia	C538065				3
+347	DOID:0081075	Marsili syndrome		C4538468		congenital analgesia|congenital insensitivity to pain	2
+348	DOID:0081077	ectodermal dysplasia and immune deficiency				Anhidrotic ectodermal dysplasia with immune deficiency|Ectodermal dysplasia, hypohidrotic, with immune deficiency	2
+349	DOID:0081127	mandibuloacral dysplasia					2
+350	DOID:0081267	graft-versus-host disease	D006086			graft versus host disease|GvHD	5
+351	DOID:0081292	traumatic brain injury					4
+352	DOID:0081312	T-cell non-Hodgkin lymphoma	D016399	C0079772			7
+353	DOID:0081329	glycogen storage disease I	D005953	C0017920	E74.01	deficiency of glucose-6-phosphatase|Glycogen storage disease 1|glycogen storage disease type I|glycogenosis type I|von Gierke disease|von Gierke's disease	2
+354	DOID:0081332	progeroid syndrome				progeroid disease|progeroid syndromes	2
+355	DOID:0081337	congenital myopathy					4
+356	DOID:0081370	LADD syndrome				Lacrimo-auriculo-dento-digital (LADD) syndrome|lacrimoauriculodentodigital syndrome	3
+357	DOID:0081388	primary progressive aphasia					2
+358	DOID:0081390	progressive non-fluent aphasia	D057178			Agramatic variant of primary progressive aphasia|nonfluent agrammatic PPA	2
+359	DOID:0081391	semantic dementia				semantic variant of primary progressive aphasia|semantic variant PPA	2
+360	DOID:0081420	familial focal epilepsy with variable foci				DEPDC5-related epilepsy	3
+361	DOID:0081445	sickle cell disease	D006450	C0019034	D57.2		2
+362	DOID:0081452	large B-cell lymphoma					3
+363	DOID:0090001	Fraser syndrome	D058497		Q87.0	cryptophthalmos with other malformations	3
+364	DOID:0090016	chromosome 5q deletion syndrome	C535323		D46.7	5q- syndrome, refractory macrocytic anemia due to 5q deletion|myelodysplastic syndrome associated with isolated del(5q) chromosome abnormality	3
+365	DOID:0090018	TNF receptor–associated periodic syndrome			E85.0	autosomal dominant familial periodic fever|familial Hibernian fever|FHF|FPF|hibernian fever|TRAPS|tumor necrosis factor receptor associated periodic syndrome	5
+366	DOID:0090019	sitosterolemia	C537345	C0342907		phytosterolemia	2
+367	DOID:0090029	CINCA Syndrome	D056587		E85.0	chronic infantile neurological cutaneous articular syndrome|chronic neurologic cutaneous and articular syndrome|cryopyrin-associated periodic syndrome 3|infantile-onset multisystem inflammatory disease|IOMID syndrome|neonatal-onset multisystem inflammatory disease|NOMID syndrome|Prieur-Griscelli syndrome	3
+368	DOID:0090053	episodic kinesigenic dyskinesia 1	C537180		G24.8	Paroxysmal kinesigenic choreoathetosis	6
+369	DOID:0090070	hypogonadotropic hypogonadism	D007006		E23.0	congenital idiopathic hypogonadotropic hypogonadism|hypogonadotropism|isolated congenital gonadotropin deficiency	12
+370	DOID:0090109	autosomal dominant hypocalcemia			E20.8	HYPOC	3
+371	DOID:0090112	Nasu-Hakola disease	C536329	C1857316		NHD|PLO-SL|PLOSL|polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy|presenile dementia with bone cysts|progressive dementia with lipomembranous polycystic osteodysplasia; brain-bone-fat disease	2
+372	DOID:0090116	spondylocarpotarsal synostosis syndrome	C535780		Q76.4	congenital scoliosis with unilateral unsegmented bar|congenital synspondylism|SCT|spondylocarpotarsal syndrome|spondylocarpotarsal synostosis|vertebral fusion with carpal coalition	2
+373	DOID:0090127	camptodactyly-arthropathy-coxa vara-pericarditis syndrome	C537560	C1859690		arthropathy-camptodactyly syndrome|CACP|CACP syndrome|camptodactyly-arthropathy-pericarditis syndrome|CAP syndrome|congenital familial hypertrophic synovitis|familial fibrosing serositis|Jacobs syndrome	3
+374	DOID:0110184	Charcot-Marie-Tooth disease type 4J			G60.0	autosomal recessive Charcot-Marie-Tooth disease type 4J|CMT4J	2
+375	DOID:0110274	autosomal recessive limb-girdle muscular dystrophy			G71.0		2
+376	DOID:0110277	autosomal recessive limb-girdle muscular dystrophy type 2C			G71.0	autosomal recessive Duchenne-like muscular dystrophy type 1|deficiency of sarcoglycan gamma|DMDA1|gamma-sarcoglycanopathy|LGMD2C|limb-girdle muscular dystrophy due to gamma-sarcoglycan deficiency|Maghrebian myopathy|muscular dystrophy, limb-girdle, type 2C	2
+377	DOID:0110278	autosomal recessive limb-girdle muscular dystrophy type 2D			G71.0	Alpha-sarcoglycanopathy|DMDA2|Duchenne-like autosomal recessive muscular dystrophy type 2|LGMD2D|muscular dystrophy, limb-girdle, type 2D|primary adhalinopathy	2
+378	DOID:0110279	autosomal recessive limb-girdle muscular dystrophy type 2E			G71.0	Beta-sarcoglycanopathy|LGMD2E|Limb-girdle muscular dystrophy due to beta-sarcoglycan deficiency|muscular dystrophy, limb-girdle, type 2E	2
+379	DOID:0110280	autosomal recessive limb-girdle muscular dystrophy type 2F			G71.0	delta-sarcoglycanopathy|LGMD2F|limb-girdle muscular dystrophy due to delta-sarcoglycan deficiency	2
+380	DOID:0110630	Wolfram syndrome 2	C565733		E13.8	WFS2	2
+381	DOID:0110644	long QT syndrome 1			I45.8	LQT1|ventricular fibrillation with prolonged QT interval	3
+382	DOID:0110645	long QT syndrome 2	C563614		I45.8	LQT2	3
+383	DOID:0110646	long QT syndrome 3	C565840		I45.8	LQT3	3
+384	DOID:0110647	long QT syndrome 5	C566766		I45.8	LQT5	2
+385	DOID:0110699	hypotrichosis 2	C564143			HTSS1|hypotrichosis simplex of the scalp 1|HYPT2|Spanish type hypotrichosis	2
+386	DOID:0110703	hypotrichosis 6	C564312			autosomal recessive localized hypotrichosis|Hypotrichosis, Localized, Autosomal Recessive 1|HYPT6|LAH1|Monilethrix-like hypotrichosis	3
+387	DOID:0110731	neuronal ceroid lipofuscinosis 3			E75.4	Batten disease|CLN3|juvenile neuronal ceroid lipofuscinosis	3
+388	DOID:0110802	hereditary spastic paraplegia 50				adaptor protein complex 4 deficiency|AP-4 deficiency syndrome|AP-4-Associated Hereditary Spastic Paraplegia|autosomal recessive spastic paraplegia 50|SPG50	2
+389	DOID:0110826	Usher syndrome type 1		C1568247	Q99.811	US1|USH1	2
+390	DOID:0110861	autosomal recessive polycystic kidney disease	D017044	C0085548	Q61.1	AR-PKD	2
+391	DOID:0110865	congenital stationary night blindness 1B				autosomal recessive complete congenital stationary night blindness|congenital stationary night blindness 1B autosomal recessive|CSNB1B	6
+392	DOID:0111044	gray platelet syndrome	D055652	C0272302	D69.1	BDPLT4|GPS|platelet alpha-granule deficiency|platelet-type bleeding disorder 4	2
+393	DOID:0111046	platelet-type bleeding disorder 10				BDPLT10|CD36 deficiency|platelet glycoprotein IV deficiency	2
+394	DOID:0111063	hyperphosphatemic familial tumoral calcinosis			M11.2	cortical hyperostosis with hyperphosphatemia|familial hyperphosphatemic tumoral calcinosis/hyperphosphatemic hyperostosis syndrome|familial Teutschlaender disease|HFTC|hypercalcemic tumoral calcinosis|hyperostosis with hyperphosphatemia|hyperphosphatemia hyperostosis|hyperphosphatemia hyperostosis syndrome	3
+395	DOID:0111073	progressive familial heart block				familial Lenegre disease|familial Lev disease|familial Lev-Lenegre disease|familial PCCD|familial progressive heart block|hereditary bundle branch defect|PFHB	4
+396	DOID:0111139	mitochondrial complex III deficiency	C565128				9
+397	DOID:0111148	isolated ectopia lentis	C536184|D004479	C0013581|C2746069	Q12.1	familial ectopia lentis|IEL	2
+398	DOID:0111153	congenital mirror movement disorder		C5191311		familial congenital controlateral synkinesia|familial congenital mirror movements|hereditary congenital controlateral synkinesia|hereditary congenital mirror movements|isolated congenital controlateral synkinesia|isolated congenital mirror movements	3
+399	DOID:0111156	spermatogenic failure 9				globozoospermia|male infertility due to round-headed spermatozoa	4
+400	DOID:0111157	Castleman disease	C536362|D005871	C0017531|C2931179	D47.Z2	angiofollicular lymph hyperplasia|angiofollicular lymph node hyperplasia|giant lymph node hyperplasia|lymphoid hamartoma	2
+401	DOID:0111162	epidermal nevus	C580062			nonepidermolytic keratinocytic nevus	6
+402	DOID:0111165	molybdenum cofactor deficiency	C535811		E72.1	combined deficiency of sulfite oxidase, xanthine dehydrogenase and aldehyde oxidase|MOCOD	4
+403	DOID:0111169	subcortical band heterotopia	D054221	C1848201		band heterotopia|double cortex syndrome|HeCo|heterotopic cortex|subcortical laminar heterotopia	2
+404	DOID:0111198	autosomal dominant distal hereditary motor neuronopathy				autosomal dominant dHMN|autosomal dominant distal hereditary motor neuropathy|autosomal dominant distal spinal muscular atrophy	2
+405	DOID:0111203	autosomal dominant distal hereditary motor neuronopathy 5	C563443	C1833308		DHMN5|distal hereditary motor neuronopathy type 5|distal hereditary motor neuronopathy type 5A|distal hereditary motor neuropathy type V|distal HMN V|distal HMN VA|distal spinal muscular atrophy type V|distal spinal muscular atrophy type VA	3
+406	DOID:0111206	autosomal dominant distal hereditary motor neuronopathy 2	C580044	C3711384		autosomal dominant adult spinal muscular atrophy IIA|distal hereditary motor neuronopathy type 2|distal hereditary motor neuronopathy type 2A|distal hereditary motor neuropathy type II|distal hereditary motor neuropathy type IIA|HMN II|HMN IIA|HMN2	4
+407	DOID:0111276	sensory ataxic neuropathy, dysarthria, and ophthalmoparesis	C537583	C1843851		autosomal recessive sensory ataxic neuropathy with mitochondrial DNA deletions|SANDO	2
+408	DOID:0111277	mitochondrial trifunctional protein deficiency	C566945	C1969443		MTPD|TFP deficiency|TFPD	2
+409	DOID:0111278	histiocytosis-lymphadenopathy plus syndrome	C538322			cutaneous hyperpigmentation with hypertrichosis, hepatosplenomegaly, heart anomalies, and hypogonadism with or without hearing loss|Faisalabad histiocytosis|familial Rosai-Dorfman disease|H syndrome|histiocytosis and lymphadenopathy with or without cutaneous, cardiac, and/or endocrine features, joint contractures and/or deafness|histiocytosis with joint contractures and sensorineural deafness|HJCD|PHID	3
+410	DOID:0111339	Vohwinkel syndrome	C536457	C0265964		congenital deafness with keratopachydermia and constrictions fo fingers and toes|keratoderma hereditarium mutilans|KHM|mutilating keratoderma of Vohwinkel|Mutilating keratoderma plus deafness|PPK mutilans and deafness|VOWNKL	2
+411	DOID:0111359	large congenital melanocytic nevus	C536819	C1318558|C1842036		Congenital pigmented nevus|Giant congenital melanocytic nevus|Giant pigmented hairy nevus|GMN|LCMN	2
+412	DOID:0111390	mucopolysaccharidosis Ih	D008059	C0086795	E76.01	dysostosis multiplex|Dysostosis multiplex syndrome|gargoylism|Hurler disease MPS type 1H|Hurler-Pfaundler syndrome|L-iduronidase deficiency, Hurler type|MPS1-H|Mucopolysaccharidosis type I severe form	2
+413	DOID:0111393	mucopolysaccharidosis type IIIC	D009084	C0086649	E76.22	Acetyl-CoA alpha-glucosaminide acetyltransferase deficiency|Heparan-alpha-glucosaminide N-acetyltransferase deficiency|HGSNAT deficiency|MPS3C|MPSIIIC|Mucopolysaccharidosis type 3C|mucopolysaccharidosis type IIIC (Sanfilippo C)|Sanfilippo syndrome type C	2
+414	DOID:0111402	mucopolysaccharidosis type IIID	D009084	C0086650	E76.22	GNS deficiency|MPS IIID|MPS3D|Mucopolysaccharidosis type 3D|N-acetylglucosamine-6-sulfatase deficiency|Sanfilippo syndrome D|Sanfilippo syndrome type D	2
+415	DOID:0111417	familial chylomicronemia syndrome					2
+416	DOID:0111505	palmoplantar keratoderma-deafness syndrome	C536152	C1835672		keratoderma palmoplantar deafness|palmoplantar hyperkeratosis-deafness syndrome|palmoplantar hyperkeratosis-hearing loss syndrome|palmoplantar keratoderma with deafness|palmoplantar keratoderma-hearing loss syndrome|PPK-deafness syndrome	2
+417	DOID:0111536	Buschke-Ollendorff syndrome	C537415	C0265514		BOS|dermatofibrosis lenticularis disseminata with osteopoikilosis|dermatoosteopoikilosis|disseminated dermatofibrosis with osteopoikilosis|osteopathia condensans disseminata	2
+418	DOID:0111563	Sturge-Weber syndrome	D013341	C0038505	Q85.89	encephalofacial angiomatosis|encephalotrigeminal angiomatosis|fourth phacomatosis|leptomeningeal angiomatosis|meningeal capillary angiomatosis|Sturge-Weber-Dimitri syndrome|Sturge-Weber-Krabbe angiomatosis|Sturge-Weber-Krabbe syndrome	2
+419	DOID:0111571	Weyers acrofacial dysostosis	C536695	C0457013		acrofacial dysostosis, Weyers type|Curry-Hall syndrome|WAD|Weyers acrodental dysostosis	2
+420	DOID:0111586	Martsolf syndrome	C536028	C0796037		cataract-intellectual disability-hypogonadism syndrome	4
+421	DOID:0111587	Gordon Holmes syndrome	C565870	C1859305		CAHH|cerebellar ataxia-hypogonadism syndrome|GDHS|LHRH deficiency and ataxia|luteinizing hormone-releasing hormone deficiency with ataxia	2
+422	DOID:0111596	distal arthrogryposis type 1	C565097			DA1|digitotalar dysmorphism	2
+423	DOID:0111599	distal arthrogryposis type 2B	C538400			DA2B|Freeman-Sheldon syndrome variant|Sheldon-Hall syndrome	4
+424	DOID:0111622	ACTH-independent macronodular adrenal hyperplasia	C565662	C2062388		ACTH-independent macronodular adrenocortical hyperplasia|adrenocorticotropic hormone-independent macronodular adrenal hyperplasia|AIMAH|corticotropin-independent macronodular adrenal hyperplasia|Cushing syndrome due to macronodular adrenal hyperplasia|massive macronodular adrenocortical disease|MMAD|primary macronodular adrenal hyperplasia	7
+425	DOID:0111655	pure hair and nail ectodermal dysplasia	C566592	C4024880			2
+426	DOID:0111670	primary hyperoxaluria type 1	C536414	C0268164	E72.530	alanine-glyoxylate aminotransferase deficiency|glycolic aciduria|hepatic AGT deficiency|HP1|oxalosis I|peroxisomal alanine-glyoxylate aminotransferase deficiency|serine pyruvate aminotransferase deficiency	4
+427	DOID:0111687	Potocki-Shaffer syndrome	C538356	C1832588		11p11.2 deletion|proximal 11p deletion syndrome|PSS	4
+428	DOID:0111723	Jacobsen Syndrome	D054868			chromosome 11q deletion syndrome|Jacobsen distal 11q deletion syndrome|partial 11q monosomy syndrome	5
+429	DOID:0111724	geleophysic dysplasia	C535662	C3489726		geleophysic dwarfism|GPHYSD	3
+430	DOID:0111760	46,XX sex reversal	D058531			46,XX testicular disorder of sex development|46,XX testicular DSD|De la Chapelle syndrome|SRXX|XX, male syndrome	5
+431	DOID:0111785	frontometaphyseal dysplasia	C538064	C0265293		FMD	3
+432	DOID:0111866	trichothiodystrophy	D054463	C1955934		TTD	10
+433	DOID:0111936	immunodeficiency 14	C585640	C3714976		activated PI3K-delta syndrome|APDS|IMD14|PASLI disease|senescent T-cells-lymphadenopathy-immunodeficiency syndrome due to p110delta-activating mutation	2
+434	DOID:0111962	combined immunodeficiency					5
+435	DOID:0112182	mismatch repair cancer syndrome	C536928			brain tumor-polyposis syndrome 1|BTP1 syndrome|BTPS1|childhood cancer syndrome|CMMR-D syndrome|CMMRDS|constitutional mismatch repair deficiency syndrome|MMR deficiency	5
+436	DOID:0112191	tetraamelia syndrome				TETAMS|tetra-amelia syndrome|tetraamelia-multiple malformations syndrome	2
+437	DOID:0112202	developmental and epileptic encephalopathy					2
+438	DOID:0112227	tubulinopathy					2
+439	DOID:0112232	lissencephaly 3	C566908			LIS3	2
+440	DOID:0112237	lissencephaly 1				LIS1|PAFAH1B1-related lissencephaly	4
+441	DOID:0112238	X-linked lissencephaly 2				X-linked lissencephaly with abnormal genitalia|X-linked lissencephaly with ambiguous genitalia|X-linked lissencephaly-corpus callosum agenesis-genital anomalies syndrome|XLAG|XLAG (X-linked lissencephaly with abnormal genitalia) syndrome|XLIS2	2
+442	DOID:0112308	central precocious puberty	D011629	C0342543	E22.8	CPP|gonadotropin-dependant precocious puberty	4
+443	DOID:0112312	male infertility due to globozoospermia				globozoospermia syndrome	3
+444	DOID:0112374	muscular dystrophy-dystroglycanopathy			G71.2	MDDG	2
+445	DOID:0112375	muscular dystrophy-dystroglycanopathy type B				MDDGB	2
+446	DOID:10123	pigmentation disease		C0375489			2
+447	DOID:10124	corneal disease	D003316	C0010034	H18.9		18
+448	DOID:10126	keratoconus	D007640	C0022578	H18.6	conical cornea	19
+449	DOID:10155	intestinal cancer	D007414	C0346627	C26.0	malignant intestinal tumors|malignant neoplasm of intestine	29
+450	DOID:10223	dermatomyositis	D003882	C0011633	M33	Amyopathic dermatomyositis|dermatopolymyositis|Polymyositis with skin involvement	3
+451	DOID:1024	leprosy	D007918	C0023343	A30		5
+452	DOID:10241	thalassemia	D013789	C0039730	D56	Sickle-cell thalassemia with crisis|Sickle-cell thalassemia without crisis|thalassemia Hb-S disease with crisis|thalassemia Hb-S disease without crisis	3
+453	DOID:10273	heart conduction disease		C0029630		heart rhythm disease	22
+454	DOID:10283	prostate cancer	D011471	C0033578|C0376358	C61	hereditary prostate cancer|malignant tumor of the prostate|NGP - new growth of prostate|prostate cancer, familial|prostate neoplasm|prostatic cancer|prostatic neoplasm|tumor of the prostate	47
+455	DOID:1037	lymphoid leukemia	D007945	C0023448	C91	lymphoblastic leukaemia|lymphoblastic leukemia|lymphocytic leukaemia	9
+456	DOID:104	bacterial infectious disease	D001424	C0004623	A49.9		15
+457	DOID:1040	chronic lymphocytic leukemia	D015451	C0023434	C91.10	B-cell chronic lymphocytic leukaemia|B-cell chronic lymphocytic leukemia|B-cell chronic lymphoid leukemia|chronic lymphatic leukaemia|chronic lymphatic leukemia|chronic lymphocytic leukaemia|CLL|lymphoplasmacytic leukaemia	4
+458	DOID:10426	Klippel-Feil syndrome	D007714	C0022738	Q76.1	autosomal dominant Klippel-Feil syndrome|congenital dystrophia brevicollis|congenital synostosis of cervical vertebrae|Klippel-Feil and Turner syndrome|Klippel-Feil deformity, deafness and facial asymmetry	4
+459	DOID:10459	common cold	D003139	C0009443	J00	acute coryza|acute nasopharyngitis|acute rhinitis|Acute viral rhinopharyngitis|Nasopharyngitis - acute|Nasopharyngitis, acute|rhino-sinusitis	2
+460	DOID:10487	Hirschsprung's disease	D006627	C0019569	Q43.1	aganglionic megacolon|congenital megacolon|Hirschsprung disease|macrocolon|pelvirectal achalasia|total intestinal aganglionosis	15
+461	DOID:10534	stomach cancer	D013274	C0024623|C0038356|C0153421|C0153422|C0153423	C16|C16.2|C16.5|C16.6	gastric cancer|gastric neoplasm	14
+462	DOID:10575	calcium metabolism disease	D002128	C0006705	E83.5		2
+463	DOID:10579	leukodystrophy		C0023520			53
+464	DOID:10581	metachromatic leukodystrophy	D007966	C0023522	E75.25	arylsulfatase A deficiency|deficiency of cerebroside-sulfatase|MLD|Scholz cerebral sclerosis|sulfatide lipoidosis	4
+465	DOID:10582	Refsum disease	D012035	C0034960	G60.1	adult Refsum disease|classic Refsum disease|Heredopathia atactica polyneuritiformis|HMSN type IV|HSMN IV|phytanic acid oxidase deficiency|Refsum's disease	2
+466	DOID:10584	retinitis pigmentosa	C538365|D012174	C0035334|C0220701	H35.52	pericentral pigmentary retinopathy	114
+467	DOID:1059	intellectual disability	D008607	C0025362		mental retardation	5
+468	DOID:10591	pre-eclampsia	D011225	C0032914	O14	gestational hypertension|hypertension induced by pregnancy|pre-eclamptic toxaemia|preeclampsia|preeclampsia/eclampsia|pregnancy associated hypertension|pregnancy toxemia|proteinuric hypertension of pregnancy	3
+469	DOID:10595	Charcot-Marie-Tooth disease	D002607	C0007959	G60.0	CMT - Charcot-Marie-Tooth disease|Hereditary sensory and motor neuropathy	90
+470	DOID:10604	lactose intolerance	D007787	C0022951	E73	LM - Lactose malabsorption	2
+471	DOID:10608	celiac disease	D002446	C0007570	K90.0	celiac sprue|coeliac disease|idiopathic steatorrhea	2
+472	DOID:10609	rickets	D012279	C0035579	E55.0	active rickets	3
+473	DOID:10629	microphthalmia	D008850	C0026010	Q11.2	microphthalmos|simple microphthalmos	67
+474	DOID:10632	Wolfram syndrome	D014929	C0043207		WFS	2
+475	DOID:10652	Alzheimer's disease	D000544	C0002395	G30	Alzheimer disease|Alzheimers dementia	48
+476	DOID:1074	kidney failure	D051437	C0035078	N19	renal failure|Renal Insufficiency	11
+477	DOID:10763	hypertension	D006973	C0020538	I10	HTN|hyperpiesia|hypertensive disease|vascular hypertensive disorder	35
+478	DOID:10772	thrombotic thrombocytopenic purpura	D011697	C0034155	M31.19	Moschcowitz's syndrome	2
+479	DOID:10780	primary polycythemia		C0152264	D75.0	familial erythrocytosis|Familiar Polycythemia	6
+480	DOID:10808	gastric ulcer	D013276	C0038358	K25	acute gastric ulcer with haemorrhage and perforation|acute gastric ulcer with hemorrhage and obstruction|acute gastric ulcer with hemorrhage and perforation|acute gastric ulcer with hemorrhage and perforation, with obstruction|acute gastric ulcer with hemorrhage and perforation, without mention of obstruction|acute gastric ulcer with hemorrhage AND with perforation but without obstruction|acute gastric ulcer with hemorrhage, with obstruction|acute gastric ulcer with hemorrhage, with perforation AND with obstruction	2
+481	DOID:10825	essential hypertension	D000075222	C0085580	I10	idiopathic hypertension|primary hypertension	2
+482	DOID:10871	age related macular degeneration	D008268	C0242383	H35.30	Age Related Maculopathies|Age Related Maculopathy|age-related macular degeneration|Senile macular degeneration|Senile macular retinal degeneration	86
+483	DOID:10907	microcephaly	D008831	C0025958	Q02	Microcephalus|microencephaly	39
+484	DOID:1091	tooth disease	D014076	C0040435		teeth disease	6
+485	DOID:10933	obsessive-compulsive disorder	D009771	C0028768	F42	Anancastic neurosis|obsessive compulsive disorder	2
+486	DOID:1094	attention deficit hyperactivity disorder	D001289	C0041671		ADHD|attention deficit disorder|hyperkinetic disorder	4
+487	DOID:10952	nephritis	D009393	C0027697	N08		9
+488	DOID:10976	membranous glomerulonephritis	D015433	C0017665	N06.20	membranous nephropathy	3
+489	DOID:10983	Alport syndrome	D009394	C0027706		Hereditary Nephritis	7
+490	DOID:1099	alpha thalassemia	D017085	C0002312	D56.0	Alpha thalassaemia|alpha-Thalassemia	4
+491	DOID:110	lens disease	D007905	C0023308	H27.9		36
+492	DOID:1100	ovarian disease	D010049	C0029928			28
+493	DOID:11054	urinary bladder cancer	D001749	C0005684|C0005695	C67	bladder cancer|tumor of the bladder	28
+494	DOID:11077	brucellosis	D002006	C0006309	A23	Bang's disease|Gibraltar fever|Malta fever|Maltese fever|Mediterranean fever|undulant fever	2
+495	DOID:11105	fundus albipunctatus	C562733	C0311338		Pigmentary retinal dystrophy|retinitis punctata albescens	3
+496	DOID:11130	secondary hypertension		C0155616	I15		2
+497	DOID:1115	sarcoma	D012509	C0153519	C49	connective and soft tissue neoplasm|tumor of soft tissue and skeleton	14
+498	DOID:11162	respiratory failure	D012131	C0264490	J96.0	acute and chronic respiratory failure|acute respiratory Failure|acute-on-chronic respiratory failure|chronic respiratory failure|respiratory insufficiency/failure	9
+499	DOID:11198	DiGeorge syndrome	D004062	C0012236	D82.1	22q11.2 deletion syndrome|DiGeorge sequence|DiGeorge's syndrome|Pharyngeal pouch syndrome	3
+500	DOID:11249	vitamin K deficiency bleeding	D014813	C0042880	E56.1	deficiency of vitamin K|vitamin K deficiency|vitamin K deficiency hemorrhagic disease	2
+501	DOID:11252	microcytic anemia	C562385	C0085576			6
+502	DOID:11335	sarcoidosis	D012507	C0036202	D86	Boeck sarcoid|lymphogranulomatosis	16
+503	DOID:11372	megacolon	D008531	C0025160	K59.39	Dilatation of colon	4
+504	DOID:11383	cryptorchidism	D003456	C0010417	Q53.9	Cryptorchism|Undescended testicle|undescended testicles|Undescended testis	2
+505	DOID:11394	adult respiratory distress syndrome	D012128	C0035222	J80	acute respiratory distress syndrome|adult RDS|ARDS|Non-cardiogenic pulmonary edema|Shock lung	4
+506	DOID:114	heart disease	D006331	C0018799	I51.9		74
+507	DOID:11476	osteoporosis	D010024	C0029456	M81.0		5
+508	DOID:1148	polydactyly	C562429|D017689	C0152427|C0220697	Q69	postaxial polydactyly|Supernumerary digit	4
+509	DOID:11555	Fuchs' endothelial dystrophy	D005642	C0016781	H18.51	FCED|Fuchs' corneal dystrophy|Fuchs' endothelial corneal dystrophy	8
+510	DOID:11612	polycystic ovary syndrome	D011085	C0032460	E28.2	Multicystic ovaries|PCOS|Polycystic Ovarian disease|Polycystic ovaries|polycystic ovary|Stein-Leventhal synd.|Stein-Leventhal syndrome	20
+511	DOID:11613	hyperandrogenism	D017588	C0206081		hyperandrogenization syndrome	2
+512	DOID:1168	familial hyperlipidemia	D006949|D006951	C0020473|C0020476	E78.5	familial hyperlipoproteinemia|hyperlipemia|hyperlipidaemia	7
+513	DOID:11714	gestational diabetes	D016640	C0085207	O24.4	GDM|Gestational diabetes mellitus|Maternal gestational diabetes mellitus	8
+514	DOID:11722	myotonic dystrophy type 1	D009223	C0027126	G71.11	congenital myotonic dystrophy|Dystrophia myotonica|myotonic dystrophy of Steinert|Steinert disease	3
+515	DOID:11724	limb-girdle muscular dystrophy	D049288	C0686353	G71.03	Erb's muscular dystrophy|Leyden-Mbius muscular dystrophy|limb girdle muscular dystrophy	42
+516	DOID:11725	Cornelia de Lange syndrome	D003635	C0270972	Q87.19	Brachmann de Lange syndrome|De Lange syndrome	7
+517	DOID:11726	Emery-Dreifuss muscular dystrophy	D020389	C0410189		EDMD	6
+518	DOID:11727	facioscapulohumeral muscular dystrophy	D020391	C0238288	G71.02	Landouzy Dejerine muscular dystrophy|Landouzy-Dejerine muscular dystrophy|Muscular dystrophy, Landouzy-Dejerine	3
+519	DOID:11729	Lyme disease	D008193|D020852	C0024198|C0752235	A69.2	Bannwarth syndrome|Bannworth's syndrome|Lyme borreliosis|lyme neuroborreliosis|neuroborreliosis|Neurological Lyme disease	2
+520	DOID:1176	bronchial disease	D001982	C0006261			19
+521	DOID:11829	degenerative myopia	D047728	C0154778	H44.2	degenerative progressive high myopia|pathological myopia|progressive high (degenerative) myopia|progressive high myopia	2
+522	DOID:11830	myopia	D009216	C0027092	H52.1	near vision|near-sightedness|short-sightedness	7
+523	DOID:1184	nephrotic syndrome	D009404	C0027726	N04		2
+524	DOID:11870	Pick's disease	D020774	C0236642	G31.01	Dementia in Pick's disease|LOBAR ATROPHY OF BRAIN|Pick disease|PICK DISEASE OF BRAIN	2
+525	DOID:1192	peripheral nervous system neoplasm	D010524|D018317	C0031118|C0206727		neoplasm of peripheral nerve|nerve sheath neoplasm|tumor of PNS	6
+526	DOID:11934	head and neck cancer	D006258	C0018671		head and neck neoplasm|head and neck tumours|head/neck neoplasm|tumor of head and neck	4
+527	DOID:11949	Creutzfeldt-Jakob disease	D007562	C0022336	A81.0	CJD|Creutzfeldt Jacob syndrome|Creutzfeldt Jakob disease|Creutzfeldt-Jacob disease|Jakob-Creutzfeldt disease|Subacute spongiform encephalopathy|Transmissible virus dementia	10
+528	DOID:11963	esophagitis	D004941	C0014868	K20	acute esophagitis	2
+529	DOID:11971	synostosis	D013580	C0039093			12
+530	DOID:11983	Prader-Willi syndrome	D011218	C0032897	Q87.11	Prader Willi syndrome	2
+531	DOID:11984	hypertrophic cardiomyopathy	D002312	C0007194		hypertrophic obstructive cardiomyopathy	2
+532	DOID:120	female reproductive organ cancer	D005833	C0017416|C0153585|C0699889	C57	female reproductive cancer|malignant Gynecologic tumor|malignant neoplasm of female genital organ	28
+533	DOID:12028	Conn's syndrome	D006929	C1384514	E26.01	Conn syndrome|primary aldosteronism	4
+534	DOID:1205	allergic disease	D006967	C0020517	T78.40	allergic hypersensitivity disease|hypersensitivity|hypersensitivity reaction type I disease	12
+535	DOID:12132	granulomatosis with polyangiitis	D014890	C3495801	M31.3	Necrotizing respiratory granulomatosis|Wegener granulomatosis, formerly	3
+536	DOID:12169	carpal tunnel syndrome	D002349	C0007286	G56.0	carpal tunnel median neuropathy|CTS - Carpal tunnel syndrome|Median nerve entrapment	8
+537	DOID:12177	common variable immunodeficiency	D017074	C0009447	D83	acquired agammaglobulinemia|acquired hypogammaglobulinemia|common variable agammaglobulinemia|CVID|sporadic hypogammaglobulinemia	13
+538	DOID:12217	Lewy body dementia	D020961	C0752347	G31.83	Dementia with Lewy bodies|Diffuse Lewy body disease|Lewy body disease|Senile dementia of the Lewy body type	7
+539	DOID:12236	primary biliary cholangitis	D008105	C0008312|C0023892	K74.3|K74.5	biliary liver cirrhosis|cholestatic cirrhosis|chronic nonsuppurative destructive cholangitis|primary biliary cirrhosis	2
+540	DOID:12241	beta thalassemia	D017086	C0005283	D56.1		3
+541	DOID:12252	DOID:12252					9
+542	DOID:1227	neutropenia	D009503	C0027947	D70		5
+543	DOID:12270	coloboma	D003103	C0009363	Q13.0	coloboma of eye|coloboma of macula|congenital ocular coloboma	86
+544	DOID:12271	aniridia	D015783	C0003076	Q13.1	Aplasia of iris|isolated aniridia	3
+545	DOID:12306	vitiligo	D014820	C0042900	L80		3
+546	DOID:12326	chronic pulmonary heart disease		C0155673			3
+547	DOID:12336	male infertility	D007248	C0021364	N46		6
+548	DOID:12347	osteogenesis imperfecta	D010013	C0029434	Q78.0	brittle bone disease|Fragilitas ossium|Lobstein's syndrome|Osteopsathyrosis|Vrolik's disease	27
+549	DOID:12361	Graves' disease	D006111	C0018213	E05.0	Basedow's disease|exophthalmic goiter|Grave's disease|Graves disease	8
+550	DOID:12365	malaria	D008288	C0024530	B54	induced malaria	3
+551	DOID:12377	spinal muscular atrophy	D009134	C0026847	G12.9		5
+552	DOID:12387	nephrogenic diabetes insipidus	D018500	C0162283	N25.1	vasopressin-resistant diabetes insipidus	2
+553	DOID:1240	leukemia	D007938	C0023418	C95.90		31
+554	DOID:12449	aplastic anemia	D000741	C0002874	D61.9		12
+555	DOID:1247	blood coagulation disease	D001778	C0005779	D68.9	coagulation protein disease|inherited blood coagulation disease|postpartum coagulation defect|postpartum coagulation defect with delivery	15
+556	DOID:12554	hemolytic-uremic syndrome	D006463	C0019061	D59.3	haemolytic-uraemic syndrome|hemolytic uremic syndrome	13
+557	DOID:12557	Duane retraction syndrome	D004370	C0013261	H50.81	Duane's syndrome|Stilling-Turk-Duane syndrome	2
+558	DOID:12558	chronic progressive external ophthalmoplegia	D017246	C0162674	H49.4	CPEO|PEO|progressive external ophthalmoplegia	18
+559	DOID:12603	acute leukemia		C0085669|C1378511	C95.00	Stem cell leukaemia|Stem cell Leukemia	6
+560	DOID:12642	hiatus hernia	D006551	C0267725|C0376710|C3489393	K44	Diaphragmatic - hiatus -hernia|hiatal hernia	2
+561	DOID:12678	hypercalcemia	D006934	C0020437	E83.52		2
+562	DOID:12679	nephrocalcinosis	D009397	C0027709			2
+563	DOID:1270	hereditary hemorrhagic telangiectasia	D013683	C0039445	I78.0	Osler hemorrhagic telangiectasia syndrome|Osler-Weber-Rendu disease|Rendu-Osler-Weber disease	4
+564	DOID:12712	nephronophthisis		C0687120	Q61.5	medullary cystic disease|medullary cystic kidney	22
+565	DOID:12714	Ellis-Van Creveld syndrome	D004613	C0013903	Q77.6	Chondroectodermal dysplasia|mesoectodermal dysplasia	2
+566	DOID:12721	multiple epiphyseal dysplasia	D010009	C0026760		polyepiphyseal dysplasia	6
+567	DOID:1279	ocular motility disease	D015835	C0028850		disorder of eye movements|eye movement disorder	3
+568	DOID:12798	mucopolysaccharidosis	D009083	C0026703	E76.3		14
+569	DOID:12801	mucopolysaccharidosis III	D009084	C0026706		heparan sulfate sulfatase deficiency|Mucopolysaccharidosis, MPS-III|N-sulphoglucosamine sulphohydrolase deficiency|naglu deficiency|Sanfilippo's syndrome	5
+570	DOID:12849	autistic disorder	D001321	C0004352	F84.0	autism|autistic disorder of childhood onset|childhood autism|infantile autism|Kanner's syndrome	4
+571	DOID:12858	Huntington's disease	D006816	C0020179	G10	HD|Huntington disease|Huntington's chorea	4
+572	DOID:1289	neurodegenerative disease	D019636	C0524851|C1285162	G31.9	degenerative disease	471
+573	DOID:12894	Sjogren's syndrome	D012859	C0086981|C1527336	M35.0	Sicca syndrome|Sjogren syndrome|xerodermosteosis	2
+574	DOID:12930	dilated cardiomyopathy	D002311	C0007193	I42.0	Congestive cardiomyopathy|Familial dilated cardiomyopathy|Idiopathic dilation cardiomyopathy|primary dilated cardiomyopathy	30
+575	DOID:12960	acrocephalosyndactylia	D000168	C1510455		Apert syndrome	3
+576	DOID:12971	hereditary spherocytosis	D013103	C0037889	D58.0	Congenital spherocytic hemolytic anemia|Minkowski Chauffard syndrome|spherocytic anemia	5
+577	DOID:12987	agranulocytosis	D000380	C0001824	D70	granulocytopenia|Granulocytopenic disorder|Granulopenia	6
+578	DOID:1307	dementia	D003704	C0154319			13
+579	DOID:13138	acute proliferative glomerulonephritis		C0341692		acute glomerulonephritis with lesion of proliferative glomerulonephritis	2
+580	DOID:13139	crescentic glomerulonephritis		C0403416			2
+581	DOID:13189	gout	D006073|D015210	C0003868|C0018099	M10	Articular gout|gouty arthritis|Gouty arthropathy	7
+582	DOID:1319	brain cancer	D001932	C0006118|C0153633|C0220624|C0750974|C0750979|C1334557	C71	adult brain tumor|adult malignant brain neoplasm|brain neoplasm|brain neoplasm, adult|BT - Brain tumour|malignant brain tumour|malignant primary brain neoplasm|malignant primary brain tumor	3
+583	DOID:1324	lung cancer		C0024624|C0153491|C0153492|C0153493	C34.1|C34.2|C34.3	lung neoplasm	54
+584	DOID:13241	Behcet's disease	D001528	C0004943	M35.2	Adamantiades-Behcet disease|Behcet syndrome|Behcet's syndrome|Behet's syndrome|triple symptom complex	3
+585	DOID:13250	diarrhea	D004403	C0013369		diarrhea of presumed infectious origin|diarrhoea	10
+586	DOID:13268	porphyria		C0032708		disorder of porphyrin and hem metabolism|disorder of porphyrin metabolism|Hematoporphyria|Porphyrinopathy	9
+587	DOID:13317	hyperinsulinemic hypoglycemia	D046768	C0027773	E16.9	Islet cell hyperplasia|nesidioblastosis|persistent hyperinsulinemia hypoglycemia of infancy	9
+588	DOID:13359	Ehlers-Danlos syndrome	D004535	C0013720	Q79.6	Cutis hyperelastica|elastic skin	21
+589	DOID:13378	Kawasaki disease	D009080	C0026691	M30.3	acute febrile MCLS|acute febrile mucocutaneous lymph node syndrome|Kawasaki's disease|MLNS|mucocutaneous lymph node syndrome	2
+590	DOID:1338	congenital dyserythropoietic anemia	D000742	C0002876	D64.4	congenital dyshaematopoietic anaemia	9
+591	DOID:13382	megaloblastic anemia	D000749	C0002888	D53.1	Grasbeck-Imerslund syndrome|IGS|Imerslund-Grasbeck syndrome|megaloblastic anaemia|MGA1 Norwegian type|recessive hereditary megaloblastic anaemia 1|recessive hereditary megaloblastic anemia 1|RH-MGA1	3
+592	DOID:1339	Diamond-Blackfan anemia	D029503		D61.01	Blackfan - Diamond syndrome|chronic constitutional pure red cell anaemia	26
+593	DOID:13399	color blindness	D003117	C0242225	H53.5	BLINDNESS COLOR|Colour blindness|Colour vision deficiency	7
+594	DOID:1340	pure red-cell aplasia	D012010	C0034902		primary red cell aplasia|pure red cell aplasia|Red cell hypoplasia	3
+595	DOID:13413	hepatic encephalopathy	D006501	C0019151	K76.82	Portal-systemic encephalopathy	2
+596	DOID:1342	congenital hypoplastic anemia	D029502	C0702159|C0949116	D61.0|D61.01	congenital aplastic anaemia|congenital aplastic anemia|congenital hypoplastic anaemia|Constitutional aplastic anaemia	12
+597	DOID:13515	tuberous sclerosis	D014402	C0041341	Q85.1	Bourneville's disease|cerebral sclerosis|Epiloia|Tuberose sclerosis|Tuberous sclerosis complex|Tuberous sclerosis syndrome	3
+598	DOID:13533	osteopetrosis	D010022	C0029454	Q78.2	Albers-Schonberg disease|marble bone	16
+599	DOID:13580	cholestasis	D002779	C0008370	K83.1	bile occlusion|Obstruction of bile duct	9
+600	DOID:13636	Fanconi anemia	D005199	C0015625	D61.03	Fanconi anaemia|Fanconi pancytopenia|Fanconi panmyelopathy|Fanconi's anaemia|Fanconi's anemia	24
+601	DOID:1380	endometrial cancer	D016889	C0007103|C0014170	C54.1	endometrial Ca|endometrial neoplasm|malignant endometrial neoplasm|malignant neoplasm of endometrium|neoplasm of endometrium|primary malignant neoplasm of endometrium|tumor of Endometrium	6
+602	DOID:13810	familial hypercholesterolemia	D006938	C0020445	E78.01	familial hyperbetalipoproteinaemia|familial hypercholesteremia|Fredrickson type IIa hyperlipoproteinemia|Fredrickson type IIa lipidaemia|hyperbetalipoproteinemia|type II hyperlipidemia	4
+603	DOID:1386	abetalipoproteinemia	D000012	C0000744	E78.6	familial hypobetalipoproteinemia|microsomal triglyceride transfer protein deficiency disease	4
+604	DOID:1387	hypolipoproteinemia	D007009	C0020623	E78.6	Hypolipoproteinaemia|Lipoprotein deficiencies	3
+605	DOID:1388	Tangier disease	D013631	C0039292	E78.6	familial alpha-lipoprotein deficiency|familial high density lipoprotein deficiency	2
+606	DOID:13884	sick sinus syndrome	D012804	C0037052	I49.5	sinus node infection	3
+607	DOID:13911	achromatopsia	D003117	C0152200	H53.51	ACHM|Monochromatism	7
+608	DOID:13922	eosinophilic esophagitis	D057765	C0341106	K20.0		3
+609	DOID:13938	amenorrhea	D000568	C0002453	N91.2	absence of menstruation|amenia	2
+610	DOID:13976	peptic esophagitis	D004942	C0014869		Peptic reflux disease|reflux esophagitis|Reflux oesophagitis	2
+611	DOID:1398	parasitic infectious disease		C0014238	H44.12	Ectoparasitic disease|parasitemia	8
+612	DOID:14004	thoracic aortic aneurysm	D017545	C0162872			8
+613	DOID:1414	ovarian dysfunction		C0029697			5
+614	DOID:14179	X-linked agammaglobulinemia	C537409	C0221026		Bruton agammaglobulinemia tyrosine kinase deficiency|Bruton disease|Bruton's agammaglobulinaemia|Bruton's Sex-Linked Agammaglobulinemia|Bruton's type agammaglobulinemia|Bruton-type agammaglobulinemia|BTK deficiency	3
+615	DOID:14219	renal tubular acidosis	D000141	C0001126	N25.89		2
+616	DOID:14221	abdominal obesity-metabolic syndrome 1	D024821	C0524620	E88.810	dysmetabolic syndrome X|metabolic syndrome X	351
+617	DOID:14250	Down syndrome	D004314	C0013080	Q90	Complete trisomy 21 syndrome|Down's syndrome|Down's syndrome - trisomy 21|Downs syndrome|G Trisomy|trisomy 21 syndrome	7
+618	DOID:1426	ureteral disease	D014515	C0403608			3
+619	DOID:14261	fragile X syndrome	D005600	C0016667	Q99.2	FRAGILE X MENTAL RETARDATION SYNDROME|MARKER X SYNDROME|MARTIN-BELL SYNDROME	2
+620	DOID:14264	benign neonatal seizures	D020936	C0270851		benign familial neonatal seizures|benign neonatal convulsions	2
+621	DOID:14291	Noonan syndrome with multiple lentigines	D044542	C0175704		Capute-Rimoin-Konigsmark-Esterly-Richardson syndrome|Generalized lentiginosis|Gorlin syndrome II|Lentiginosis profusa syndrome|LEOPARD syndrome|Moynahan syndrome|Multiple lentigines syndrome|Progressive cardiomyopathic lentiginosis	4
+622	DOID:1432	blindness		C0155020	H54	vision impairment|vision loss|visual impairment	6
+623	DOID:14330	Parkinson's disease	D010300	C0030567	G20	paralysis agitans|Parkinson disease	60
+624	DOID:1440	Machado-Joseph disease	D017827	C0024408		Azorean disease|MJD|SCA3|spinocerebellar ataxia 3|spinocerebellar ataxia type 3	5
+625	DOID:1441	autosomal dominant cerebellar ataxia	D020754	C0087012		spinocerebellar ataxia	43
+626	DOID:1443	cerebral degeneration		C0154671		Brain degeneration	23
+627	DOID:14447	gonadal dysgenesis	D006059	C0018051		Gonadal dysgenesis syndrome	2
+628	DOID:14448	46,XY complete gonadal dysgenesis	D006061	C0018054		46 XY gonadal dysgenesis|46,XY sex reversal|Pure gonadal dysgenesis 46,XY|Swyer syndrome	11
+629	DOID:14452	hypokalemic periodic paralysis	D020514	C0238358	G72.3	familial hypokalemic periodic paralysis|Hypokalemic familial periodic paralysis|periodic hypokalemic paralysis|Periodic paralysis I|Westphal disease	2
+630	DOID:14500	fucosidosis	D005645	C0016788	E77.1	A-fucosidase deficiency|alpha fucosidase deficiency	2
+631	DOID:14503	neuronal ceroid lipofuscinosis	D009472	C0027877	E75.4	hereditary ceroid lipofuscinosis	14
+632	DOID:14504	Niemann-Pick disease	D009542	C0028064	E75.24	lipoid histiocytosis|sphingomyelin lipidosis|Sphingomyelinase Deficiency Disease	3
+633	DOID:14515	WAGR syndrome	D017624	C0206115		11p partial monosomy syndrome|chromosome 11p13 deletion syndrome|Wilms tumor-Aniridia-Genitourinary Anomalies-Mental Retardation syndrome	3
+634	DOID:14557	primary pulmonary hypertension		C0152171	I27.0	Idiopathic pulmonary arterial hypertension	10
+635	DOID:1459	hypothyroidism	D007037	C0020676	E03.9	Thyroid deficiency|Thyroid insufficiency	6
+636	DOID:14681	Silver-Russell syndrome	D056730	C0175693	Q87.19	Silver Russell Dwarfism	5
+637	DOID:14686	Axenfeld-Rieger syndrome	C535679	C0265341	Q13.81	Anomaly, Rieger's|Axenfeld syndrome|Hagedoom syndrome|RGS - Rieger syndrome|Rieger's anomaly	2
+638	DOID:1470	major depressive disorder	D003865	C0024517|C0154409	F32|F33.9	clinical depression|major depression|recurrent major depression|single major depressive episode|unipolar depression	3
+639	DOID:14701	propionic acidemia	D056693	C0268579|C2717876	E71.121	GLYCINEMIA, KETOTIC|ketotic glycinemia|KETOTIC HYPERGLYCINEMIA|ketotic II glycinemia|propionic aciduria|propionyl-CoA carboxylase deficiency	2
+640	DOID:14705	Pfeiffer syndrome	D000168	C0220658		acrocephalosyndactylia type V	2
+641	DOID:14711	FG syndrome	C537923	C0220769		Keller syndrome|Opitz-Kaveggia syndrome	4
+642	DOID:14717	centronuclear myopathy	D020914	C0175709	G71.22	myotubular myopathy	6
+643	DOID:14735	hereditary angioedema	D054179	C0019243		HANE|Hereditary angioneurotic edema	8
+644	DOID:14749	methylmalonic acidemia	C537358			methylmalonic aciduria	5
+645	DOID:14791	Leber congenital amaurosis	D057130	C0339527		LCA|Leber's amaurosis|Leber's congenital amaurosis|Leber's disease	29
+646	DOID:14793	hypohidrotic ectodermal dysplasia	D053358	C0162359			4
+647	DOID:1485	cystic fibrosis	D003550	C0010674	E84	CF|mucoviscidosis	3
+648	DOID:15	reproductive system disease		C1335037		genital system disease	60
+649	DOID:1508	candidiasis	D002177	C0006840	B37	Disseminated candidiasis|systemic candidiasis	2
+650	DOID:1542	head and neck carcinoma		C1334927		carcinoma of neck|carcinoma of the neck	3
+651	DOID:1558	angioedema	D000799	C0002994	T78.3	angioneurotic edema|Angioneurotic oedema|giant urticaria|Quincke's edema	4
+652	DOID:1561	cognitive disorder	D019965	C0029227	F09	cognitive disease|Organic Mental disorder	32
+653	DOID:1564	fungal infectious disease	D009181	C0026946	B49	mycoses|mycosis	5
+654	DOID:1574	alcohol use disorder	D000437	C0085762	F10.1	alcohol abuse|Ethanol abuse	15
+655	DOID:1575	rheumatic disease					3
+656	DOID:1577	limited scleroderma	D045745	C0748540		Limited cutaneous systemic sclerosis|systemic sclerosis, limited	3
+657	DOID:1588	thrombocytopenia	D013921	C0040034	D69.6		8
+658	DOID:1596	depressive disorder	D003863	C0011570	F33.9	depression|mental depression	19
+659	DOID:1602	lymphadenitis	D008199	C0024205|C0154304|C0157705	I88.1|L04	acute adenitis|acute lymphadenitis|Adenitis|chronic adenitis|chronic Lymphadenitis|Inflammation of lymph node	2
+660	DOID:161	keratosis	D007642	C0022593			16
+661	DOID:1612	breast cancer	D001943	C0006142	C50	breast tumor|malignant neoplasm of breast|malignant tumor of the breast|mammary cancer|mammary neoplasm|mammary tumor|primary breast cancer	58
+662	DOID:1681	heart septal defect	D006343	C0018816	Q21.9	Cardiac septal defects|Congenital septal defect of heart|septal defect	3
+663	DOID:1682	congenital heart disease	D006330	C0018798	Q24.9	Congenital anomaly of heart|congenital heart defect|Congenital Heart Defects|heart defect|Heart Malformation|Heart-congenital defect	3
+664	DOID:1686	glaucoma	D005901	C0017601	H40		15
+665	DOID:169	neuroendocrine tumor	D018358	C0206754	D3A.8	neuroendocrine neoplasm	3
+666	DOID:1697	ichthyosis	D007057			ichthyoses|non-syndromic ichthyosis	6
+667	DOID:170	endocrine gland cancer	D004701	C0014132|C0153658	C75.9	endocrine neoplasm|Endocrine tumor|malignant Endocrine tumor|malignant neoplasm of endocrine gland|malignant tumour of endocrine gland|neoplasm of endocrine gland|neoplasm of endocrine system	35
+668	DOID:1701	steroid inherited metabolic disorder	D043202	C1257809			4
+669	DOID:1712	aortic valve stenosis	D001024	C0003507|C0152417|C0155567	I06.0|Q23.0	Aortic stenosis|Rheumatic aortic stenosis|rheumatic aortic valve stenosis	167
+670	DOID:1724	duodenal ulcer	D004381	C0010474|C0013295	K26	Curling Ulcer|Curling's ulcers|Stress Ulcer	2
+671	DOID:174	acanthoma	D049309	C0846967			3
+672	DOID:1749	squamous cell carcinoma	D002294|D018307	C0007137|C0751688		epidermoid carcinoma|malignant squamous cell tumor|SCC|squamous carcinoma|squamous cell cancer|squamous cell Epithelioma	39
+673	DOID:178	vascular disease	D000783|D014652|D020758|D020760	C0002940|C0042373|C0752127|C0752130	I72.9	vascular tissue disease	104
+674	DOID:1781	thyroid cancer	D013964	C0007115|C0040136	C73	malignant neoplasm of thyroid gland|malignant tumour of thyroid gland|neoplasm of thyroid gland|thyroid gland cancer|Thyroid gland neoplasm|thyroid neoplasm	6
+675	DOID:1793	pancreatic cancer	D010190	C0030297|C0153458|C0153459|C0153460|C0153463	C25.0|C25.1|C25.2	Ca body of pancreas|Ca head of pancreas|Ca tail of pancreas|malignant neoplasm of body of pancreas|malignant neoplasm of head of pancreas|malignant neoplasm of tail of pancreas|pancreas neoplasm|pancreatic neoplasm	14
+676	DOID:1795	malignant exocrine pancreas neoplasm		C0346648		malignant neoplasm of the Exocrine pancreas|malignant tumor of exocrine pancreas|malignant tumour of exocrine pancreas	5
+677	DOID:1800	neuroendocrine carcinoma	D018278	C0206695			2
+678	DOID:1825	childhood absence epilepsy	D004832	C0014553		absence seizure|petit mal seizure|pyknolepsy	5
+679	DOID:1826	epilepsy	D004827	C0014544	G40.909	epilepsy syndrome|epileptic syndrome	332
+680	DOID:1838	Menkes disease	D007706	C0022716		COPPER TRANSPORT DISEASE|Menkes kinky-hair syndrome|steely hair syndrome	2
+681	DOID:1852	intrahepatic cholestasis	D002780	C0008372		neonatal intrahepatic cholestasis	19
+682	DOID:1882	atrial heart septal defect	D006344	C0018817	Q21.1	atrial septal defect|atrioseptal defect|auricular septal defect|congenital atrial septal defect|interatrial septal defect|interauricular septal defect	8
+683	DOID:1883	hepatitis C	D006526	C0019196	B19.20	chronic hepatitis C|hepatitis C infection|hepatitis nonA nonB|NANBH|Viral hepatitis C	2
+684	DOID:1909	melanoma	D008545	C0025202		malignant melanoma|Naevocarcinoma	48
+685	DOID:1921	Klinefelter syndrome	D007713	C0022735	Q98.0	47, XXY|Hypogonadotropic Hypogonadism|Klinefelter's syndrome|XXY syndrome|XXY trisomy	33
+686	DOID:1923	disorder of sexual development	D012734	C0036875		sex development disorder|sex differentiation disease	7
+687	DOID:1924	hypogonadism	D007006	C0020619			12
+688	DOID:1925	Coffin-Siris syndrome	C536436	C0265338		Dwarfism-Onychodysplasia|Fifth Digit Syndrome|Short Stature-Onychodysplasia	10
+689	DOID:1926	Gaucher's disease	D005776	C0017205	E75.22	acid beta-glucosidase deficiency|Gaucher disease|glocucerebrosidase deficiency|glucosylceramide beta-glucosidase deficiency|kerasin thesaurismosis	2
+690	DOID:1927	sphingolipidosis	D013106	C0037899	E75.3	sphingolipidoses	7
+691	DOID:1928	Williams-Beuren syndrome	D018980	C0175702	Q93.82	Fanconi Schlesinger syndrome|WBS	28
+692	DOID:193	reproductive organ cancer		C0178830		cancer of reproductive system|malignant reproductive system neoplasm|Reproductive tumor	44
+693	DOID:1932	Angelman syndrome	D017204	C0162635	Q93.51	happy puppet syndrome|puppetlike syndrome	3
+694	DOID:1933	Rubinstein-Taybi syndrome	D012415	C0035934	Q87.2	Broad Thumb-Hallux syndrome|proximal chromosome 16p13.3 deletion syndrome|Rubinstein syndrome	3
+695	DOID:1934	dysostosis	D004413	C0013393			16
+696	DOID:1935	Bardet-Biedl syndrome	D020788	C0752166	Q87.83		25
+697	DOID:1936	atherosclerosis	D050197	C0004153	I70		32
+698	DOID:1993	rectum cancer	D012004	C0007113|C0949022	C20	cancer of rectum|carcinoma of rectum|carcinoma of the rectum|malignant neoplasm of rectum|malignant Rectal tumor|malignant rectum tumor|malignant tumor of rectum|rectal cancer	2
+699	DOID:2007	degeneration of macula and posterior pole		C0339436	H35.3	degeneration of macula and posterior pole of retina|degeneration of macula or posterior pole	13
+700	DOID:201	connective tissue cancer	D009372	C0027656		connective tissue neoplasm|mesenchymal tissue malignant neoplasm|neoplasm of connective tissues|Tumour of connective tissue	8
+701	DOID:2030	anxiety disorder	D001008	C0003469	F41.9	anxiety|anxiety state	4
+702	DOID:2043	hepatitis B	D006509	C0019163		chronic hepatitis B|hepatitis B infection|Serum hepatitis	6
+703	DOID:205	hyperostosis	D015576	C0020492	M89.3	bone hypertrophy|hypertrophy of bone	2
+704	DOID:2055	post-traumatic stress disorder	D013313	C0038436	F43.1	PTSD|traumatic neurosis	4
+705	DOID:206	hereditary multiple exostoses	D005097	C0015306	Q78.6	hereditary multiple exostoses 1|hereditary multiple exostoses 2|hereditary multiple exostoses 3|Multiple congenital exostosis|Multiple exostosis syndromes|multiple ostechondromas|Osteochondromatosis syndrome	2
+706	DOID:2113	coccidiosis	D003048	C0009187		intestinal coccidiosis	2
+707	DOID:2115	B cell deficiency		C0154276		B cell (antibody) deficiencies|Immunoglobulin heavy chain deficiency|immunoglobulin heavy chain deletion	6
+708	DOID:2121	ectodermal dysplasia	D004476	C0013575		Congenital ectodermal defect|Congenital ectodermal dysplasia	5
+709	DOID:2129	atypical teratoid rhabdoid tumor		C1266184		AT/RT|ATRT|atypical teratoid rhabdoid tumour|Atypical teratoid/rhabdoid tumor|Atypical teratoid/rhabdoid tumour|Rhabdoid tumor of the CNS|Rhabdoid tumour of the CNS	2
+710	DOID:214	teeth hard tissue disease		C0029770	K03.8		6
+711	DOID:2154	nephroblastoma	D009396	C0027708|C1332219|C1333015		adult nephroblastoma|Wilms' tumor	10
+712	DOID:2163	nasal cavity disease		C0339820			2
+713	DOID:2174	ocular cancer	D005134	C0015414|C0153632		eye neoplasm|malignant eye neoplasm|neoplasm of eye|neoplasm of eye proper|Ocular tumor	11
+714	DOID:2187	amelogenesis imperfecta	D000567	C0002452	K00.5		31
+715	DOID:219	colon cancer	D003110	C0007102	C18		12
+716	DOID:2211	factor XIII deficiency	D005177	C0015530		deficiency, Laki-Lorand factor|Factor XIII deficiency disease|Hereditary factor XIII deficiency disease	2
+717	DOID:2217	Bernard-Soulier syndrome	D001606	C0005129		Bernard - Soulier thrombopathy|Bernard Soulier syndrome|BSS|Giant platelet syndrome|Hemorrhagic dystrophic thrombocytopenia|Thrombopathy, Bernard-Soulier	4
+718	DOID:2218	blood platelet disease	D001791	C0005818		platelet disorder|platelet-type bleeding disorder|Thrombocytopathy	11
+719	DOID:2219	Glanzmann thrombasthenia 1	D013915	C0040015	D69.1	BDPLT2|deficiency of glycoprotein complex IIb-IIIa|deficiency of GP IIb-IIIa complex|deficiency of platelet fibrinogen receptor|Glanzmann thrombasthenia|Glanzmann's thrombasthenia|Glycoprotein IIb/IIIa defect|platelet glycoprotein IIb-IIIa deficiency	2
+720	DOID:2224	essential thrombocythemia	D013920	C0040028	D47.3	Essential thrombocythaemia|familial thrombocytosis|hemorrhagic thrombocythemia|hereditary thrombocythemia|primary Thrombocytosis	5
+721	DOID:2229	factor XI deficiency	D005173	C0015523	D68.1	Congenital factor XI deficiency|hemophilia C|Hereditary factor XI deficiency disease|plasma thromboplastin antecedent deficiency|Rosenthal's disease	2
+722	DOID:2234	focal epilepsy	D004828	C0014547		localisation-related epilepsy|partial epilepsy	2
+723	DOID:2236	congenital afibrinogenemia	D000347	C0001733		Factor I deficiency|Fibrinogen deficiency	3
+724	DOID:2237	hepatitis	D006521	C0001308|C0019189|C0149519	K73.9	acute and subacute liver necrosis|acute hepatitis|acute/subac. necrosis of liver|animal hepatitis|chronic hepatitis|chronic persistent hepatitis	7
+725	DOID:224	transient cerebral ischemia	D002546	C0007787	G45.9	TIA|TIA - Transient ischaemic attack|Transient cerebral ischaemia|transient ischemic attack|Transient ischemic attacks	2
+726	DOID:2253	cervix disease	D002577	C0007867			3
+727	DOID:2256	osteochondrodysplasia	D010009	C0008449|C0029422	Q78.9	Cartilage Development disorder|chondrodystrophy|Congenital anomaly of cartilage|Osteochondrodysplasia syndrome|skeletal dysplasia	18
+728	DOID:2277	gonadal disease	D006058	C0018050			41
+729	DOID:2280	hidradenitis suppurativa	D017497	C0162836	L73.2	Acne inversa, familial	3
+730	DOID:229	female reproductive system disease	D005831	C0017411			44
+731	DOID:231	motor neuron disease	D016472	C0085084	G12.2		20
+732	DOID:2316	brain ischemia	D002545	C0007786		cerebral ischemia|Ischaemic encephalopathy|Ischemic encephalopathy	2
+733	DOID:2320	obstructive lung disease	D008173	C0600260		respiratory airway obstruction	4
+734	DOID:2340	craniosynostosis	D003398	C0010278	Q75.0	Premature closure of cranial sutures	33
+735	DOID:2348	arteriosclerotic cardiovascular disease				Cardiovascular arteriosclerosis	27
+736	DOID:2349	arteriosclerosis	D001161	C0003850	I70	Arteriosclerotic vascular disease	27
+737	DOID:2352	hemochromatosis	D006432	C0018995	E83.11	diabetes bronze|Haemochromatosis|iron storage disorder	5
+738	DOID:2355	anemia	D000740	C0002871	D64.9	anaemia	36
+739	DOID:2361	macrocytic anemia	D000748	C0002886		ANEMIA MACROCYTIC|Macrocytic anaemia	2
+740	DOID:2368	gangliosidosis	D005733	C0017083	E75.10		5
+741	DOID:2373	hereditary elliptocytosis	D004612	C0013902	D58.1	Congenital elliptocytosis|ovalocytosis	8
+742	DOID:2377	multiple sclerosis	D009103	C0026769	G35	Generalized multiple sclerosis|insular sclerosis	10
+743	DOID:2394	ovarian cancer	D010051	C0919267|C1140680|C1299247	C56	malignant Ovarian tumor|malignant tumour of ovary|ovarian neoplasm|ovary neoplasm|primary ovarian cancer|tumor of the Ovary	27
+744	DOID:240	iris disease	D007499	C0022078			2
+745	DOID:2444	hyperpituitarism	D006964	C0020506			2
+746	DOID:2449	acromegaly	D000172	C0001206			2
+747	DOID:2452	thrombophilia	D019851	C0398623	D68.59	hypercoagulability state	12
+748	DOID:2462	retinal vascular disease		C0154833		retina circulation disorder	4
+749	DOID:2468	psychotic disorder		C0029516		mental or behavioural disorder	8
+750	DOID:2473	opportunistic mycosis		C0029119		Opportunistic mycoses|opportunistic systemic mycoses	4
+751	DOID:2476	hereditary spastic paraplegia	D015419	C0037773	G11.4	familial spastic paraplegia|French settlement disease|hereditary spastic paraparesis|Strumpell-Lorrain disease	72
+752	DOID:2490	congenital nervous system abnormality		C0158538		congenital neurologic anomaly	25
+753	DOID:2512	nevoid basal cell carcinoma syndrome	D001478	C0004779		basal cell nevus syndrome|Gorlin syndrome|NBCCS	3
+754	DOID:2513	basal cell carcinoma	D018295	C0007117|C0206710|C1368295		Basal cell cancer|Basal cell carcinoma of skin|Basal cell neoplasm|Basal cell tumor|Epithelioma basal cell|malignant Basal cell neoplasm|malignant basal cell tumor|Rodent ulcer	6
+755	DOID:2527	nephrosis	D009401	C0027720			2
+756	DOID:2531	hematologic cancer	D019337	C0376544		blood cancer|Hematologic malignancy|Hematologic neoplasm|Hematological tumors|hematopoietic and lymphoid system tumor|hematopoietic cancer|hematopoietic neoplasm|hematopoietic tumors	54
+757	DOID:255	hemangioma	D006391	C0018916	D18.0		2
+758	DOID:2559	opiate dependence		C0524662	F11.2	Opioid type dependence	19
+759	DOID:2566	corneal dystrophy	D003317	C0010035|C0010036	H18.5		5
+760	DOID:2571	Langerhans-cell histiocytosis	D006646	C0019621|C0023381	C96.0|C96.6	Histiocytosis X|Langerhan's cell histiocytosis|Langerhans cell granulomatosis|Letterer-Siwe disease|Letterer-Siwe disease involving intra-abdominal lymph nodes|Letterer-Siwe disease involving intrapelvic lymph nodes|Letterer-Siwe disease involving intrathoracic lymph nodes|Letterer-Siwe disease involving lymph nodes of axilla and upper limb	5
+761	DOID:2580	rhizomelic chondrodysplasia punctata	D018902	C0282529	E71.540	Chondrodysplasia Punctata, Rhizomelic Form	4
+762	DOID:2583	agammaglobulinemia	D000361	C0001768|C0086438	D80.1	hypogammaglobulinemia|IGHM|mu heavy chain deficiency	5
+763	DOID:2590	familial nephrotic syndrome	C535761	C3501848	N04	Congenital nephrotic syndrome	5
+764	DOID:26	pancreas disease		C0029771	K86.8		17
+765	DOID:2621	autonomic nervous system neoplasm		C1332356		tumor of Autonomic nervous system	6
+766	DOID:263	kidney cancer	D007680	C0022665|C0494158|C0740457	C64	malignant neoplasm of kidney except pelvis|malignant tumour of kidney|renal cancer	10
+767	DOID:2703	synovitis	D013585	C0039103			3
+768	DOID:2717	Bloom syndrome	D001816	C0005859		Bloom-Torre-Machacek syndrome|Congenital Telangiectatic Erythema syndrome	2
+769	DOID:2723	dermatitis	D003872	C0011603	L30.9	eczema|skin inflammation	15
+770	DOID:2729	dyskeratosis congenita	D019871	C0265965		DKCD	15
+771	DOID:2730	epidermolysis bullosa	D004820	C0014527	Q81	acantholysis bullosa	16
+772	DOID:2731	vesiculobullous skin disease	D012872	C0037275			5
+773	DOID:2732	Rothmund-Thomson syndrome	D011038	C0032339	Q82.8	Congenital poikiloderma|RTS	2
+774	DOID:2742	auditory system disease	D004427	C0013447	H93.9	ear and mastoid disease	25
+775	DOID:2747	glycogen storage disease	D006008	C0017919	E74.0	glycogenoses|glycogenosis	24
+776	DOID:2752	glycogen storage disease II	D006009	C0017921	E74.02	acid maltase deficiency|deficiency of glucoamylase|deficiency of maltase|Generalized glycogenosis|Glycogen storage disease 2|glycogen storage disease type II|Glycogen storage disease, type II|Glycogenosis, type 2	2
+777	DOID:2773	contact dermatitis	D003877	C0011616	L25.9	Contact dermatitis/eczema|Contact eczema|dermatitis venenata|Dermatitis, venenata	6
+778	DOID:2785	Dandy-Walker syndrome	D003616	C0010964	Q03.1	Atresia of foramina of Magendie and Luschka	3
+779	DOID:2786	cerebellar disease	D002526	C0007760			19
+780	DOID:2789	parasitic protozoa infectious disease	D011528	C0033740	B64	mastigophora infectious disease|sarcomastigophora infectious disease	5
+781	DOID:2825	nose disease	D009668	C0028432		disorder of the nose|nasal disorder	3
+782	DOID:2841	asthma	D001249	C0004096	J45	bronchial hyperreactivity|chronic obstructive asthma|chronic obstructive asthma with acute exacerbation|chronic obstructive asthma with status asthmaticus	55
+783	DOID:2842	Jervell-Lange Nielsen syndrome	D029593	C0022387		Jervell and Lange-Nielson syndrome	2
+784	DOID:2843	long QT syndrome	D008133	C0023976	I45.81	long Q-T syndrome|LQT|Romano-Ward syndrome	16
+785	DOID:2871	endometrial carcinoma	D016889|D018269	C0206687|C0476089		carcinoma of the Endometrium|endometrioid carcinoma|endometrioid carcinoma of female Reproductive system	3
+786	DOID:289	endometriosis	D004715	C0014175	N80		8
+787	DOID:2908	Treacher Collins syndrome	D008342	C0242387	Q75.4	Franceschetti syndrome|mandibulofacial dysostosis	3
+788	DOID:2916	hypersensitivity reaction type IV disease	D007160	C0021070	C88.90	immunoproliferative disease	5
+789	DOID:2921	glomerulonephritis	D005921	C0017658	N08		7
+790	DOID:2935	Chediak-Higashi syndrome	D002609	C0007965	E70.330	Chediak - Steinbrinck anomaly|CHS	2
+791	DOID:2962	Cockayne syndrome	D003057	C0009207	Q87.19	Cockayne's syndrome|Neill-Dingwall syndrome	6
+792	DOID:2975	cystic kidney disease	D052177	C0022679		renal Cyst|renal cystic disease	2
+793	DOID:2977	primary hyperoxaluria	D006959|D006960	C0020500|C0020501	E72.53|R82.992		7
+794	DOID:2978	carbohydrate metabolic disorder	D002239	C0007001|C0149670	E74.9	disorder of carbohydrate transport and metabolism|inborn carbohydrate metabolism disorder|inborn errors of carbohydrate metabolism	110
+795	DOID:2987	familial Mediterranean fever	D010505	C0031069	M04.1	benign paroxysmal peritonitis|FMF	4
+796	DOID:299	adenocarcinoma	D000230	C0001418			31
+797	DOID:2994	germ cell cancer	D009373	C0205851		germ cell neoplasm|germ cell tumour|malignant tumor of the germ cell	3
+798	DOID:3012	Li-Fraumeni syndrome	D016864	C0085390		LFS|Li-Fraumeni Familiar cancer Susceptibility syndrome|sarcoma, breast, leukaemia and adrenal gland syndrome|SBLA syndrome	4
+799	DOID:302	substance abuse	D019966	C0013146			4
+800	DOID:303	substance-related disorder	D019966	C0236969			11
+801	DOID:3042	allergic contact dermatitis	D017449	C0162820	L23		6
+802	DOID:3044	food allergy	D005512	C0016470		food hypersensitivity	2
+803	DOID:3049	Churg-Strauss syndrome	D015267	C0008728	M30.1	Allergic granulomatosis angiitis|Allergic Granulomatous Angiitis|Churg-Strauss vasculitis	2
+804	DOID:305	carcinoma	D002277|D009375	C0007097|C0553707|C1368683		epithelial cancer|epithelioma|malignant Epithelioma	80
+805	DOID:3068	glioblastoma	D005909	C0017636|C0278878|C1514422		adult glioblastoma multiforme|GBM|glioblastoma multiforme|grade IV adult Astrocytic tumor|primary glioblastoma multiforme|spongioblastoma multiforme	7
+806	DOID:3069	malignant astrocytoma	D001254	C0004114|C0750935		Astrocytic tumor|astrocytoma of brain|astrocytoma of Cerebrum|astroglioma|cerebral astrocytoma	7
+807	DOID:3070	high grade glioma	D005910	C0017638|C0555198		glial cell tumor|glioma, malignant|malignant glioma|malignant Neuroglial tumor|Neuroglial tumor	7
+808	DOID:3082	interstitial lung disease	D017563	C0206062	J84.9	ILD	10
+809	DOID:3083	chronic obstructive pulmonary disease	D029424	C0024117	J44.9	chronic obstructive airway disease|chronic obstructive lung disease|COLD|COPD	4
+810	DOID:3093	nervous system cancer	D009380	C0027665|C0153643|C1334956		malignant neoplasm of nervous system|neoplasm of nervous system|nervous system neoplasm|neural neoplasm|neural tumor|tumor of the nervous system	27
+811	DOID:3095	germ cell and embryonal cancer	D009373	C0027658		germ cell and embryonal neoplasm	2
+812	DOID:310	MERRF syndrome	D017243	C0162672	E88.42	Fukuhara syndrome|Myoclonic epilepsy - ragged red fibers|Myoclonus epilepsy AND ragged red fibers|Myoclonus with epilepsy and with Ragged Red Fibers	8
+813	DOID:3116	kidney benign neoplasm		C1334323		renal and ureteral tumor	2
+814	DOID:3118	hepatobiliary disease	D004066	C0267792		liver and biliary tract disease	58
+815	DOID:3119	gastrointestinal system cancer	D004067|D005770	C0012243|C0017185|C0685938	C26.9	digestive system cancer|gastrointestinal tract cancer|GI tumor	56
+816	DOID:3125	multiple endocrine neoplasia	D009377			Multiple endocrine adenomatosis|Multiple endocrine neoplasia syndrome	3
+817	DOID:3144	cutis laxa	D003483	C0010495	Q82.8	loose skin	12
+818	DOID:3146	lipid metabolism disorder	D008052	C0023772		dyslipidemia|fatty acid metabolism disorder	19
+819	DOID:3165	skin benign neoplasm	D012878	C0037286		neoplasm of skin|neoplasm of skin by site|skin neoplasm|tumor of the skin	4
+820	DOID:3168	squamous cell neoplasm	D018307	C0206720		Epidermoid cell tumor|squamous cell tumor	3
+821	DOID:3191	nemaline myopathy	D017696	C0206157	G71.21	Nemaline body disease|nemaline rod myopathy|rod body disease|rod myopathy	11
+822	DOID:3204	schwannomatosis	C536641	C1335929	Q85.03	neurilemmomatosis|neurinomatosis|SWN	3
+823	DOID:3209	junctional epidermolysis bullosa	D016109	C0079301		congenital junctional epidermolysis bullosa	6
+824	DOID:3211	lysosomal storage disease	D016464	C0085078		disorder of lysosomal enzyme|inborn lysosomal enzyme disorder|lysosomal storage metabolism disorder	38
+825	DOID:3213	demyelinating disease	D003711	C0011303		demyelinating disorder	7
+826	DOID:3247	rhabdomyosarcoma	D012208	C0035412			2
+827	DOID:326	ischemia	D007511	C0022116			27
+828	DOID:3261	autosomal dominant hyper-IgE syndrome 1 with recurrent infections	D007589	C2936739		hyper IgE recurrent infection syndrome 1|hyperimmunoglobulin E syndrome|Job syndrome|Job's syndrome|STAT3 Hyper IgE syndrome	2
+829	DOID:3262	phagocyte bactericidal dysfunction	D010585	C0031306		phagocytic dysfunction	2
+830	DOID:3263	piebaldism	D016116	C0080024	E70.39	Partial albinism|PIEBALD TRAIT	2
+831	DOID:3265	chronic granulomatous disease	D006105	C0018203	D71.8	Bridges-Good syndrome|CGD|Congenital dysphagocytosis|Quie syndrome	6
+832	DOID:3307	teratoma	D013724	C0039538			2
+833	DOID:331	central nervous system disease	D002493	C0007682	G96.9		330
+834	DOID:3310	atopic dermatitis	D003876	C0011615	L20	allergic dermatitis|atopic eczema|Atopic neurodermatitis|Besnier's prurigo	8
+835	DOID:3312	bipolar disorder	D001714	C0005586|C0005587|C0024713|C0236780	F31	bipolar depression|bipolar disorder manic phase|Depressive-manic psych.|Manic Bipolar Affective disorder|Manic bipolar I disorder|manic depression|Manic Depressive disorder|manic disorder	3
+836	DOID:3314	angiomyolipoma	D018207	C0206633			2
+837	DOID:3319	lymphangioleiomyomatosis	D018192	C0349649		lung lymphangioleiomyomatosis|lymphangiomyomatosis|pulmonary lymphangioleiomyomatosis	2
+838	DOID:332	amyotrophic lateral sclerosis	D000690	C0002736	G12.21	ALS|Lou Gehrig's disease|motor neuron disease, bulbar	44
+839	DOID:3324	mood disorder	D019964	C0525045	F39	episodic mood disorder	20
+840	DOID:3331	frontal lobe epilepsy	D017034	C0085541			2
+841	DOID:3342	bone inflammation disease	D010000	C0029400		bone inflammatory disease|Inflammatory disorder of bone|osteitis	36
+842	DOID:3343	glycoproteinosis	D009081	C0026697		Mucolipidosis type I|sialidosis	4
+843	DOID:3350	mesenchymal cell neoplasm		C1332517|C1334699		benign miscellaneous mesenchymal tumor|mesenchymal tumor	2
+844	DOID:3355	fibrosarcoma	D005354|D018218	C0016057|C0206643|C1336021		Fibrocytic tumor|fibrosarcoma of soft tissue|fibrous tissue neoplasm	2
+845	DOID:3369	Ewing sarcoma	C563168|D012512|D018241	C0553580|C0684337|C0796547|C0863029|C0877849|C1334408		Ewing's family localized tumor|Ewing's sarcoma/peripheral primitive neuroectodermal tumor|Ewing's tumor|Ewings sarcoma|Ewings sarcoma-primitive neuroectodermal tumor|localized Ewing sarcoma|localized Ewing's sarcoma|localized Ewing's sarcoma/peripheral primitive neuroectodermal tumor	8
+846	DOID:3382	liposarcoma	D008080	C0023827		lipomatous cancer	3
+847	DOID:3388	periodontal disease	D010510	C0031090	K05.6	disease of supporting structures of teeth|periodontium disorder	4
+848	DOID:3390	palmoplantar keratosis	D007645	C0022596	L85.2	Keratosis palmaris et plantaris|palmo-plantar keratodermas|Palmoplantar Keratoderma|PPK	40
+849	DOID:3393	coronary artery disease	D003324|D003327|D017202	C0010054|C0010068|C0151744|C0264694	I20-I25|I25|I25.10	CHD|coronary arteriosclerosis|Coronary disease|coronary heart disease|Ischemic Heart Disease|myocardial ischemia	22
+850	DOID:3405	histiocytosis	D015614	C0019618		chronic Histiocytosis X|Hand Schuller Christian disease	2
+851	DOID:345	uterine disease	D014591	C0042131	N85.9		14
+852	DOID:3451	skin carcinoma		C0699893		carcinoma of skin	32
+853	DOID:3459	breast carcinoma	D001943	C0678222		carcinoma of breast|Mammary carcinoma	4
+854	DOID:3463	breast disease	D001941	C0006145	N64.9		40
+855	DOID:3479	uveal cancer		C3665670		Malignant neoplasm of uveal tract|malignant Uveal tumor|Uveal tumor	2
+856	DOID:3480	uveal disease	D014603	C0042161			3
+857	DOID:349	systemic mastocytosis	D034721	C0221013	D47.02	SMCD - systemic mast cell disease|systemic tissue mast cell disease	6
+858	DOID:3490	Noonan syndrome	D009634	C0028326	Q87.19	Turner's phenotype, karyotype normal	13
+859	DOID:3498	pancreatic ductal adenocarcinoma		C1335302		ductal adenocarcinoma of the pancreas|PDAC	2
+860	DOID:350	mastocytosis	D008415	C0024899	D47.09	mast cell hyperplasia	2
+861	DOID:3507	dermatofibrosarcoma protuberans	D018223	C0206647			3
+862	DOID:3534	Lafora disease	D020192	C0751783	G40.C	Lafora Progressive Myoclonic Epilepsy|Lafora's disease|MYOCLONIC EPILEPSY OF LAFORA|progressive myoclonic epilepsy 2	2
+863	DOID:3571	liver cancer	D008113	C0023903|C0024620|C0345904|C0854795	C22.0|C22.9	Ca liver - primary|hepatic cancer|hepatic neoplasm|malignant hepato-biliary neoplasm|malignant neoplasm of liver|malignant neoplasm of liver, not specified as primary or secondary|malignant neoplasm of liver, primary|malignant tumor of liver	19
+864	DOID:3602	toxic encephalopathy	D020258	C0235032		neurotoxicity|neurotoxicity syndrome	3
+865	DOID:3614	Kallmann syndrome	D017436	C0162809	E23.0	familial hypogonadism with anosmia|Hypogonadism with anosmia|Kallman syndrome|Kallman's syndrome	25
+866	DOID:3620	central nervous system cancer	D016543	C0085136|C0348374	C72.9	central nervous system tumor|central nervous system tumors|CNS neoplasm|malignant neoplasm of central nervous system|malignant tumor of CNS|neoplasm of central nervous system	11
+867	DOID:3627	aortic aneurysm	D001014|D001019	C0003486|C0265010|C0265012|C0741160|C1305122	I71.1|I71.3|I71.5|I71.8|I71.9	ruptured aortic aneurysm	16
+868	DOID:363	uterine cancer	D014594	C0042138|C0153567	C55	CA - cancer of uterus|malignant neoplasm of uterus|malignant uterine tumor|neoplasm of uterus|Tumour of uterus|uterine tumor|uterus neoplasm	13
+869	DOID:3635	congenital myasthenic syndrome	D020294	C0751882			38
+870	DOID:3649	pyruvate decarboxylase deficiency	D015325	C0034345	E74.4	deficiency of pyruvic dehydrogenase|pyruvate dehydrogenase complex deficiency disease|pyruvate dehydrogenase deficiency	5
+871	DOID:365	bladder disease	D001745	C0005686	N32.9	Urinary Bladder Disease	15
+872	DOID:3652	Leigh disease	D007888	C0023264	G31.82	Infantile necrotizing encephalomyelopathy|juvenile subacute necrotizing encephalomyelopathy|Leigh syndrome|subacute necrotizing encephalomyelopathy	77
+873	DOID:3687	MELAS syndrome	D017241	C0162671	E88.41	MITOCHONDRIAL MYOPATHY, ENCEPHALOPATHY, LACTIC ACIDOSIS, AND STROKE-LIKE EPISODES	7
+874	DOID:37	skin disease	D012871|D012873	C0029574|C0037274|C0037277		Genodermatosis|skin and subcutaneous tissue disease	83
+875	DOID:374	nutrition disease	D009748	C3714509		Nutritional disorder	52
+876	DOID:3753	Hermansky-Pudlak syndrome	D022861	C0079504	E70.331		11
+877	DOID:3762	cytochrome-c oxidase deficiency disease	D030401	C0268237		MITOCHONDRIAL COMPLEX IV DEFICIENCY	41
+878	DOID:3765	pseudohermaphroditism	D012734	C0021193|C0033804	Q56|Q56.3	Indeterminate sex and pseudohermaphroditism	8
+879	DOID:3770	pulmonary fibrosis	D011658	C0034069		Fibrosis of lung	3
+880	DOID:3781	anovulation	D000858	C0003128			2
+881	DOID:3827	congenital diaphragmatic hernia	D006548	C0019284	K44	Diaphragmatic Hernia	2
+882	DOID:3829	pituitary adenoma	D010911	C0032000		adenoma of the Pituitary gland	2
+883	DOID:3856	male reproductive organ cancer	D005834	C0017417|C0153606	C63.9	male genital cancer|male genital neoplasm|male reproductive system neoplasm|malignant neoplasm of male genital organ|malignant neoplasm of male genital organ or tract|malignant neoplasm of male genital organs|malignant tumor of male genital organ|malignant tumor of male Reproductive system	20
+884	DOID:3883	Lynch syndrome	D003123	C0009405|C4552100		Hereditary Defective Mismatch Repair syndrome|Hereditary non-polyposis colon cancer|Hereditary non-polyposis colon cancer syndrome|Hereditary non-polyposis colorectal cancer|Hereditary non-polyposis colorectal cancer syndrome|Hereditary nonpolyposis colon cancer|Hereditary nonpolyposis colon cancer syndrome|hereditary nonpolyposis colorectal cancer	10
+885	DOID:3892	insulinoma	D007340|D007516	C0021670|C0022134		Insulin-Producing tumor of Islet cells|Islet cell adenoma	2
+886	DOID:3905	lung carcinoma		C0684249		cancer of lung|carcinoma of lung	20
+887	DOID:3908	lung non-small cell carcinoma	D002289	C0007131		Non-small cell lung cancer|non-small cell lung carcinoma|NSCLC	18
+888	DOID:3910	lung adenocarcinoma	D000077192	C0152013|C1335060		adenocarcinoma of lung|bronchogenic lung adenocarcinoma|nonsmall cell adenocarcinoma	5
+889	DOID:3911	progeria	D011371	C0033300	E34.8	HGPS|Hutchinson Gilford syndrome|Hutchinson-Gilford disease|Hutchinson-Gilford Progeria syndrome	2
+890	DOID:3918	pancreatic cystadenoma		C0341486			2
+891	DOID:3947	adrenal gland hyperfunction	D000308	C0001622		Adrenocortical hyperfunction|hyperadrenalism|hypercortisolism	6
+892	DOID:3962	follicular thyroid carcinoma	D018263	C0206682		Follicular adenocarcinoma|Follicular adenocarcinoma, well differentiated|Follicular carcinoma|Thyroid adenocarcinoma|thyroid gland follicular carcinoma	2
+893	DOID:3963	thyroid gland carcinoma	D013964	C0549473		head and neck cancer, Thyroid|Thyroid carcinoma	4
+894	DOID:397	restrictive cardiomyopathy	D002313	C0007196	I42.5	Cardiomyopathy, constrictive|Familial restrictive cardiomyopathy|primary restrictive cardiomyopathy	6
+895	DOID:3973	medullary thyroid carcinoma	C536914	C0238462		Medullary carcinoma of the Thyroid gland|Parafollicular cell carcinoma|thyroid gland medullary carcinoma|Ultimobranchial thyroid tumor|Ultimobranchial thyroid tumour	6
+896	DOID:3978	extrinsic cardiomyopathy		C0155699			2
+897	DOID:3981	pantothenate kinase-associated neurodegeneration	D006211	C0018523	G23.0	brain Iron Accumulation type I syndrome|Hallervorden-Spatz disease|Hallervorden-Spatz syndrome|NBIA1|neurodegeneration with brain iron accumulation 1|Pigmentary pallidal degeneration	2
+898	DOID:399	tuberculosis	D014375	C0041295			7
+899	DOID:3996	urinary system cancer		C0348371	C68.9		23
+900	DOID:4001	ovarian carcinoma					30
+901	DOID:4029	gastritis	D005756	C0017152	K29.7	acute gastric mucosal erosion|Erosive Gastritis|Erosive gastropathy	2
+902	DOID:403	mouth disease	D009059	C0026636			13
+903	DOID:4043	skeletal muscle cancer		C1334619		malignant tumor of Skeletal Muscle	2
+904	DOID:4045	muscle cancer	D009217|D019042	C0027095|C0684743	C49	malignant neoplasm of muscle|malignant tumor of muscle|malignant tumor of the Muscle|myosarcoma	2
+905	DOID:4074	pancreatic adenocarcinoma		C0281361		adenocarcinoma of the pancreas|pancreas adenocarcinoma	3
+906	DOID:4079	heart valve disease	D006349|D016127	C0018824|C0079485		Valvular heart disease	5
+907	DOID:409	liver disease	D008107	C0023895	K76.9	disorder of liver|hepatic disorder	38
+908	DOID:4123	nail disease	D009260	C0027339	L60		2
+909	DOID:4138	bile duct disease	D001649	C0005395		bile duct disorder|disorder of bile duct	20
+910	DOID:4154	dentinogenesis imperfecta	D003811	C0011436	K00.5		3
+911	DOID:4159	skin cancer	D012878	C0007114		CA - skin cancer|cancer of skin|malignant neoplasm of skin|melanoma and Non-melanoma skin cancer	5
+912	DOID:4166	syphilis	D002601	C0007939	A51.0	syphilitic chancre	2
+913	DOID:417	autoimmune disease		C0003089		autoimmune hypersensitivity disease|hypersensitivity reaction type II disease	73
+914	DOID:418	systemic scleroderma	D012595	C0036421	M34.0	progressive systemic sclerosis|Scleroderma|Scleroderma syndrome|systemic sclerosis	7
+915	DOID:419	scleroderma	D012594	C0011644		dermatosclerosis	3
+916	DOID:4194	glucose metabolism disease	D044882	C1257958		disorder of glucose metabolism	78
+917	DOID:4195	hyperglycemia	D006943	C0020456	R73.9		13
+918	DOID:421	hair disease	D006201	C0018500			20
+919	DOID:4226	endometrial stromal sarcoma	D018203	C0206630		endometrial stromal sarcoma, high grade|ESS|Undifferentiated endometrial sarcoma	2
+920	DOID:423	myopathy	D009135	C0026848	G72.9		44
+921	DOID:4249	Gerstmann-Straussler-Scheinker syndrome	D016098	C0017495	A81.82	Gerstmann-Straussler-Scheinker disease|PRION DEMENTIA	3
+922	DOID:4254	osteosclerosis	D010026	C0029464	Q78.2		10
+923	DOID:4329	Erdheim-Chester disease	D031249	C0878675			2
+924	DOID:4330	non-Langerhans-cell histiocytosis	D015616	C0019624			2
+925	DOID:4362	cervical cancer	D002583	C0007847|C0007873	C53	cervical neoplasm|cervix cancer|cervix uteri cancer|neoplasm of uterine cervix|tumor of the Cervix Uteri|uterine cervical neoplasm	3
+926	DOID:4371	Schnitzler syndrome	D019873	C0524988			2
+927	DOID:438	autoimmune disease of the nervous system	D020274	C0751871		autoimmune nervous system disorder	7
+928	DOID:439	neuromuscular junction disease	D020511	C0751950			7
+929	DOID:440	neuromuscular disease	D009468	C0027868	G70.9		33
+930	DOID:4448	macular degeneration	D008268	C0024437		Macular degeneration of retina	18
+931	DOID:445	Bartter disease	D001477	C0004775	E26.81	Aldosteronism with hyperplasia of the adrenal cortex|Bartter's syndrome	6
+932	DOID:4450	renal cell carcinoma	D002292	C0007134		adenocarcinoma of kidney|hypernephroma|RCC	8
+933	DOID:4451	renal carcinoma		C1378703		carcinoma of kidney|kidney carcinoma	6
+934	DOID:446	primary hyperaldosteronism	D003480|D006929	C0010481|C0020428	E24|E26	Cushing syndrome|Cushing's syndrome|hyperaldosteronism	5
+935	DOID:447	renal tubular transport disease	D015499	C0035091		inborn renal tubular transport disorder	4
+936	DOID:4481	allergic rhinitis		C0002103		atopic rhinitis|hay fever|Non-seasonal allergic rhinitis|Perenial allergic rhinitis|pollenosis|seasonal allergic rhinitis	2
+937	DOID:4483	rhinitis	D012220	C0035455			2
+938	DOID:4535	hypotrichosis	D007039	C0020678			47
+939	DOID:4603	epidermolytic hyperkeratosis	D017488	C0079153	Q80.3	Bullous ichthyosiform erythroderma|epidermolytic ichthyosis|Epidermolytic palmoplantar hyperkeratosis	2
+940	DOID:4606	bile duct cancer	D001650	C0005396|C0153453	C24.0	bile duct tumor|Ca extrahepatic bile ducts|malignant neoplasm of the extrahepatic bile duct	12
+941	DOID:4607	biliary tract cancer	D001661	C0005426|C0750952	C24.9	malignant tumour of biliary tract	12
+942	DOID:4621	holoprosencephaly	D016142	C0079541	Q04.2	Holoprosencephaly sequence	17
+943	DOID:4624	Ollier disease	D004687	C0024454	Q78.4	dyschondroplasia|Enchondromatosis with haemangiomata|ENCHONDROMATOSIS, MULTIPLE|Kast's syndrome|osteochondromatosis	2
+944	DOID:4644	epidermolysis bullosa simplex	D016110	C0079298	Q81.0		3
+945	DOID:4645	retinal cancer	D019572	C0024622|C0524801	C69.2	malignant neoplasm of retina|malignant Retinal neoplasm|malignant tumor of retina|neoplasm of retina|Retinal tumor	9
+946	DOID:47	prostate disease	D011469	C0033575	N42.9		20
+947	DOID:4706	infratentorial cancer	D015192	C0021432|C0751593	C71.7	brain neoplasm, Infratentorial|malignant Infratentorial tumors	4
+948	DOID:4752	multiple system atrophy	D012791|D019578	C0037019|C0393571		Shy-Drager syndrome	3
+949	DOID:4776	rapidly progressive glomerulonephritis		C0221239	N01		2
+950	DOID:48	male reproductive system disease	D005832	C0017412	N50.9		21
+951	DOID:480	movement disease	D009069	C0026650			19
+952	DOID:4843	subependymal glioma	D018315	C0206725		mixed subependymoma-ependymoma|Subependymal astrocytoma|WHO grade I Ependymal tumor	2
+953	DOID:4844	benign ependymoma	D004806	C0014474		epithelial ependymoma|WHO grade II Ependymal tumor	2
+954	DOID:4890	juvenile myoclonic epilepsy	D020190	C0270853		Janz syndrome	5
+955	DOID:4896	bile duct adenocarcinoma		C1370800			12
+956	DOID:4897	bile duct carcinoma	D001650	C0740277			12
+957	DOID:4905	pancreatic carcinoma	D010190	C0235974		carcinoma of pancreas|exocrine cancer|Exocrine pancreas carcinoma|Pancreatic carcinoma, familial	5
+958	DOID:4947	cholangiocarcinoma	D018281	C0206698|C0280725	C22.1	adult primary Cholangiocarcinoma|adult primary cholangiocellular carcinoma|cholangiosarcoma	34
+959	DOID:4960	bone marrow cancer	D009196	C0027022	D47.1	bone marrow neoplasm|bone Marrow tumor|malignant bone Marrow tumor|malignant neoplasm of bone marrow	15
+960	DOID:4961	bone marrow disease	D001855	C0005956		bone marrow disorder	19
+961	DOID:4971	myelofibrosis	D055728	C0001815|C0026987	D47.4|D75.81	Agnogenic myeloid metaplasia|Aleukemic myelosis|bone Marrow Fibrosis|Megakaryocytic myelosclerosis|myelosclerosis|primary myelofibrosis	6
+962	DOID:4977	lymphedema	D008209	C0024236		Lymphatic edema|Lymphoedema	2
+963	DOID:4989	pancreatitis	D010195	C0030305	K85.9		4
+964	DOID:4998	trichorhinophalangeal syndrome type II	D015826	C0023003		Langer-Giedion syndrome|Trichorhinophalangeal dysplasia type II|trichorhinophalangeal syndrome type 2	3
+965	DOID:50	thyroid gland disease	D013959	C0040128	E07.9		9
+966	DOID:5077	subependymal giant cell astrocytoma	D001254	C0205768		SEGA	2
+967	DOID:5082	liver cirrhosis	D008103	C0023890	K74.60	Cirrhosis|cirrhosis of liver	16
+968	DOID:5093	thoracic cancer	D013899	C0039981|C0153661	C76.1	Thoracic tumor|thorax cancer|thorax neoplasm|tumor of thorax	40
+969	DOID:5166	endometrial stromal tumor	D036821	C0334695		endometrial Stromal neoplasm	2
+970	DOID:520	aortic disease	D001018	C0003493		aortic disorder|disorder of the aorta	10
+971	DOID:5212	congenital disorder of glycosylation	D018981	C0282577		carbohydrate-deficient glycoprotein syndrome	60
+972	DOID:5223	infertility	D007246	C0021359			3
+973	DOID:526	human immunodeficiency virus infectious disease	D015658	C0019693	B20	HIV infection	22
+974	DOID:5295	intestinal disease	D007410	C0021831	K63.9		101
+975	DOID:53	pituitary gland disease		C0029493		pituitary disease	8
+976	DOID:535	sleep disorder		C0154564		Non-organic sleep disorder	4
+977	DOID:5353	colonic disease	D003108	C0009373		colon disorder	15
+978	DOID:5408	Paget disease of bone	D010001	C0029401	M88	Familial Paget's disease of bone|osseous Paget's disease|osteitis deformans|Paget's bone disease|Paget's disease of bone	5
+979	DOID:5418	schizoaffective disorder	D011618	C0036337	F25		6
+980	DOID:5419	schizophrenia	D012559	C0036341	F20	schizophrenia-1	6
+981	DOID:5425	ovarian hyperstimulation syndrome	D016471	C0085083		secondary Meig's syndrome	3
+982	DOID:5426	primary ovarian insufficiency	D016649	C0085215	E28.3	hypergonadotropic hypogonadism|premature ovarian failure|premature ovarian insufficiency	29
+983	DOID:543	dystonia	D004421|D020821	C0013421|C0393593	G24	dystonic disease	50
+984	DOID:5453	pulmonary venoocclusive disease	D011668	C0034091		pulmonary veno-occlusive disease	2
+985	DOID:5517	stomach carcinoma		C0699791		cancer of the stomach|carcinoma of stomach|gastric carcinoma	2
+986	DOID:552	pneumonia	D011014	C0032285		acute pneumonia	11
+987	DOID:5520	head and neck squamous cell carcinoma	D000077195	C1168401		carcinoma of the head and neck|squamous cell carcinoma of the head and neck|squamous cell carcinomas of head and neck	8
+988	DOID:557	kidney disease	D007674	C0022658	N08	impaired renal function disease|nephropathy	48
+989	DOID:5572	Beckwith-Wiedemann syndrome	D001506	C0004903	Q87.3		4
+990	DOID:5577	gastrinoma	D015408	C0017150		Gastrin cell tumour|Gastrin Secreting tumor|malignant gastrinoma	2
+991	DOID:5603	T-cell acute lymphoblastic leukemia	D015458	C0023492		acute T cell leukemia|Precursor T Lymphoblastic Leukemia|precursor T-lymphoblastic lymphoma/leukemia|T Acute Lymphoblastic Leukemia|T-cell acute lymphocytic leukaemia|T-cell leukemia|T-cell lymphoblastic leukemia/lymphoma	2
+992	DOID:5614	eye disease	D005128	C0015397	H44		151
+993	DOID:5656	cranial nerve disease	D003389	C0010266	G52.9	Cranial nerve disorder|disorder of cranial nerve	3
+994	DOID:5672	large intestine cancer		C0346629	C18.9		29
+995	DOID:5679	retinal disease	D012164	C0035309	H35.9		70
+996	DOID:5690	well-differentiated liposarcoma	D008080	C1370889		atypical lipomatous tumor	2
+997	DOID:5723	optic atrophy	D009896	C0029124	H47.2	atrophy of optic disc	2
+998	DOID:573	nerve compression syndrome	D009408	C0027743|C1510429		Compression neuropathy|entrapment neuropathy|peripheral nerve entrapment syndrome	2
+999	DOID:574	peripheral nervous system disease		C0031117|C1335029		peripheral nerve disease|peripheral neuropathy	65
+1000	DOID:576	proteinuria	D011507	C0033687	R80		8
+1001	DOID:5812	MHC class II deficiency	D016511	C0242583	D81.6	bare lymphocyte syndrome type II|BLSII|SCID due to absent class II HLA antigens	4
+1002	DOID:583	hemolytic anemia	D000743	C0002878	D55-D59	ANEMIA HEMOLYTIC	12
+1003	DOID:5844	myocardial infarction	D009203	C0027051	I21	heart attack|Myocardial infarct	18
+1004	DOID:585	nephrolithiasis	D053040	C0156257	N20	kidney stones|Stone - kidney/ureter	8
+1005	DOID:589	congenital hemolytic anemia	D000745	C0002881	D58.9	congenital hemolytic anaemia|hereditary hemolytic anaemia|hereditary hemolytic anemia	43
+1006	DOID:6000	congestive heart failure	D006333	C0018801|C0018802	I50|I50.9	Cardiac Failure Congestive|CHF|Congestive heart disease|Weak heart	7
+1007	DOID:60001	pulmonary artery disease					3
+1008	DOID:60009	pituitary gland benign neoplasm					2
+1009	DOID:6039	uveal melanoma	D000098943	C0220633		melanoma of Uvea	2
+1010	DOID:6050	esophageal disease	D004935	C0014852	K22.9	esophageal Ulcer	3
+1011	DOID:607	paraplegia	D010264	C0030486	G82.2	Paraplegia, lower	19
+1012	DOID:612	primary immunodeficiency disease	D007153	C0021051	D84.9	hypoimmunity|immune deficiency disorder|immunodeficiency syndrome	85
+1013	DOID:614	lymphopenia	D008231	C0024312	D72.810	Lymphocytopenia	5
+1014	DOID:615	leukopenia	D007970	C0023530	D72.819	Leucopenia	13
+1015	DOID:62	aortic valve disease	D000082862	C1260873			2
+1016	DOID:626	complement deficiency	D000081208	C0272242	D84.1	Complement deficiency disease	7
+1017	DOID:627	severe combined immunodeficiency	D016511	C0085110		combined T and B cell inborn immunodeficiency|SCID	18
+1018	DOID:631	fibromyalgia	D005356	C0016053	M79.7		5
+1019	DOID:633	myositis	D009220	C0027121	M60	Inflammatory disorder of muscle	5
+1020	DOID:635	acquired immunodeficiency syndrome	D000163	C0001175	B20	acquired Immune deficiency|acquired immune deficiency syndrome|AIDS	5
+1021	DOID:6364	migraine	D008881	C0042331|C0149931	G43	migraine disorder|migraine variant|migraine with or without aura	18
+1022	DOID:640	encephalomyelitis	D004679	C0014070		Encephalitis &/or myelitis	4
+1023	DOID:6457	Cowden syndrome	D006223	C0018553		Cowden disease|multiple hamartoma syndrome	9
+1024	DOID:649	prion disease	D017096	C0162534	A81.9	Prion disease pathway|prion induced disorder|Prion protein disease|Spongiform Encephalopathy|transmissible spongiform encephalopathy	6
+1025	DOID:6498	seborrheic keratosis	D017492	C0022603	L82		3
+1026	DOID:65	connective tissue disease	D003240	C0009782		connective tissue disorder|disorder of connective tissue	139
+1027	DOID:653	purine-pyrimidine metabolic disorder		C0029595	E79.8	inborn errors of purine-pyrimidine metabolism	2
+1028	DOID:6536	plasma cell neoplasm	D010265	C1136084		Plasma cell dyscrasia|Plasma cell tumour|Plasmacytic tumor	2
+1029	DOID:654	overnutrition	D044343	C1257763			52
+1030	DOID:655	inherited metabolic disorder	D008661	C0025521		Inborn Errors of Metabolism|inborn metabolism disorder|Metabolic hereditary disorder	234
+1031	DOID:656	adrenal adenoma				adenoma of the Adrenal gland	4
+1032	DOID:657	adenoma	D000236	C0001430|C0334389		acinar cell adenoma|acinic cell adenoma|adenomas	4
+1033	DOID:66	muscle tissue disease					35
+1034	DOID:6688	autoimmune lymphoproliferative syndrome	D056735	C1328840	D89.82	ALPS|Canale-Smith syndrome	9
+1035	DOID:6713	cerebrovascular disease	D002561	C0007820	I67.9	cerebrovascular disorder	47
+1036	DOID:676	systemic juvenile rheumatoid arthritis		C0157916|C0157917|C0157918|C0409667	M08.4	acute juvenile rheumatoid arthritis|juvenile chronic polyarthritis|juvenile idiopathic arthritis|juvenile rheumatoid arthritis|monarticular juvenile rheumatoid arthritis|pauciarticular juvenile arthritis|Pauciarticular onset juvenile chronic arthritis|Still's disease	28
+1037	DOID:678	progressive supranuclear palsy	D013494	C0038868	G23.1	progressive supranuclear ophthalmoplegia|Steele-Richardson-Olszewski syndrome	2
+1038	DOID:680	tauopathy	D024801	C0949664			19
+1039	DOID:684	hepatocellular carcinoma	D006528	C2239176	C22.0	Hepatoma	13
+1040	DOID:686	liver carcinoma	D006528	C0279000		Liver and Intrahepatic bile duct carcinoma	13
+1041	DOID:693	dental enamel hypoplasia	D003744	C0011351		enamel hypoplasia	6
+1042	DOID:699	mitochondrial myopathy	D017240	C0162670			5
+1043	DOID:700	mitochondrial metabolism disease	D028361	C0751651		mitochondrial cytopathy	34
+1044	DOID:7039	Borst-Jadassohn intraepidermal carcinoma		C0334260		Bowen's disease, clonal|Intraepidermal Epithelioma of Jadassohn	3
+1045	DOID:705	Leber hereditary optic neuropathy	D029242	C0917796	H47.22	Leber's hereditary optic neuropathy|Leber's optic atrophy	13
+1046	DOID:706	mature B-cell neoplasm		C1334633		mature B-cell lymphocytic neoplasm	2
+1047	DOID:707	B-cell lymphoma	D016393	C0079731		B-cell lymphocytic neoplasm	10
+1048	DOID:7147	ankylosing spondylitis	D013167	C0038013	M45	Bekhterev syndrome|Bekhterev's disease|Marie-Strumpell disease	18
+1049	DOID:7148	rheumatoid arthritis	D001172	C0003873	M06.9	Arthritis or polyarthritis, rheumatic|atrophic Arthritis	21
+1050	DOID:7188	autoimmune thyroiditis	D013967	C0920350	E06.3	Chronic Lymphocytic Thyroiditis|Hashimoto thyroiditis|Hashimoto's Disease|Hashimoto's syndrome|Hashimoto's thyroiditis|Lymphocytic Thyroiditis	6
+1051	DOID:720	normocytic anemia		C0085577		ANEMIA NORMOCYTIC|Normocytic normochromic anemia	24
+1052	DOID:731	urinary system benign neoplasm	D014571	C0042076		neoplasm of urinary system|tumor of the urinary system|tumor of urinary tract|urinary tract neoplasm	2
+1053	DOID:7400	Nijmegen breakage syndrome	D049932	C0398791		ataxia-telangiectasia variant|Berlin breakage syndrome|immunodeficiency-microcephaly-chromosomal instability syndrome|Microcephaly, normal intelligence and immunodeficiency|microcephaly-immunodeficiency-lymphoreticuloma syndrome|NBS|Seemanova syndrome II|Seemanova syndrome type 2	2
+1054	DOID:749	active peptic ulcer disease				GI Bleeding	2
+1055	DOID:75	lymphatic system disease	D008206	C0024228		disease of lympoid system|disorder of lymph node and lymphatics|disorder of lymphatic system|disorder of lymphoid system|Lymphangiopathy|Lymphatic disease|lymphatic disorder|lympoid system disease	38
+1056	DOID:750	peptic ulcer disease	D010437	C0030920	K27	acute peptic ulcer with hemorrhage|acute peptic ulcer with hemorrhage and perforation|acute peptic ulcer without hemorrhage and without perforation	2
+1057	DOID:76	stomach disease	D013272	C0038354		gastric disease|Gastropathy|stomach disorder	17
+1058	DOID:767	muscular atrophy	D009133	C0026846		Amyotrophia|Muscle wasting|Wasting - muscle	3
+1059	DOID:768	retinoblastoma	D012175	C0035335		neuroblastoma of Retina|RB|RB - Retinoblastoma	9
+1060	DOID:769	neuroblastoma	D009447	C0027819			8
+1061	DOID:771	retinal cell cancer		C1335765			9
+1062	DOID:783	end stage renal disease				end stage renal failure|end-stage kidney disease	6
+1063	DOID:784	chronic kidney disease	D007676	C0022661	N18.9	chronic kidney failure|chronic renal disease|chronic renal failure syndrome|CKD|CRF|renal failure - chronic	13
+1064	DOID:811	lipodystrophy	D008060	C0023787	E88.10		4
+1065	DOID:820	myocarditis	D009205	C0027059	I51.4	Myocardial inflammation	2
+1066	DOID:824	periodontitis	D010518	C0031099	K05.3	chronic pericementitis	3
+1067	DOID:8283	peritonitis	D010538	C0029823		acute generalized peritonitis|primary bacterial peritonitis|Retractile mesenteritis|sclerosing mesenteritis	3
+1068	DOID:83	cataract		C0029531	H26		100
+1069	DOID:8398	osteoarthritis		C0157946		degenerative arthritis|degenerative joint disease|hypertrophic arthritis|osteoarthrosis|Osteoarthrosis and allied disorder	15
+1070	DOID:8411	kidney angiomyolipoma		C0241961		Angiomyolipoma of kidney|renal Angiomyolipoma	2
+1071	DOID:8432	polycythemia	D011086	C0032461	D75.1	Erythrocythemia	4
+1072	DOID:8466	retinal degeneration	D012162	C0035304		degeneration of retina	50
+1073	DOID:8469	influenza	D007251	C0021400	J11.1	flu|influenza with non-respiratory manifestation|Influenza with other manifestations	8
+1074	DOID:848	arthritis	D001168	C0003864	M19.90	Inflammatory disorder of joint	32
+1075	DOID:8498	hereditary night blindness	C537743	C1306122		Congenital night blindness	5
+1076	DOID:8499	night blindness	D009755	C0028077	H53.6	nyctalopia	6
+1077	DOID:850	lung disease	D008171	C0024115	J98.4		58
+1078	DOID:8501	fundus dystrophy	D058499	C0854723		Retinal Dystrophy	7
+1079	DOID:8502	bullous skin disease					7
+1080	DOID:8506	bullous pemphigoid	D010391	C0030805	L12.0		2
+1081	DOID:8515	Cor pulmonale	D011660	C0034072	I27.81	cardiopulmonary disease|pulmonary heart disease	3
+1082	DOID:8534	gastroesophageal reflux disease	D005764	C0017168	K21.9	Acid reflux|Gastresophageal reflux|Gastro-esophageal reflux|Gastroesophageal reflux|GERD|GERD - Gastro-esophageal reflux disease	2
+1083	DOID:8536	herpes zoster	D006562	C0019360	B02	herpes zona|Shingles	7
+1084	DOID:854	collagen disease	D003095	C0009326		collagen disorder	8
+1085	DOID:8545	malignant hyperthermia	D008305	C0024591	T88.3	anesthesia related hyperthermia|malignant hyperpyrexia due to anesthesia	2
+1086	DOID:8552	chronic myeloid leukemia	D015464			chronic granulocytic leukaemia|chronic granulocytic leukemia|chronic myelogenous leukaemia|chronic myelogenous leukemia|chronic myeloid leukaemia|CML|CML - chronic Myelogenous Leukemia|Myeloid Leukemia, chronic	4
+1087	DOID:8567	Hodgkin's lymphoma	D006689	C0019829	C81	HL|Hodgkin disease|Hodgkin lymphoma|Hodgkin's sarcoma|Hodgkins lymphoma|stage I Subdiaphragmatic Hodgkin Lymphoma|stage II Subdiaphragmatic Hodgkin Lymphoma	2
+1088	DOID:8577	ulcerative colitis	D003093	C0009324|C0375359	K51	Left-sided ulcerative colitis	10
+1089	DOID:865	vasculitis	D014657	C0042384		Angiitis	6
+1090	DOID:8691	mycosis fungoides	D009182	C0026948	C84.0	mycosis fungoides lymphoma	4
+1091	DOID:8692	myeloid leukemia	D007951	C0023470	C92	leukaemia myelogenous|leukemia myelogenous|myeloid granulocytic leukaemia|myeloid granulocytic leukemia|myeloid leukaemia|Non-Lymphocytic Leukemia	17
+1092	DOID:870	neuropathy		C0442874	G62.9	peripheral neuropathy	156
+1093	DOID:8712	neurofibromatosis	D017253	C0162678|C0495632	Q85.0|Q85.00		2
+1094	DOID:8725	vascular dementia	D015140|D015161	C0011263|C0011269	F01	Multi Infarct Dementia|multifocal dementia	2
+1095	DOID:8778	Crohn's disease	D003424	C0156147	K50.1	Crohn disease|Crohn's disease of colon|Crohn's disease of large bowel|Granulomatous Colitis|Pediatric Crohn's disease	18
+1096	DOID:8805	intermediate coronary syndrome	D000789	C0002965	I20.0	Angina at rest|Anginal chest pain at rest|Impending infarction|Preinfarction angina|Unstable angina|Worsening angina	2
+1097	DOID:883	parasitic helminthiasis infectious disease	D006373	C0018889	B83.9	helminth infection|helminthiasis|helminthosis|worm infection	4
+1098	DOID:8857	lupus erythematosus		C0409974	L93	lupus	15
+1099	DOID:8869	neuromyelitis optica	D009471	C0027873	G36.0	Devic's disease|Devic's syndrome	12
+1100	DOID:8881	rosacea	D012393	C0035854	L71	Acne roscea|Acne, erythematosa	5
+1101	DOID:8893	psoriasis	D011565	C0033860	L40		66
+1102	DOID:891	progressive myoclonus epilepsy	D020191	C0751778		PME|progressive myoclonic epilepsy	2
+1103	DOID:8929	atrophic gastritis	D005757	C0017154	K29.4	gastric atrophy	2
+1104	DOID:893	Wilson disease	D006527	C0019202	E83.01	Cerebral pseudosclerosis|hepatolenticular degeneration|Westphal pseudosclerosis|Westphal-Strumpell syndrome|Wilson's disease	3
+1105	DOID:8936	plantar fascial fibromatosis	D000071380	C0158360	M72.2	Dupuytren's contracture of foot|Ledderhose's disease	86
+1106	DOID:8943	lattice corneal dystrophy	C537935			familial amyloid neuropathy, Finnish type	3
+1107	DOID:8955	sideroblastic anemia	D000756	C0002896	D64.3	ANEMIA SIDEROBLASTIC|Anemia, hypochromic with iron loading	2
+1108	DOID:896	metal metabolism disorder	D008664	C0025534		inborn metal metabolism disorder	4
+1109	DOID:898	autosomal dominant polycystic kidney disease	D007690	C0022680	Q61.3	ADPKD|Congenital biliary ectasias	2
+1110	DOID:8986	narcolepsy	D009290	C0027404	G47.41	Narcolepsy, without cataplexy|paroxysmal sleep	9
+1111	DOID:8997	polycythemia vera	D011087	C0032463|C0152272	D45	chronic erythremia|Osler-Vaquez syndrome|Polycythaemia rubra vera|Proliferative polycythaemia	2
+1112	DOID:90	degenerative disc disease		C0410606		cervical disc degenerative disease|intervertebral disc degeneration|lumbar disc degeneration|vertebral disc disease	13
+1113	DOID:9008	psoriatic arthritis	D015535	C0003872	L40.5	arthritis psoriatica|arthropathic psoriasis|psoriatic arthropathy	9
+1114	DOID:905	Zellweger syndrome	D015211	C0043459	E71.510	cerebrohepatorenal syndrome|congenital iron overload	13
+1115	DOID:906	peroxisomal disease	D018901	C0282528	E71.5	peroxisomal disorder	20
+1116	DOID:9074	systemic lupus erythematosus	D008180	C0024141	M32.9	disseminated lupus erythematosus|Lupus Erythematosus, systemic|SLE - Lupus Erythematosus, systemic	34
+1117	DOID:9091	REM sleep behavior disorder	D020187	C0751772	G47.52	Rapid eye movement sleep behavior disorder|Rapid eye movement sleep behaviour disorder|REM sleep behaviour disorder	2
+1118	DOID:9119	acute myeloid leukemia	D015470	C0023467	C92.0	acute myeloblastic leukaemia|acute myeloblastic leukemia|acute myelogenous leukaemia|acute myelogenous leukemia|acute myeloid leukaemia|AML - acute Myeloid Leukemia|Leukemia, Myelocytic, acute	14
+1119	DOID:9120	amyloidosis	D000686	C0002726	E85	amyloid disease	48
+1120	DOID:9164	achalasia	D004931	C0014848	K22.0	achalasia of cardia|achalasia of esophagus|cardiospasm|esophageal achalasia|hypertensive lower esophageal sphincter|Lack of reflex relaxation of lower oesophageal sphincter	3
+1121	DOID:9169	Wiskott-Aldrich syndrome	D014923	C0043194	D82.0	Wiskott syndrome	2
+1122	DOID:9182	pemphigus	D010392	C0030807	L10		2
+1123	DOID:9192	dyskinesia of esophagus	D015154	C0014858	K22.4	Dyskinesia of oesophagus|esophageal dysmotility|esophageal motility disorder|Oesophageal dysmotility|Oesophageal motor disorder	2
+1124	DOID:9206	Barrett's esophagus	D001471	C0004763	K22.7	Barrett esophagus|Barrett's esophagus with esophagitis|Barrett's oesophagus|Barrett's ulcer of esophagus|Barretts syndrome|ulcerative esophagitis	2
+1125	DOID:9245	Alagille syndrome	D016738	C0085280	Q44.71	Alagille-Watson syndrome|Arteriohepatic dysplasia	3
+1126	DOID:9246	cerebral amyloid angiopathy	D028243	C0268393|C1510489|C1527338|C1956349		Cerebral Hemorrhage, Hereditary, with Amyloidosis|Hereditary Cerebral Hemorrhage with Amyloidosis	5
+1127	DOID:9250	acrocallosal syndrome	D055673	C0796147		ACLS|SCHINZEL ACROCALLOSAL SYNDROME|Schinzel syndrome 1	2
+1128	DOID:9252	amino acid metabolic disorder	D000592	C0002514		inborn errors of amino acid metabolism	27
+1129	DOID:9253	gastrointestinal stromal tumor	D046152	C0238198	C49.A	GANT|gastrointestinal stromal tumour|GIST|Stromal tumor of gastrointestinal tract|Stromal tumour of gastrointestinal tract	7
+1130	DOID:9255	frontotemporal dementia	C563003	C0520716		frontotemporal lobar degeneration|multiple system tauopathy with presenile dementia|pallidopontonigral degeneration|Wilhemsen-Lynch disease	8
+1131	DOID:9256	colorectal cancer	D015179	C0009404|C0346629	C18.9		29
+1132	DOID:9258	Waardenburg syndrome	D014849	C0079661|C1847800|C3266898		van der Hoeve Halbertsona Waardenburg syndrome|Waardenburg Shah syndrome|Waardenburg's syndrome|Waardenburg, types I and/or II	6
+1133	DOID:9263	homocystinuria	D006712	C0019880	E72.11	CBS deficiency|cystathionine beta synthase deficiency|cystathionine synthase deficiency	5
+1134	DOID:9266	cystinuria	D003555	C0010691	E72.01		2
+1135	DOID:9267	urea cycle disorder	D056806	C0154246	E72.2	disorder of metabolism of ornithine, citrulline, argininosuccinic acid, arginine and ammonia|disorder of urea cycle metabolism|urea cycle defect	2
+1136	DOID:9268	glycine encephalopathy	D020158	C0751748	E72.51	GCE|NKH|Non-ketotic hyperglycinemia|nonketotic hyperglycinemia	2
+1137	DOID:9269	maple syrup urine disease	D008375	C0024776	E71.0	branched chain ketoaciduria|dihydrolipoamide dehydrogenase deficiency|Ketoacidaemia	5
+1138	DOID:9270	alkaptonuria	D000474	C0002066	E70.29	alcaptonuria|deficiency of homogentisicase|Homogentisate 1,2-dioxygenase deficiency	2
+1139	DOID:9273	citrullinemia	D020159	C0175683	E72.23	ASS deficiency|deficiency of citrulline-aspartate ligase	2
+1140	DOID:9275	tyrosinemia		C0268483	E70.21		3
+1141	DOID:9281	phenylketonuria	D010661|D017042	C0031485|C0085547		Folling's disease|maternal phenylketonuria|phenylalaninemia|PKU	4
+1142	DOID:9296	cleft lip	D002971	C0008924|C0158651	Q36	cheiloschisis|cleft lip, unilateral, complete|complete unilateral cleft lip|hare lip|Labium leporinum	20
+1143	DOID:934	viral infectious disease	D001102|D014777	C0003723|C0042769	A94|B34.9	Viral disease|Viral Infection|virus infection	41
+1144	DOID:9351	diabetes mellitus	D003920	C0011849	E08-E13	diabetes	134
+1145	DOID:9352	type 2 diabetes mellitus	D003924	C0011860	E11	insulin resistance|NIDDM|non-insulin-dependent diabetes mellitus|type 2 diabetes|type II diabetes mellitus	34
+1146	DOID:936	brain disease	D001927	C0006111|C0085584	G93.40|G93.9	encephalopathy	209
+1147	DOID:9406	hypopituitarism	D007018	C0020635	E23.0	pituitary hormone deficiency|Pituitary hypofunction|Pituitary insufficiency	5
+1148	DOID:9408	acute myocardial infarction		C0155626	I21		5
+1149	DOID:9409	diabetes insipidus	D003919	C0011848	E23.2		4
+1150	DOID:9410	combined pituitary hormone deficiency	C580003	C0242343	E23.0	panhypopituitarism|Simmond's disease|Simmonds' disease	27
+1151	DOID:9415	allergic asthma		C0155877	J45	atopic asthma|extrinsic asthma with acute exacerbation|extrinsic asthma with status asthmaticus	3
+1152	DOID:9446	cholangitis	D002761	C0008311	K83.0		2
+1153	DOID:9452	steatotic liver disease	D005234|D005235	C0015695|C0015696	K70.0	alcoholic fatty liver|cryptogenic steatotic liver disease|Fatty change of liver|fatty liver disease|hepatic lipidosis|hepatic steatosis|SLD|Steatosis of liver	17
+1154	DOID:9455	lipid storage disease	D008064	C0023794|C0029591	E75.6	inborn lipid storage disorder|Lipoid storage diseas|lipoidosis	32
+1155	DOID:9471	meningitis	D008581	C0025289	G03		2
+1156	DOID:9477	pulmonary embolism	D011655	C0034065	I26	pulmonary artery embolism|pulmonary embolus	3
+1157	DOID:9500	leukocyte disease	D007960	C0023510	D72.9		28
+1158	DOID:9538	multiple myeloma	D009101	C0026764	C90.0	myeloma	15
+1159	DOID:9553	adrenal gland disease	D000307	C0001621	E27.9		7
+1160	DOID:9562	primary ciliary dyskinesia	D002925	C0008780		ciliary motility disorder|immotile ciliary syndrome	61
+1161	DOID:9563	bronchiectasis	D001987	C0006267	J47	Polynesian bronchiectasis	3
+1162	DOID:9588	encephalitis	D004660	C0014038			4
+1163	DOID:963	episodic ataxia	C580065	C1720189		Isaacs syndrome	5
+1164	DOID:974	upper respiratory tract disease		C0029581			5
+1165	DOID:9741	biliary tract disease	D001660	C0005424	K83.9		20
+1166	DOID:9744	type 1 diabetes mellitus	D003922	C0011854	E10	IDDM|insulin-dependent diabetes mellitus|type I diabetes mellitus	23
+1167	DOID:9799	eye degenerative disease		C0154777	H44.5		50
+1168	DOID:9810	polyarteritis nodosa	D010488	C0031036	M30.0		3
+1169	DOID:9821	choroideremia	D015794	C0008525	H31.21	progressive Choroidal Atrophy	2
+1170	DOID:9834	hyperopia	D006956	C0020490	H52.0	Far-sightedness|farsightedness|hypermetropia	2
+1171	DOID:986	alopecia areata	D000506	C0002171	L63	Circumscribed alopecia	44
+1172	DOID:987	alopecia	D000505	C0002170	L65.9		7
+1173	DOID:9870	galactosemia	D005693	C0016952	E74.21	Galactosaemia|Galactose intolerance	3
+1174	DOID:9884	muscular dystrophy	D009136	C0026850	G71.0		23
+1175	DOID:9942	lymph node disease		C0272394			2
+1176	DOID:9952	acute lymphoblastic leukemia		C0023449|C1335469	C91.00	acute lymphoblastic leukaemia|acute lymphocytic leukaemia|ALL|precursor lymphoblastic lymphoma/leukemia	6
+1177	DOID:9970	obesity	D009765	C0028754	E66.9		92
+1178	DOID:9973	substance dependence		C0439857			9
+1179	DOID:9974	drug dependence		C0029792			5
+1180	DOID:999	hypereosinophilic syndrome	D004802	C0014457	D72.1	eosinophilia|Eosinophilic leukocytosis	5
+1181	DOID:9993	hypoglycemia	D007003	C0020615	E16.2	Hypoglycaemia	4
+1182	ICD10:A	ICD10:A					5
+1183	ICD10:A8	ICD10:A8					5
+1184	ICD10:A81	ICD10:A81					5
+1185	ICD10:C	ICD10:C					245
+1186	ICD10:C1	ICD10:C1					25
+1187	ICD10:C16	ICD10:C16					14
+1188	ICD10:C18	ICD10:C18					12
+1189	ICD10:C2	ICD10:C2					52
+1190	ICD10:C20	ICD10:C20					2
+1191	ICD10:C22	ICD10:C22					28
+1192	ICD10:C220	ICD10:C220					13
+1193	ICD10:C221	ICD10:C221					12
+1194	ICD10:C229	ICD10:C229					19
+1195	ICD10:C24	ICD10:C24					12
+1196	ICD10:C25	ICD10:C25					14
+1197	ICD10:C26	ICD10:C26					30
+1198	ICD10:C261	ICD10:C261					29
+1199	ICD10:C4	ICD10:C4					11
+1200	ICD10:C44	ICD10:C44					6
+1201	ICD10:C47	ICD10:C47					6
+1202	ICD10:C470	ICD10:C470					6
+1203	ICD10:C5	ICD10:C5					56
+1204	ICD10:C50	ICD10:C50					40
+1205	ICD10:C53	ICD10:C53					3
+1206	ICD10:C54	ICD10:C54					6
+1207	ICD10:C541	ICD10:C541					6
+1208	ICD10:C55	ICD10:C55					13
+1209	ICD10:C56	ICD10:C56					15
+1210	ICD10:C57	ICD10:C57					28
+1211	ICD10:C6	ICD10:C6					45
+1212	ICD10:C61	ICD10:C61					20
+1213	ICD10:C63	ICD10:C63					20
+1214	ICD10:C64	ICD10:C64					10
+1215	ICD10:C67	ICD10:C67					13
+1216	ICD10:C68	ICD10:C68					23
+1217	ICD10:C69	ICD10:C69					9
+1218	ICD10:C692	ICD10:C692					9
+1219	ICD10:C7	ICD10:C7					48
+1220	ICD10:C71	ICD10:C71					3
+1221	ICD10:C72	ICD10:C72					11
+1222	ICD10:C729	ICD10:C729					11
+1223	ICD10:C73	ICD10:C73					6
+1224	ICD10:C75	ICD10:C75					35
+1225	ICD10:C759	ICD10:C759					35
+1226	ICD10:C8	ICD10:C8					245
+1227	ICD10:C80	ICD10:C80					245
+1228	ICD10:C81	ICD10:C81					2
+1229	ICD10:C83	ICD10:C83					5
+1230	ICD10:C833	ICD10:C833					2
+1231	ICD10:C84	ICD10:C84					5
+1232	ICD10:C840	ICD10:C840					4
+1233	ICD10:C844	ICD10:C844					5
+1234	ICD10:C85	ICD10:C85					16
+1235	ICD10:C9	ICD10:C9					39
+1236	ICD10:C90	ICD10:C90					8
+1237	ICD10:C900	ICD10:C900					8
+1238	ICD10:C92	ICD10:C92					17
+1239	ICD10:C920	ICD10:C920					14
+1240	ICD10:C95	ICD10:C95					31
+1241	ICD10:C960	ICD10:C960					2
+1242	ICD10:D	ICD10:D					304
+1243	ICD10:D0	ICD10:D0					3
+1244	ICD10:D09	ICD10:D09					3
+1245	ICD10:D180	ICD10:D180					2
+1246	ICD10:D3	ICD10:D3					21
+1247	ICD10:D30	ICD10:D30					2
+1248	ICD10:D35	ICD10:D35					8
+1249	ICD10:D36	ICD10:D36					21
+1250	ICD10:D4	ICD10:D4					255
+1251	ICD10:D48	ICD10:D48					255
+1252	ICD10:D5	ICD10:D5					13
+1253	ICD10:D53	ICD10:D53					2
+1254	ICD10:D531	ICD10:D531					2
+1255	ICD10:D56	ICD10:D56					3
+1256	ICD10:D560	ICD10:D560					3
+1257	ICD10:D561	ICD10:D561					2
+1258	ICD10:D569	ICD10:D569					3
+1259	ICD10:D58	ICD10:D58					3
+1260	ICD10:D580	ICD10:D580					2
+1261	ICD10:D581	ICD10:D581					3
+1262	ICD10:D59	ICD10:D59					5
+1263	ICD10:D593	ICD10:D593					5
+1264	ICD10:D6	ICD10:D6					43
+1265	ICD10:D61	ICD10:D61					12
+1266	ICD10:D610	ICD10:D610					12
+1267	ICD10:D64	ICD10:D64					36
+1268	ICD10:D643	ICD10:D643					2
+1269	ICD10:D644	ICD10:D644					4
+1270	ICD10:D649	ICD10:D649					36
+1271	ICD10:D68	ICD10:D68					3
+1272	ICD10:D69	ICD10:D69					9
+1273	ICD10:D696	ICD10:D696					8
+1274	ICD10:D7	ICD10:D7					21
+1275	ICD10:D70	ICD10:D70					6
+1276	ICD10:D71	ICD10:D71					2
+1277	ICD10:D72	ICD10:D72					9
+1278	ICD10:D721	ICD10:D721					5
+1279	ICD10:D728	ICD10:D728					5
+1280	ICD10:D75	ICD10:D75					4
+1281	ICD10:D750	ICD10:D750					4
+1282	ICD10:D8	ICD10:D8					13
+1283	ICD10:D81	ICD10:D81					5
+1284	ICD10:D817	ICD10:D817					2
+1285	ICD10:D819	ICD10:D819					5
+1286	ICD10:D82	ICD10:D82					2
+1287	ICD10:D83	ICD10:D83					4
+1288	ICD10:D86	ICD10:D86					2
+1289	ICD10:E	ICD10:E					347
+1290	ICD10:E0	ICD10:E0					6
+1291	ICD10:E03	ICD10:E03					6
+1292	ICD10:E031	ICD10:E031					6
+1293	ICD10:E039	ICD10:E039					6
+1294	ICD10:E1	ICD10:E1					76
+1295	ICD10:E11	ICD10:E11					33
+1296	ICD10:E14	ICD10:E14					71
+1297	ICD10:E16	ICD10:E16					5
+1298	ICD10:E162	ICD10:E162					4
+1299	ICD10:E2	ICD10:E2					21
+1300	ICD10:E23	ICD10:E23					9
+1301	ICD10:E230	ICD10:E230					5
+1302	ICD10:E232	ICD10:E232					2
+1303	ICD10:E237	ICD10:E237					8
+1304	ICD10:E24	ICD10:E24					3
+1305	ICD10:E26	ICD10:E26					5
+1306	ICD10:E260	ICD10:E260					4
+1307	ICD10:E27	ICD10:E27					7
+1308	ICD10:E279	ICD10:E279					7
+1309	ICD10:E28	ICD10:E28					5
+1310	ICD10:E3	ICD10:E3					88
+1311	ICD10:E35	ICD10:E35					84
+1312	ICD10:E5	ICD10:E5					3
+1313	ICD10:E53	ICD10:E53					2
+1314	ICD10:E538	ICD10:E538					2
+1315	ICD10:E55	ICD10:E55					3
+1316	ICD10:E550	ICD10:E550					3
+1317	ICD10:E56	ICD10:E56					2
+1318	ICD10:E561	ICD10:E561					2
+1319	ICD10:E6	ICD10:E6					52
+1320	ICD10:E66	ICD10:E66					52
+1321	ICD10:E7	ICD10:E7					90
+1322	ICD10:E70	ICD10:E70					6
+1323	ICD10:E700	ICD10:E700					2
+1324	ICD10:E702	ICD10:E702					2
+1325	ICD10:E703	ICD10:E703					5
+1326	ICD10:E71	ICD10:E71					5
+1327	ICD10:E710	ICD10:E710					2
+1328	ICD10:E711	ICD10:E711					2
+1329	ICD10:E72	ICD10:E72					22
+1330	ICD10:E720	ICD10:E720					2
+1331	ICD10:E722	ICD10:E722					2
+1332	ICD10:E729	ICD10:E729					22
+1333	ICD10:E73	ICD10:E73					2
+1334	ICD10:E74	ICD10:E74					11
+1335	ICD10:E740	ICD10:E740					9
+1336	ICD10:E744	ICD10:E744					2
+1337	ICD10:E75	ICD10:E75					32
+1338	ICD10:E753	ICD10:E753					7
+1339	ICD10:E754	ICD10:E754					5
+1340	ICD10:E756	ICD10:E756					32
+1341	ICD10:E76	ICD10:E76					8
+1342	ICD10:E77	ICD10:E77					5
+1343	ICD10:E771	ICD10:E771					5
+1344	ICD10:E78	ICD10:E78					19
+1345	ICD10:E789	ICD10:E789					19
+1346	ICD10:E79	ICD10:E79					2
+1347	ICD10:E8	ICD10:E8					273
+1348	ICD10:E80	ICD10:E80					2
+1349	ICD10:E83	ICD10:E83					4
+1350	ICD10:E85	ICD10:E85					27
+1351	ICD10:E87	ICD10:E87					3
+1352	ICD10:E88	ICD10:E88					269
+1353	ICD10:E9	ICD10:E9					269
+1354	ICD10:E90	ICD10:E90					269
+1355	ICD10:F	ICD10:F					58
+1356	ICD10:F0	ICD10:F0					24
+1357	ICD10:F00	ICD10:F00					18
+1358	ICD10:F01	ICD10:F01					2
+1359	ICD10:F011	ICD10:F011					2
+1360	ICD10:F019	ICD10:F019					2
+1361	ICD10:F02	ICD10:F02					4
+1362	ICD10:F03	ICD10:F03					13
+1363	ICD10:F2	ICD10:F2					8
+1364	ICD10:F20	ICD10:F20					6
+1365	ICD10:F25	ICD10:F25					2
+1366	ICD10:F3	ICD10:F3					20
+1367	ICD10:F31	ICD10:F31					3
+1368	ICD10:F32	ICD10:F32					19
+1369	ICD10:F33	ICD10:F33					19
+1370	ICD10:F39	ICD10:F39					20
+1371	ICD10:F4	ICD10:F4					5
+1372	ICD10:F41	ICD10:F41					4
+1373	ICD10:F419	ICD10:F419					4
+1374	ICD10:F43	ICD10:F43					4
+1375	ICD10:F431	ICD10:F431					4
+1376	ICD10:F5	ICD10:F5					3
+1377	ICD10:F51	ICD10:F51					4
+1378	ICD10:F8	ICD10:F8					7
+1379	ICD10:F84	ICD10:F84					7
+1380	ICD10:F840	ICD10:F840					4
+1381	ICD10:F9	ICD10:F9					4
+1382	ICD10:F90	ICD10:F90					4
+1383	ICD10:F900	ICD10:F900					4
+1384	ICD10:G	ICD10:G					391
+1385	ICD10:G1	ICD10:G1					85
+1386	ICD10:G10	ICD10:G10					3
+1387	ICD10:G11	ICD10:G11					20
+1388	ICD10:G114	ICD10:G114					19
+1389	ICD10:G12	ICD10:G12					20
+1390	ICD10:G122	ICD10:G122					20
+1391	ICD10:G129	ICD10:G129					3
+1392	ICD10:G13	ICD10:G13					57
+1393	ICD10:G130	ICD10:G130					57
+1394	ICD10:G2	ICD10:G2					36
+1395	ICD10:G20	ICD10:G20					20
+1396	ICD10:G24	ICD10:G24					15
+1397	ICD10:G249	ICD10:G249					15
+1398	ICD10:G25	ICD10:G25					4
+1399	ICD10:G258	ICD10:G258					3
+1400	ICD10:G3	ICD10:G3					52
+1401	ICD10:G30	ICD10:G30					18
+1402	ICD10:G31	ICD10:G31					30
+1403	ICD10:G310	ICD10:G310					7
+1404	ICD10:G318	ICD10:G318					26
+1405	ICD10:G35	ICD10:G35					7
+1406	ICD10:G37	ICD10:G37					8
+1407	ICD10:G379	ICD10:G379					7
+1408	ICD10:G4	ICD10:G4					102
+1409	ICD10:G40	ICD10:G40					93
+1410	ICD10:G43	ICD10:G43					5
+1411	ICD10:G45	ICD10:G45					2
+1412	ICD10:G459	ICD10:G459					2
+1413	ICD10:G47	ICD10:G47					4
+1414	ICD10:G5	ICD10:G5					5
+1415	ICD10:G52	ICD10:G52					3
+1416	ICD10:G529	ICD10:G529					3
+1417	ICD10:G56	ICD10:G56					2
+1418	ICD10:G560	ICD10:G560					2
+1419	ICD10:G6	ICD10:G6					3
+1420	ICD10:G60	ICD10:G60					2
+1421	ICD10:G7	ICD10:G7					23
+1422	ICD10:G71	ICD10:G71					23
+1423	ICD10:G710	ICD10:G710					23
+1424	ICD10:G712	ICD10:G712					7
+1425	ICD10:G8	ICD10:G8					19
+1426	ICD10:G82	ICD10:G82					19
+1427	ICD10:G822	ICD10:G822					19
+1428	ICD10:G9	ICD10:G9					331
+1429	ICD10:G92	ICD10:G92					3
+1430	ICD10:G93	ICD10:G93					209
+1431	ICD10:G939	ICD10:G939					209
+1432	ICD10:G96	ICD10:G96					330
+1433	ICD10:G969	ICD10:G969					330
+1434	ICD10:H	ICD10:H					148
+1435	ICD10:H1	ICD10:H1					10
+1436	ICD10:H18	ICD10:H18					10
+1437	ICD10:H185	ICD10:H185					5
+1438	ICD10:H186	ICD10:H186					5
+1439	ICD10:H2	ICD10:H2					37
+1440	ICD10:H21	ICD10:H21					2
+1441	ICD10:H219	ICD10:H219					2
+1442	ICD10:H26	ICD10:H26					36
+1443	ICD10:H269	ICD10:H269					36
+1444	ICD10:H27	ICD10:H27					36
+1445	ICD10:H279	ICD10:H279					36
+1446	ICD10:H3	ICD10:H3					68
+1447	ICD10:H35	ICD10:H35					68
+1448	ICD10:H353	ICD10:H353					13
+1449	ICD10:H359	ICD10:H359					68
+1450	ICD10:H4	ICD10:H4					8
+1451	ICD10:H40	ICD10:H40					3
+1452	ICD10:H42	ICD10:H42					3
+1453	ICD10:H47	ICD10:H47					2
+1454	ICD10:H472	ICD10:H472					2
+1455	ICD10:H49	ICD10:H49					5
+1456	ICD10:H494	ICD10:H494					5
+1457	ICD10:H5	ICD10:H5					12
+1458	ICD10:H53	ICD10:H53					10
+1459	ICD10:H535	ICD10:H535					5
+1460	ICD10:H536	ICD10:H536					6
+1461	ICD10:H54	ICD10:H54					6
+1462	ICD10:H7	ICD10:H7					25
+1463	ICD10:H70	ICD10:H70					25
+1464	ICD10:H9	ICD10:H9					25
+1465	ICD10:H93	ICD10:H93					25
+1466	ICD10:H939	ICD10:H939					25
+1467	ICD10:I	ICD10:I					118
+1468	ICD10:I0	ICD10:I0					4
+1469	ICD10:I06	ICD10:I06					2
+1470	ICD10:I060	ICD10:I060					2
+1471	ICD10:I1	ICD10:I1					2
+1472	ICD10:I10	ICD10:I10					2
+1473	ICD10:I15	ICD10:I15					2
+1474	ICD10:I2	ICD10:I2					12
+1475	ICD10:I20	ICD10:I20					2
+1476	ICD10:I200	ICD10:I200					2
+1477	ICD10:I21	ICD10:I21					5
+1478	ICD10:I26	ICD10:I26					3
+1479	ICD10:I27	ICD10:I27					3
+1480	ICD10:I270	ICD10:I270					3
+1481	ICD10:I279	ICD10:I279					3
+1482	ICD10:I3	ICD10:I3					6
+1483	ICD10:I35	ICD10:I35					2
+1484	ICD10:I350	ICD10:I350					2
+1485	ICD10:I359	ICD10:I359					2
+1486	ICD10:I4	ICD10:I4					54
+1487	ICD10:I42	ICD10:I42					41
+1488	ICD10:I43	ICD10:I43					41
+1489	ICD10:I45	ICD10:I45					23
+1490	ICD10:I458	ICD10:I458					7
+1491	ICD10:I459	ICD10:I459					22
+1492	ICD10:I5	ICD10:I5					73
+1493	ICD10:I50	ICD10:I50					7
+1494	ICD10:I500	ICD10:I500					7
+1495	ICD10:I51	ICD10:I51					73
+1496	ICD10:I514	ICD10:I514					2
+1497	ICD10:I519	ICD10:I519					73
+1498	ICD10:I6	ICD10:I6					25
+1499	ICD10:I67	ICD10:I67					23
+1500	ICD10:I679	ICD10:I679					23
+1501	ICD10:I68	ICD10:I68					5
+1502	ICD10:I680	ICD10:I680					5
+1503	ICD10:I7	ICD10:I7					32
+1504	ICD10:I70	ICD10:I70					27
+1505	ICD10:I71	ICD10:I71					3
+1506	ICD10:I711	ICD10:I711					3
+1507	ICD10:I713	ICD10:I713					3
+1508	ICD10:I718	ICD10:I718					3
+1509	ICD10:I73	ICD10:I73					3
+1510	ICD10:I739	ICD10:I739					3
+1511	ICD10:I8	ICD10:I8					3
+1512	ICD10:I88	ICD10:I88					2
+1513	ICD10:J	ICD10:J					77
+1514	ICD10:J0	ICD10:J0					5
+1515	ICD10:J00	ICD10:J00					2
+1516	ICD10:J06	ICD10:J06					5
+1517	ICD10:J069	ICD10:J069					5
+1518	ICD10:J1	ICD10:J1					17
+1519	ICD10:J11	ICD10:J11					8
+1520	ICD10:J18	ICD10:J18					11
+1521	ICD10:J189	ICD10:J189					11
+1522	ICD10:J3	ICD10:J3					5
+1523	ICD10:J30	ICD10:J30					2
+1524	ICD10:J301	ICD10:J301					2
+1525	ICD10:J304	ICD10:J304					2
+1526	ICD10:J39	ICD10:J39					5
+1527	ICD10:J4	ICD10:J4					20
+1528	ICD10:J44	ICD10:J44					4
+1529	ICD10:J449	ICD10:J449					4
+1530	ICD10:J45	ICD10:J45					17
+1531	ICD10:J8	ICD10:J8					58
+1532	ICD10:J80	ICD10:J80					4
+1533	ICD10:J85	ICD10:J85					58
+1534	ICD10:J9	ICD10:J9					60
+1535	ICD10:J96	ICD10:J96					9
+1536	ICD10:J960	ICD10:J960					9
+1537	ICD10:J961	ICD10:J961					9
+1538	ICD10:J969	ICD10:J969					9
+1539	ICD10:J98	ICD10:J98					58
+1540	ICD10:J984	ICD10:J984					58
+1541	ICD10:K	ICD10:K					117
+1542	ICD10:K0	ICD10:K0					10
+1543	ICD10:K00	ICD10:K00					6
+1544	ICD10:K004	ICD10:K004					6
+1545	ICD10:K005	ICD10:K005					6
+1546	ICD10:K03	ICD10:K03					6
+1547	ICD10:K039	ICD10:K039					6
+1548	ICD10:K05	ICD10:K05					4
+1549	ICD10:K053	ICD10:K053					3
+1550	ICD10:K056	ICD10:K056					4
+1551	ICD10:K2	ICD10:K2					2
+1552	ICD10:K20	ICD10:K20					2
+1553	ICD10:K21	ICD10:K21					2
+1554	ICD10:K22	ICD10:K22					3
+1555	ICD10:K220	ICD10:K220					3
+1556	ICD10:K224	ICD10:K224					2
+1557	ICD10:K227	ICD10:K227					2
+1558	ICD10:K25	ICD10:K25					2
+1559	ICD10:K26	ICD10:K26					2
+1560	ICD10:K27	ICD10:K27					2
+1561	ICD10:K29	ICD10:K29					2
+1562	ICD10:K290	ICD10:K290					2
+1563	ICD10:K295	ICD10:K295					2
+1564	ICD10:K297	ICD10:K297					2
+1565	ICD10:K3	ICD10:K3					17
+1566	ICD10:K31	ICD10:K31					17
+1567	ICD10:K319	ICD10:K319					17
+1568	ICD10:K5	ICD10:K5					55
+1569	ICD10:K50	ICD10:K50					24
+1570	ICD10:K51	ICD10:K51					24
+1571	ICD10:K52	ICD10:K52					24
+1572	ICD10:K59	ICD10:K59					55
+1573	ICD10:K599	ICD10:K599					55
+1574	ICD10:K6	ICD10:K6					3
+1575	ICD10:K65	ICD10:K65					3
+1576	ICD10:K7	ICD10:K7					40
+1577	ICD10:K70	ICD10:K70					16
+1578	ICD10:K700	ICD10:K700					17
+1579	ICD10:K74	ICD10:K74					5
+1580	ICD10:K743	ICD10:K743					2
+1581	ICD10:K76	ICD10:K76					38
+1582	ICD10:K769	ICD10:K769					38
+1583	ICD10:K8	ICD10:K8					21
+1584	ICD10:K83	ICD10:K83					20
+1585	ICD10:K830	ICD10:K830					2
+1586	ICD10:K831	ICD10:K831					9
+1587	ICD10:K839	ICD10:K839					20
+1588	ICD10:L	ICD10:L					94
+1589	ICD10:L0	ICD10:L0					2
+1590	ICD10:L04	ICD10:L04					2
+1591	ICD10:L1	ICD10:L1					2
+1592	ICD10:L10	ICD10:L10					2
+1593	ICD10:L12	ICD10:L12					2
+1594	ICD10:L120	ICD10:L120					2
+1595	ICD10:L2	ICD10:L2					82
+1596	ICD10:L20	ICD10:L20					6
+1597	ICD10:L200	ICD10:L200					6
+1598	ICD10:L23	ICD10:L23					6
+1599	ICD10:L25	ICD10:L25					6
+1600	ICD10:L27	ICD10:L27					82
+1601	ICD10:L279	ICD10:L279					82
+1602	ICD10:L3	ICD10:L3					15
+1603	ICD10:L30	ICD10:L30					15
+1604	ICD10:L309	ICD10:L309					15
+1605	ICD10:L4	ICD10:L4					13
+1606	ICD10:L40	ICD10:L40					13
+1607	ICD10:L405	ICD10:L405					2
+1608	ICD10:L6	ICD10:L6					15
+1609	ICD10:L60	ICD10:L60					2
+1610	ICD10:L63	ICD10:L63					13
+1611	ICD10:L8	ICD10:L8					5
+1612	ICD10:L81	ICD10:L81					2
+1613	ICD10:L819	ICD10:L819					2
+1614	ICD10:L82	ICD10:L82					3
+1615	ICD10:L9	ICD10:L9					15
+1616	ICD10:L93	ICD10:L93					15
+1617	ICD10:M	ICD10:M					58
+1618	ICD10:M0	ICD10:M0					19
+1619	ICD10:M05	ICD10:M05					18
+1620	ICD10:M06	ICD10:M06					18
+1621	ICD10:M069	ICD10:M069					18
+1622	ICD10:M08	ICD10:M08					3
+1623	ICD10:M084	ICD10:M084					3
+1624	ICD10:M1	ICD10:M1					32
+1625	ICD10:M10	ICD10:M10					3
+1626	ICD10:M13	ICD10:M13					32
+1627	ICD10:M139	ICD10:M139					32
+1628	ICD10:M3	ICD10:M3					18
+1629	ICD10:M31	ICD10:M31					3
+1630	ICD10:M313	ICD10:M313					2
+1631	ICD10:M32	ICD10:M32					10
+1632	ICD10:M33	ICD10:M33					3
+1633	ICD10:M339	ICD10:M339					3
+1634	ICD10:M34	ICD10:M34					3
+1635	ICD10:M340	ICD10:M340					3
+1636	ICD10:M35	ICD10:M35					3
+1637	ICD10:M350	ICD10:M350					2
+1638	ICD10:M4	ICD10:M4					5
+1639	ICD10:M45	ICD10:M45					5
+1640	ICD10:M5	ICD10:M5					5
+1641	ICD10:M50	ICD10:M50					5
+1642	ICD10:M6	ICD10:M6					5
+1643	ICD10:M60	ICD10:M60					5
+1644	ICD10:M65	ICD10:M65					4
+1645	ICD10:M659	ICD10:M659					4
+1646	ICD10:M7	ICD10:M7					3
+1647	ICD10:M79	ICD10:M79					2
+1648	ICD10:M797	ICD10:M797					2
+1649	ICD10:M8	ICD10:M8					11
+1650	ICD10:M81	ICD10:M81					5
+1651	ICD10:M819	ICD10:M819					5
+1652	ICD10:M85	ICD10:M85					4
+1653	ICD10:M859	ICD10:M859					4
+1654	ICD10:M89	ICD10:M89					2
+1655	ICD10:M893	ICD10:M893					2
+1656	ICD10:N	ICD10:N					88
+1657	ICD10:N0	ICD10:N0					2
+1658	ICD10:N04	ICD10:N04					2
+1659	ICD10:N1	ICD10:N1					11
+1660	ICD10:N18	ICD10:N18					8
+1661	ICD10:N19	ICD10:N19					11
+1662	ICD10:N2	ICD10:N2					3
+1663	ICD10:N20	ICD10:N20					2
+1664	ICD10:N3	ICD10:N3					67
+1665	ICD10:N32	ICD10:N32					15
+1666	ICD10:N329	ICD10:N329					15
+1667	ICD10:N39	ICD10:N39					67
+1668	ICD10:N399	ICD10:N399					67
+1669	ICD10:N4	ICD10:N4					20
+1670	ICD10:N42	ICD10:N42					20
+1671	ICD10:N429	ICD10:N429					20
+1672	ICD10:N46	ICD10:N46					6
+1673	ICD10:N8	ICD10:N8					8
+1674	ICD10:N80	ICD10:N80					8
+1675	ICD10:N9	ICD10:N9					2
+1676	ICD10:N91	ICD10:N91					2
+1677	ICD10:O	ICD10:O					24
+1678	ICD10:O1	ICD10:O1					3
+1679	ICD10:O14	ICD10:O14					3
+1680	ICD10:O2	ICD10:O2					4
+1681	ICD10:O24	ICD10:O24					4
+1682	ICD10:O7	ICD10:O7					15
+1683	ICD10:O72	ICD10:O72					15
+1684	ICD10:O723	ICD10:O723					15
+1685	ICD10:Q	ICD10:Q					149
+1686	ICD10:Q0	ICD10:Q0					18
+1687	ICD10:Q02	ICD10:Q02					11
+1688	ICD10:Q04	ICD10:Q04					6
+1689	ICD10:Q042	ICD10:Q042					6
+1690	ICD10:Q1	ICD10:Q1					17
+1691	ICD10:Q11	ICD10:Q11					17
+1692	ICD10:Q112	ICD10:Q112					17
+1693	ICD10:Q15	ICD10:Q15					2
+1694	ICD10:Q150	ICD10:Q150					2
+1695	ICD10:Q2	ICD10:Q2					4
+1696	ICD10:Q21	ICD10:Q21					3
+1697	ICD10:Q211	ICD10:Q211					3
+1698	ICD10:Q24	ICD10:Q24					3
+1699	ICD10:Q249	ICD10:Q249					3
+1700	ICD10:Q3	ICD10:Q3					2
+1701	ICD10:Q36	ICD10:Q36					2
+1702	ICD10:Q4	ICD10:Q4					6
+1703	ICD10:Q43	ICD10:Q43					4
+1704	ICD10:Q431	ICD10:Q431					4
+1705	ICD10:Q44	ICD10:Q44					2
+1706	ICD10:Q447	ICD10:Q447					2
+1707	ICD10:Q5	ICD10:Q5					5
+1708	ICD10:Q53	ICD10:Q53					2
+1709	ICD10:Q56	ICD10:Q56					4
+1710	ICD10:Q6	ICD10:Q6					8
+1711	ICD10:Q61	ICD10:Q61					8
+1712	ICD10:Q615	ICD10:Q615					6
+1713	ICD10:Q69	ICD10:Q69					4
+1714	ICD10:Q7	ICD10:Q7					45
+1715	ICD10:Q75	ICD10:Q75					12
+1716	ICD10:Q750	ICD10:Q750					12
+1717	ICD10:Q77	ICD10:Q77					6
+1718	ICD10:Q770	ICD10:Q770					2
+1719	ICD10:Q772	ICD10:Q772					3
+1720	ICD10:Q78	ICD10:Q78					24
+1721	ICD10:Q780	ICD10:Q780					13
+1722	ICD10:Q782	ICD10:Q782					7
+1723	ICD10:Q789	ICD10:Q789					18
+1724	ICD10:Q79	ICD10:Q79					8
+1725	ICD10:Q796	ICD10:Q796					8
+1726	ICD10:Q8	ICD10:Q8					39
+1727	ICD10:Q81	ICD10:Q81					5
+1728	ICD10:Q810	ICD10:Q810					2
+1729	ICD10:Q82	ICD10:Q82					9
+1730	ICD10:Q821	ICD10:Q821					4
+1731	ICD10:Q822	ICD10:Q822					2
+1732	ICD10:Q824	ICD10:Q824					2
+1733	ICD10:Q85	ICD10:Q85					4
+1734	ICD10:Q851	ICD10:Q851					3
+1735	ICD10:Q87	ICD10:Q87					23
+1736	ICD10:Q870	ICD10:Q870					2
+1737	ICD10:Q871	ICD10:Q871					11
+1738	ICD10:Q872	ICD10:Q872					4
+1739	ICD10:Q878	ICD10:Q878					6
+1740	ICD10:Q9	ICD10:Q9					17
+1741	ICD10:Q90	ICD10:Q90					2
+1742	ICD10:Q98	ICD10:Q98					11
+1743	ICD10:Q980	ICD10:Q980					11
+1744	ICD10:Q984	ICD10:Q984					11
+1745	ICD10:Q99	ICD10:Q99					2
+1746	ICD10:Q991	ICD10:Q991					2
+1747	ICD10:root	ICD10:root					1205
+1748	OMIM:105200	OMIM:105200					8

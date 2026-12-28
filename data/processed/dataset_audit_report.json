@@ -1,0 +1,59 @@
+{
+  "nodes": {
+    "prescriptions": 1294,
+    "herbs": 494,
+    "ingredients": 1756,
+    "targets": 16186,
+    "diseases": 1749
+  },
+  "edges": {
+    "P-H": 10103,
+    "H-I": 12604,
+    "I-T": 61493,
+    "T-T_PPI": 184092,
+    "D-T": 30607
+  },
+  "clinical_labels": {
+    "total_pairs": 1744,
+    "labeled_prescriptions": 297,
+    "labeled_diseases": 219,
+    "avg_diseases_per_labeled_prescription": 5.87,
+    "label_density_pct": 0.3357,
+    "evidence_tiers": {
+      "pubmed_experimental_or_obs": 1442,
+      "pubmed_clinical": 250,
+      "clinical_trial": 52
+    }
+  },
+  "splits": {
+    "warm": {
+      "train_pairs": 1018,
+      "val_pairs": 300,
+      "test_pairs": 426
+    },
+    "cold_start": {
+      "train_formulas": 179,
+      "val_formulas": 44,
+      "test_formulas": 74,
+      "test_pairs": 466
+    },
+    "temporal": {
+      "train_le2021_pairs": 707,
+      "val_2022_pairs": 130,
+      "test_ge2023_pairs": 907,
+      "test_ge2023_formulas": 229
+    }
+  },
+  "top10_hub_herbs_frequency": {
+    "甘草": 618,
+    "当归": 399,
+    "茯苓": 314,
+    "人参": 280,
+    "白芍": 261,
+    "地黄": 252,
+    "白术": 231,
+    "川芎": 202,
+    "陈皮": 196,
+    "生姜": 166
+  }
+}

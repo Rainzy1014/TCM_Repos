@@ -1,0 +1,10 @@
+{
+  "n_ledger_rows_audited": 207,
+  "n_unique_pmids": 166,
+  "n_unique_dois": 0,
+  "n_missing_live": 0,
+  "n_preprints_live": 0,
+  "n_title_mismatches": 0,
+  "mismatches": [],
+  "elapsed_sec": 60.4
+}

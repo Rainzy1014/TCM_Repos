@@ -1,0 +1,1757 @@
+ingredient_id	molecule_name	pubchem_cid	cas_id	ob_score	mol_weight
+ING_00000	(+)-Alantolactone				
+ING_00001	(+)-Berbamine				
+ING_00002	(+)-Betulonic acid				
+ING_00003	(+)-Boldine				
+ING_00004	(+)-Borneol acetate				
+ING_00005	(+)-Cucurbitacin B				
+ING_00006	(+)-Cycloolivil	5316262		24.50473442	376.44
+ING_00007	(+)-Decursin				
+ING_00008	(+)-Dihydromyricetin				
+ING_00009	(+)-Dioscin				
+ING_00010	(+)-Erythrodiol				
+ING_00011	(+)-Genipin				
+ING_00012	(+)-Hecogenin				
+ING_00013	(+)-Isoalantolactone				
+ING_00014	(+)-Isoliensinine				
+ING_00015	(+)-Menthol				
+ING_00016	(+)-Nootkatone				
+ING_00017	(+)-Stemofoline				
+ING_00018	(+)-Ursolic Acid				
+ING_00019	(+)-gamma-Tocopherol				
+ING_00020	(+-)-Stylopine				
+ING_00021	(+/-)-Abscisic acid				
+ING_00022	(-)-Arctigenin				
+ING_00023	(-)-Caryophyllene				
+ING_00024	(-)-Chicoric acid				
+ING_00025	(-)-Citronellal	443157	5949-05-3	35.71083458	154.28
+ING_00026	(-)-Curcumol				
+ING_00027	(-)-Dehydrocostus lactone				
+ING_00028	(-)-Gaillardin				
+ING_00029	(-)-Galantamine				
+ING_00030	(-)-Isocaryophyllene				
+ING_00031	(-)-Loganin				
+ING_00032	(-)-Maackiain				
+ING_00033	(-)-Matairesinol				
+ING_00034	(-)-Menthol				
+ING_00035	(-)-Sophocarpine				
+ING_00036	(-)-Sophoramine				
+ING_00037	(-)-Sophoridine				
+ING_00038	(-)-Tetrahydropalmatine				
+ING_00039	(-)-Triptonide				
+ING_00040	(-)-Xanthatin				
+ING_00041	(-)-alpha-Pinene	440968	7785-26-4	46.24981501	136.26
+ING_00042	(-)-beta-Sitosterol				
+ING_00043	(13S)-13-oxido-7-aza-13-azoniatetracyclo[7.7.1.02,7.013,17]heptadecan-6-one				
+ING_00044	(1E,4E,8E)-2,6,6,9-tetramethylcycloundeca-1,4,8-triene				
+ING_00045	(1E,4Z,6E)-5-hydroxy-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,4,6-trien-3-one				
+ING_00046	(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione				
+ING_00047	(1E,6E)-1,7-bis(4-hydroxyphenyl)hepta-1,6-diene-3,5-dione				
+ING_00048	(1R)-1,6,6-trimethyl-2,3a,7,8,9,11a-hexahydro-1H-naphtho[1,2-g][1]benzofuran-10,11-dione				
+ING_00049	(1R)-1,6-dimethyl-1,2-dihydronaphtho[1,2-g][1]benzofuran-10,11-dione				
+ING_00050	(1R,13R)-1,5,9-trimethyl-11,14,15,16-tetraoxatetracyclo[10.3.1.04,13.08,13]hexadecan-10-one				
+ING_00051	(1R,14S)-9,20,25-trimethoxy-15,30-dimethyl-7,23-dioxa-15,30-diazaheptacyclo[22.6.2.23,6.18,12.114,18.027,31.022,33]hexatriaconta-3(36),4,6(35),8,10,12(34),18,20,22(33),24,26,31-dodecaen-21-ol				
+ING_00052	(1R,2R,3E,7S,11E,15S)-2,15-dihydroxy-7-methyl-6-oxabicyclo[11.3.0]hexadeca-3,11-dien-5-one				
+ING_00053	(1R,2R,5S,8S,9S,10R,12S)-5,12-dihydroxy-11-methyl-6-methylidene-16-oxo-15-oxapentacyclo[9.3.2.15,8.01,10.02,8]heptadec-13-ene-9-carboxylic acid				
+ING_00054	(1R,2R,9S,13S,17S)-13-oxido-7-aza-13-azoniatetracyclo[7.7.1.02,7.013,17]heptadecan-6-one				
+ING_00055	(1R,35R,38R,55S)-6,7,8,11,12,23,24,27,28,29,37,43,44,45,48,49,50-heptadecahydroxy-2,14,21,33,36,39,54-heptaoxaundecacyclo[33.20.0.04,9.010,19.013,18.016,25.017,22.026,31.038,55.041,46.047,52]pentapentaconta-4,6,8,10,12,16,18,22,24,26,28,30,41,43,45,47,49,51-octadecaene-3,15,20,32,40,53-hexone				
+ING_00056	(1R,3S,4S,5S)-3-((E)-3-(3,4-Dihydroxyphenyl)Acryloyloxy)-1,4,5-Trihydroxycyclohexanecarboxylic Acid				
+ING_00057	(1R,3aS,5aS,5bR,7aR,8R,11aR,11bR,13aR,13bR)-9-[(2S,3R,4S,5S)-4,5-dihydroxy-3-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxyoxan-2-yl]oxy-8-(hydroxymethyl)-5a,5b,8,11a-tetramethyl-1-prop-1-en-2-yl-1,2,3,4,5,6,7,7a,9,10,11,11b,12,13,13a,13b-hexadecahydrocyclopenta[a]chrysene-3a-carboxylic acid				
+ING_00058	(1S)-1-methyl-1,2,3,4-tetrahydroisoquinoline-6,7-diol				
+ING_00059	(1S)-3,4-bis[3-(3,4-dihydroxyphenyl)prop-2-enoyloxy]-1,5-dihydroxycyclohexane-1-carboxylic acid				
+ING_00060	(1S)-4-methyl-1-propan-2-ylcyclohex-3-en-1-ol				
+ING_00061	(1S,2R)-2-amino-1-phenylpropan-1-ol				
+ING_00062	(1S,2R,4R,7E,11R)-4,8-dimethyl-12-methylidene-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-en-13-one				
+ING_00063	(1S,2S,3E,7R,11E,13R,15R)-2,15-dihydroxy-7-methyl-6-oxabicyclo[11.3.0]hexadeca-3,11-dien-5-one				
+ING_00064	(1S,2S,4S,6R,8S,9S,12R,13R)-5',7,9,13-tetramethylspiro[5-oxapentacyclo[10.8.0.02,9.04,8.013,18]icos-18-ene-6,2'-oxane]-16-ol				
+ING_00065	(1S,3R,6S,8S,9S,11S,12S,14S,15R,16R)-15-[(2R,5S)-5-(2-hydroxypropan-2-yl)-2-methyloxolan-2-yl]-7,7,12,16-tetramethylpentacyclo[9.7.0.01,3.03,8.012,16]octadecane-6,9,14-triol				
+ING_00066	(1S,5R,8R)-2-methyl-6-methylidene-9-propan-2-yl-11-oxatricyclo[6.2.1.01,5]undecan-8-ol				
+ING_00067	(1S,5S,6S,8S,13R,16S,17R)-11-ethyl-6-methoxy-13-(methoxymethyl)-11-azahexacyclo[7.7.2.12,5.01,10.03,8.013,17]nonadecane-4,8,16-triol				
+ING_00068	(2,5-dihydroxy-4-methoxyphenyl)-phenylmethanone	3938139	52811-37-7	74.31389081	244.26
+ING_00069	(2,5-dioxoimidazolidin-4-yl)urea				
+ING_00070	(2-propan-2-yloxyphenyl) N-methylcarbamate				
+ING_00071	(20S)-Protopanaxadiol				
+ING_00072	(25R)-5alpha-Spirostan-3beta-ol				
+ING_00073	(25S)-3beta-spirostan-5-ene-3-ol-3-O-alpha-L-rhamnopyranosyl-(1->2)-[alpha-L-rhamnopyranosyl-(1->4)]-beta-D-glucopyranoside				
+ING_00074	(2E)-2-(3-oxo-1H-indol-2-ylidene)-1H-indol-3-one				
+ING_00075	(2E)-3,7-dimethylocta-2,6-dien-1-ol				
+ING_00076	(2E)-3,7-dimethylocta-2,6-dienal				
+ING_00077	(2E,4E)-5-(1,3-benzodioxol-5-yl)-1-piperidin-1-ylpenta-2,4-dien-1-one				
+ING_00078	(2E,4E)-deca-2,4-dienal				
+ING_00079	(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol				
+ING_00080	(2E,6E,10E)-2,6,9,9-tetramethylcycloundeca-2,6,10-trien-1-one				
+ING_00081	(2E,6Z)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol				
+ING_00082	(2E,6Z,8E,10E)-N-(2-methylpropyl)dodeca-2,6,8,10-tetraenamide				
+ING_00083	(2R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol				
+ING_00084	(2R)-2-(2-hydroxypropan-2-yl)-2,3-dihydrofuro[3,2-g]chromen-7-one				
+ING_00085	(2R)-2-[(1S)-1,2-dihydroxyethyl]-3,4-dihydroxy-2H-furan-5-one				
+ING_00086	(2R)-2-[(2R)-4-[(2R)-4,5-dihydroxy-6-[[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxymethyl]-3-[(2R)-3,4,5-trihydroxyoxan-2-yl]oxyoxan-2-yl]oxy-5-hydroxy-2-[[(1S,2R,5R,10R,11R,14S,15R,16S,20S)-16-hydroxy-2,6,6,10,16-pentamethyl-18-(2-methylprop-1-enyl)-19,21-dioxahexacyclo[18.2.1.01,14.02,11.05,10.015,20]tricosan-7-yl]oxy]oxan-3-yl]oxy-6-methyloxane-3,4,5-triol				
+ING_00087	(2R)-2-[(2S)-2-[[(5R,8R,9S,10R,13S,14R,17R)-3,12-dihydroxy-17-[(2S)-5-(2-hydroxypropan-2-yl)-2-methyloxolan-2-yl]-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-6-yl]oxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxy-6-methyloxane-3,4,5-triol				
+ING_00088	(2R)-2-[3-[(2R,3R)-3-[(1R)-1-carboxy-2-(3,4-dihydroxyphenyl)ethoxy]carbonyl-2-(3,4-dihydroxyphenyl)-7-hydroxy-2,3-dihydro-1-benzofuran-4-yl]prop-2-enoyloxy]-3-(3,4-dihydroxyphenyl)propanoic acid				
+ING_00089	(2R)-2-[[(1R,2S,6S)-5-hydroxy-2-(hydroxymethyl)-3,9-dioxatricyclo[4.4.0.02,4]dec-7-en-10-yl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00090	(2R)-2-amino-3-[4-(4-hydroxy-3,5-diiodophenoxy)-3,5-diiodophenyl]propanoic acid				
+ING_00091	(2R)-2-amino-3-[[(2R)-2-amino-2-carboxyethyl]disulfanyl]propanoic acid				
+ING_00092	(2R)-2-amino-3-hydroxypropanoic acid				
+ING_00093	(2R)-2-amino-3-sulfanylpropanoic acid				
+ING_00094	(2R)-2-amino-4-methylsulfanylbutanoic acid				
+ING_00095	(2R)-2-methyl-2-(4-methylpent-3-enyl)-7-pentylchromen-5-ol				
+ING_00096	(2R)-3-(3,4-dihydroxyphenyl)-2-[3-(3,4-dihydroxyphenyl)prop-2-enoyloxy]propanoic acid				
+ING_00097	(2R)-3-(3,4-dihydroxyphenyl)-2-hydroxypropanoic acid				
+ING_00098	(2R)-5,7-dihydroxy-2-(4-hydroxyphenyl)-2,3-dihydrochromen-4-one				
+ING_00099	(2R)-7-hydroxy-5-methoxy-2-phenyl-2,3-dihydrochromen-4-one				
+ING_00100	(2R,3R,4S,5S,6R)-2-[[(1S,3R,6S,8S,9S,11S,12S,14S,15R,16R)-14-hydroxy-15-[(2R,5S)-5-(2-hydroxypropan-2-yl)-2-methyloxolan-2-yl]-7,7,12,16-tetramethyl-6-[(2S,3R,4S,5R)-3,4,5-trihydroxyoxan-2-yl]oxy-9-pentacyclo[9.7.0.01,3.03,8.012,16]octadecanyl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00101	(2R,3S,4S,5S,6R)-2,6-bis(hydroxymethyl)oxane-2,3,4,5-tetrol				
+ING_00102	(2R,4S,5R,10S,13R,14R,18S,20R)-10-[(2S,3R,4S,5S)-3-[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]oxy-4-[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-5-[(2S,3R,4S,5R)-3,4,5-trihydroxyoxan-2-yl]oxyoxan-2-yl]oxy-2-hydroxy-4,5,9,9,13,20-hexamethyl-24-oxahexacyclo[15.5.2.01,18.04,17.05,14.08,13]tetracosane-20-carbaldehyde				
+ING_00103	(2R,4aR,6aR,6aS,6bR,9R,10S,12aR,14bR)-10-hydroxy-9-(hydroxymethyl)-2,6a,6b,9,12a-pentamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-2,4a-dicarboxylic acid				
+ING_00104	(2S)-1,1-dimethylpyrrolidin-1-ium-2-carboxylate				
+ING_00105	(2S)-1-phenylpropan-2-amine				
+ING_00106	(2S)-2,4-diamino-4-oxobutanoic acid				
+ING_00107	(2S)-2,5-diamino-5-oxopentanoic acid				
+ING_00108	(2S)-2,5-diaminopentanoic acid				
+ING_00109	(2S)-2,6-diaminohexanoic acid				
+ING_00110	(2S)-2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-2,3-dihydrochromen-4-one				
+ING_00111	(2S)-2-[(2R)-3,5-dihydroxy-2-[[(1S,4S,5R,8R,9R,13S,14R,17S,18R)-2-hydroxy-9-(hydroxymethyl)-4,5,9,13,20,20-hexamethyl-24-oxahexacyclo[15.5.2.01,18.04,17.05,14.08,13]tetracos-15-en-10-yl]oxy]-6-methyloxan-4-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00112	(2S)-2-[(2S)-3,5-dihydroxy-2-[[(1S,4S,5R,8S,9R,13S,14R,17S,18S)-2-hydroxy-9-(hydroxymethyl)-4,5,9,13,20,20-hexamethyl-24-oxahexacyclo[15.5.2.01,18.04,17.05,14.08,13]tetracos-15-en-10-yl]oxy]-6-methyloxan-4-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00113	(2S)-2-[[4-[(2-amino-4-oxo-1H-pteridin-6-yl)methylamino]benzoyl]amino]pentanedioic acid				
+ING_00114	(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid				
+ING_00115	(2S)-2-amino-3-(3,4-dihydroxyphenyl)propanoic acid				
+ING_00116	(2S)-2-amino-3-(4-hydroxyphenyl)propanoic acid				
+ING_00117	(2S)-2-amino-3-(5-hydroxy-1H-indol-3-yl)propanoic acid				
+ING_00118	(2S)-2-amino-3-methylbutanoic acid				
+ING_00119	(2S)-2-amino-3-phenylpropanoic acid				
+ING_00120	(2S)-2-amino-4-methylsulfanylbutanoic acid				
+ING_00121	(2S)-2-aminobutanedioic acid				
+ING_00122	(2S)-2-aminopentanedioic acid				
+ING_00123	(2S)-2-aminopropanoic acid				
+ING_00124	(2S)-2-hydroxypropanoic acid				
+ING_00125	(2S)-5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)-2,3-dihydrochromen-4-one				
+ING_00126	(2S)-5,7-dihydroxy-2-(4-hydroxyphenyl)-2,3-dihydrochromen-4-one				
+ING_00127	(2S)-5,7-dihydroxy-2-(4-hydroxyphenyl)-6,8-dimethyl-2,3-dihydrochromen-4-one				
+ING_00128	(2S)-5,7-dihydroxy-2-phenyl-2,3-dihydrochromen-4-one				
+ING_00129	(2S)-5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-7-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-[[(2R,3R,4S,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxymethyl]oxan-2-yl]oxy-2,3-dihydrochromen-4-one				
+ING_00130	(2S)-5-hydroxy-2-(4-hydroxyphenyl)-7-methoxy-2,3-dihydrochromen-4-one				
+ING_00131	(2S)-5-hydroxy-7-methoxy-2-phenyl-2,3-dihydrochromen-4-one				
+ING_00132	(2S)-5-oxopyrrolidine-2-carboxylic acid				
+ING_00133	(2S)-Isoxanthohumol				
+ING_00134	(2S)-pyrrolidine-2-carboxylic acid				
+ING_00135	(2S,3R,4R,5R,6S)-2-[(2R,3R,4S,5S,6R)-2-[[(3S,5R,6S,8R,10R,12R,13S,14R,17S)-3,12-dihydroxy-4,4,8,10,14-pentamethyl-17-[(2S)-6-methyl-2-[(2S,3R,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyhept-5-en-2-yl]-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-6-yl]oxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxy-6-methyloxane-3,4,5-triol				
+ING_00136	(2S,3R,4R,5R,6S)-2-[(2R,3R,4S,5S,6R)-2-[[(3S,5R,6S,8R,9R,10R,12R,13R,14R,17R)-3,12-dihydroxy-17-[(2S)-2-hydroxy-6-methylhept-5-en-2-yl]-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-6-yl]oxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxy-6-methyloxane-3,4,5-triol				
+ING_00137	(2S,3R,4S,5R,6S)-3,4,5-trihydroxy-6-(5-hydroxy-6-methoxy-4-oxo-2-phenylchromen-7-yl)oxyoxane-2-carboxylic acid				
+ING_00138	(2S,3R,4S,5S,6R)-2-[(2S,3R,4S,5S,6S)-5-hydroxy-6-(hydroxymethyl)-2-[(4S,5'R,7S,8R,9S,13S)-5',7,9,13-tetramethylspiro[5-oxapentacyclo[10.8.0.02,9.04,8.013,18]icosane-6,2'-oxane]-16-yl]-2,3-bis[[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy]oxan-4-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00139	(2S,3S,4S,5R)-2,3,4,5-tetrahydroxy-6-oxohexanoic acid				
+ING_00140	(2S,3S,4S,5R)-6-[2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-4-oxochromen-3-yl]oxy-3,4,5-trihydroxyoxane-2-carboxylic acid				
+ING_00141	(2S,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol				
+ING_00142	(2S,4R)-pentane-1,2,3,4,5-pentol				
+ING_00143	(2S,4R,6S)-2-[[(1R,3S,6R,8S,9R,11R,14R,15S,16S)-14-hydroxy-15-[(2S,5R)-5-(2-hydroxypropan-2-yl)-2-methyloxolan-2-yl]-7,7,12,16-tetramethyl-6-[(2R,3S,4R,5S)-3,4,5-trihydroxyoxan-2-yl]oxy-9-pentacyclo[9.7.0.01,3.03,8.012,16]octadecanyl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00144	(2Z)-2-[(3,4-dihydroxyphenyl)methylidene]-6-hydroxy-1-benzofuran-3-one				
+ING_00145	(2Z,6E)-2-[(3E)-4,8-dimethylnona-3,7-dienyl]-6-methylocta-2,6-diene-1,8-diol				
+ING_00146	(3,3,5-trimethylcyclohexyl) 2-hydroxy-2-phenylacetate				
+ING_00147	(3E)-3-(3-oxo-1H-indol-2-ylidene)-1H-indol-2-one				
+ING_00148	(3E,7E)-3,7-dimethyl-10-propan-2-ylidenecyclodeca-3,7-dien-1-one				
+ING_00149	(3R)-3,7-dimethyloct-6-en-1-ol				
+ING_00150	(3R,6E)-Nerolidol				
+ING_00151	(3R,8R,9R,10S,13R,14R,17R)-17-[(E,2R,5R)-5-ethyl-6-methylhept-3-en-2-yl]-3,10,13-trimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthrene				
+ING_00152	(3R,8S,9E)-heptadeca-1,9-dien-4,6-diyne-3,8-diol				
+ING_00153	(3S)-3-butyl-4,5-dihydro-3H-2-benzofuran-1-one				
+ING_00154	(3S)-3-hydroxy-2,2-dimethyl-3,4-dihydropyrano[3,2-g]chromen-8-one				
+ING_00155	(3S,4aR,6aR,6aR,6bR,8aR,12S,12aS,14aR,14bR)-4,4,6a,6b,8a,12,14b-heptamethyl-11-methylidene-1,2,3,4a,5,6,6a,7,8,9,10,12,12a,13,14,14a-hexadecahydropicen-3-ol				
+ING_00156	(3Z)-3-(3-oxo-1H-indol-2-ylidene)-1H-indol-2-one				
+ING_00157	(3Z)-3-butylidene-2-benzofuran-1-one				
+ING_00158	(3Z)-3-butylidene-4,5-dihydro-2-benzofuran-1-one				
+ING_00159	(3aS,6E,11aR)-6,10-dimethyl-3-methylidene-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-2-one				
+ING_00160	(4,4,6a,6b,8a,11,12,14b-octamethyl-2,3,4a,5,6,7,8,9,10,11,12,12a,14,14a-tetradecahydro-1H-picen-3-yl) acetate				
+ING_00161	(4-prop-1-en-2-ylcyclohexen-1-yl)methanol				
+ING_00162	(4E)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene				
+ING_00163	(4R)-1-methyl-4-prop-1-en-2-ylcyclohexene				
+ING_00164	(4S)-1-methyl-4-prop-1-en-2-ylcyclohexene				
+ING_00165	(4S)-4-methyl-3,4-dihydro-2H-chromene				
+ING_00166	(4Z,7Z,10Z,13Z,16Z,19Z)-docosa-4,7,10,13,16,19-hexaenoic acid				
+ING_00167	(4aS,7R)-1,4a-dimethyl-7-prop-1-en-2-yl-3,4,5,6,7,8-hexahydronaphthalen-2-one				
+ING_00168	(5E)-5-(9-butyl-4-methyl-2,14-dioxa-10-azapentacyclo[6.5.1.01,5.06,10.09,13]tetradecan-3-ylidene)-4-methoxy-3-methylfuran-2-one				
+ING_00169	(5E,9Z)-3,6,10-trimethyl-8,11-dihydro-7H-cyclodeca[b]furan-4-one				
+ING_00170	(5R)-2-methyl-5-[(2S)-6-methylhept-5-en-2-yl]cyclohexa-1,3-diene				
+ING_00171	(5R,9R,10R,13S,14S,17S)-17-[(2S,4R)-4-[(2S)-3,3-dimethyloxiran-2-yl]-4-hydroxybutan-2-yl]-4,4,10,13,14-pentamethyl-1,2,5,6,9,11,12,15,16,17-decahydrocyclopenta[a]phenanthren-3-one				
+ING_00172	(5S)-5-hydroxy-1-(4-hydroxy-3-methoxyphenyl)decan-3-one				
+ING_00173	(5S)-5-hydroxy-1-(4-hydroxy-3-methoxyphenyl)tetradecan-3-one				
+ING_00174	(5Z,8Z,11Z,14Z)-icosa-5,8,11,14-tetraenoic acid				
+ING_00175	(5Z,8Z,11Z,14Z,17Z)-icosa-5,8,11,14,17-pentaenoic acid				
+ING_00176	(6E)-2,5-dihydroxy-6-[(E)-1-hydroxy-3-(4-hydroxyphenyl)prop-2-enylidene]-2,4-bis[(2S,3R,4R,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]cyclohex-4-ene-1,3-dione				
+ING_00177	(6E,10E,14E,18E)-2,6,10,15,19,23-hexamethyltetracosa-2,6,10,14,18,22-hexaene				
+ING_00178	(6S)-2-methyl-6-(4-methylphenyl)hept-2-en-4-one				
+ING_00179	(6Z,9Z,12Z)-octadeca-6,9,12-trienoic acid				
+ING_00180	(6aR)-1,2-dimethoxy-6-methyl-5,6,6a,7-tetrahydro-4H-dibenzo[de,g]quinoline				
+ING_00181	(6aR,10aR)-6,6,9-trimethyl-3-pentyl-6a,7,8,10a-tetrahydrobenzo[c]chromen-1-ol				
+ING_00182	(6aS)-7,11b-dihydro-6H-indeno[2,1-c]chromene-3,6a,9,10-tetrol				
+ING_00183	(6aS,11bR)-7,11b-dihydro-6H-indeno[2,1-c]chromene-3,6a,9,10-tetrol				
+ING_00184	(7S)-1,2,3,10-tetramethoxy-7-(methylamino)-6,7-dihydro-5H-benzo[a]heptalen-9-one				
+ING_00185	(8R,10R,14R)-17-[(2R)-2-hydroxy-6-methylhept-5-en-2-yl]-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthrene-3,12-diol				
+ING_00186	(8R,9R,13R,14S)-3-hydroxy-13-methyl-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthren-17-one				
+ING_00187	(8Z,11Z,14Z)-icosa-8,11,14-trienoic acid				
+ING_00188	(9S,10S)-3,4,5,19-tetramethoxy-9,10-dimethyl-15,17-dioxatetracyclo[10.7.0.02,7.014,18]nonadeca-1(19),2,4,6,12,14(18)-hexaen-10-ol				
+ING_00189	(9Z,12Z)-octadeca-9,12-dienoic acid				
+ING_00190	(9Z,12Z,15Z)-octadeca-9,12,15-trienoic acid				
+ING_00191	(E)-1,3-diphenylprop-2-en-1-one				
+ING_00192	(E)-1-(2,4-dihydroxy-6-methoxyphenyl)-3-phenylprop-2-en-1-one				
+ING_00193	(E)-1-(2,4-dihydroxyphenyl)-3-(3,4-dihydroxyphenyl)prop-2-en-1-one				
+ING_00194	(E)-1-(2,4-dihydroxyphenyl)-3-(4-hydroxyphenyl)prop-2-en-1-one				
+ING_00195	(E)-1-(4-hydroxy-3-methoxyphenyl)-7-phenylhept-1-en-3-one				
+ING_00196	(E)-1-(4-hydroxy-3-methoxyphenyl)dec-4-en-3-one				
+ING_00197	(E)-1-(prop-2-enyldisulfanyl)-3-[(S)-prop-2-enylsulfinyl]prop-1-ene				
+ING_00198	(E)-1-(prop-2-enyldisulfanyl)-3-prop-2-enylsulfinylprop-1-ene				
+ING_00199	(E)-2-epi-beta-caryophyllene				
+ING_00200	(E)-2-methyl-4-(7H-purin-6-ylamino)but-2-en-1-ol				
+ING_00201	(E)-3-(3,4-dihydroxyphenyl)-1-(4-hydroxy-2-methoxyphenyl)prop-2-en-1-one				
+ING_00202	(E)-3-(3,4-dihydroxyphenyl)prop-2-enoic acid				
+ING_00203	(E)-3-(3-hydroxy-4-methoxyphenyl)prop-2-enoic acid				
+ING_00204	(E)-3-(4-hydroxy-2-methoxyphenyl)-1-(4-hydroxyphenyl)prop-2-en-1-one				
+ING_00205	(E)-3-(4-hydroxy-3,5-dimethoxyphenyl)prop-2-enoic acid				
+ING_00206	(E)-3-(4-hydroxy-3-methoxyphenyl)prop-2-enal				
+ING_00207	(E)-3-(4-hydroxy-3-methoxyphenyl)prop-2-enoic acid				
+ING_00208	(E)-3-(4-hydroxyphenyl)prop-2-enoic acid				
+ING_00209	(E)-3-phenylprop-2-enal				
+ING_00210	(E)-3-phenylprop-2-enoic acid				
+ING_00211	(E)-4-(2,6,6-trimethylcyclohex-2-en-1-yl)but-3-en-2-one				
+ING_00212	(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one				
+ING_00213	(E)-4-[(1S)-2,6,6-trimethylcyclohex-2-en-1-yl]but-3-en-2-one				
+ING_00214	(E)-4-isothiocyanato-1-[(R)-methylsulfinyl]but-1-ene				
+ING_00215	(E)-N-[(4-hydroxy-3-methoxyphenyl)methyl]-8-methylnon-6-enamide				
+ING_00216	(E)-but-2-enal				
+ING_00217	(E)-but-2-enedioic acid				
+ING_00218	(E)-non-2-enal				
+ING_00219	(E)-octadec-9-enoic acid				
+ING_00220	(E,2S,3R)-2-aminooctadec-4-ene-1,3-diol				
+ING_00221	(E,7R,11R)-15-methyl-3,7,11-tri((113C)methyl)(1,5,9,13,16-13C5)hexadec-2-en-1-ol				
+ING_00222	(E,7R,11R)-3,7,11,15-tetramethylhexadec-2-en-1-ol				
+ING_00223	(S)-Falcarinol				
+ING_00224	(S)-Reticuline	439653	485-19-8	3.222070213	329.43
+ING_00225	(Z)-1-(prop-2-enyldisulfanyl)-3-prop-2-enylsulfinylprop-1-ene				
+ING_00226	(Z)-docos-13-enoic acid				
+ING_00227	(Z)-hexadec-9-enoic acid				
+ING_00228	(Z)-octadec-9-enamide				
+ING_00229	(Z)-octadec-9-enoic acid				
+ING_00230	1,1'-biphenyl				
+ING_00231	1,2,3,4,5,6,7,8,9,10-decadeuteriopyrene				
+ING_00232	1,2,3,4,5,6-hexachlorocyclohexane				
+ING_00233	1,2,3,6-tetrahydropyridine-4-carboxylic acid				
+ING_00234	1,2,4-trihydroxyanthracene-9,10-dione				
+ING_00235	1,2,4-trimethoxy-5-[(E)-prop-1-enyl]benzene				
+ING_00236	1,2,4-trimethoxy-5-[(Z)-prop-1-enyl]benzene				
+ING_00237	1,2-dimethoxy-12-methyl-[1,3]benzodioxolo[5,6-c]phenanthridin-12-ium				
+ING_00238	1,2-dimethoxy-12-methyl-[1,3]benzodioxolo[5,6-c]phenanthridin-12-ium;hydroxide				
+ING_00239	1,2-dimethoxy-4-prop-2-enylbenzene				
+ING_00240	1,2-xylene				
+ING_00241	1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane				
+ING_00242	1,3,6,7-tetrahydroxyxanthen-9-one				
+ING_00243	1,3,6-trihydroxy-7-methoxy-2,8-bis(3-methylbut-2-enyl)xanthen-9-one				
+ING_00244	1,3,7-trihydroxyxanthen-9-one				
+ING_00245	1,3,7-trimethylpurine-2,6-dione				
+ING_00246	1,3,8-trihydroxy-6-methylanthracene-9,10-dione				
+ING_00247	1,3-benzodioxol-5-ol				
+ING_00248	1,3-dicyclohexylurea				
+ING_00249	1,3-dimethyl-7H-purine-2,6-dione				
+ING_00250	1,3-diphenylpropane-1,3-dione				
+ING_00251	1,3-xylene				
+ING_00252	1,4-Dihydroxy-2-Methoxybenzene				
+ING_00253	1,6,13,14-tetrahydroxy-8-(hydroxymethyl)-4,12,12,15-tetramethyltetracyclo[8.5.0.02,6.011,13]pentadeca-3,8-dien-5-one				
+ING_00254	1,6,6-trimethyl-8,9-dihydro-7H-naphtho[1,2-g][1]benzofuran-10,11-dione				
+ING_00255	1,6-dimethylnaphtho[1,2-g][1]benzofuran-10,11-dione				
+ING_00256	1,7,7-trimethylbicyclo[2.2.1]heptan-2-one				
+ING_00257	1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione				
+ING_00258	1,7-bis(4-hydroxy-3-methoxyphenyl)heptane-3,5-diol				
+ING_00259	1,7-bis(4-hydroxy-3-methoxyphenyl)heptane-3,5-dione				
+ING_00260	1,8,9-trihydroxy-3-methoxy-[1]benzofuro[3,2-c]chromen-6-one				
+ING_00261	1,8-dihydroxy-3-(hydroxymethyl)anthracene-9,10-dione				
+ING_00262	1,8-dihydroxy-3-methoxy-6-methylanthracene-9,10-dione				
+ING_00263	1,8-dihydroxy-3-methylanthracene-9,10-dione				
+ING_00264	1,8-dihydroxyanthracene-9,10-dione				
+ING_00265	1-(2-chloroethyl)-3-(1-diethoxyphosphorylethyl)-1-nitrosourea				
+ING_00266	1-(2-ethoxyethyl)-2-(4-methyl-1,4-diazepan-1-yl)benzimidazole				
+ING_00267	1-(2-hydroxy-4,6-dimethoxyphenyl)ethanone				
+ING_00268	1-(2-hydroxy-4-methoxyphenyl)ethanone				
+ING_00269	1-(3,4-dihydroxyphenyl)ethanone				
+ING_00270	1-(4-hydroxy-3-methoxyphenyl)-7-phenylheptan-3-one				
+ING_00271	1-(4-hydroxy-3-methoxyphenyl)ethanone				
+ING_00272	1-(4-hydroxyphenyl)ethanone				
+ING_00273	1-(4-hydroxyphenyl)propan-1-one				
+ING_00274	1-Carvone				
+ING_00275	1-[(2Z)-2-(2,6-dicarboxy-2,3-dihydro-1H-pyridin-4-ylidene)ethylidene]-6-hydroxy-5-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-2,3-dihydroindol-1-ium-2-carboxylate				
+ING_00276	1-[(3,4-dimethoxyphenyl)methyl]-6,7-dimethoxyisoquinoline				
+ING_00277	1-[(3,4-dimethoxyphenyl)methyl]-6,7-dimethoxyisoquinoline;hydrochloride				
+ING_00278	1-[(4-hydroxyphenyl)methyl]-1,2,3,4-tetrahydroisoquinoline-6,7-diol				
+ING_00279	1-[(E)-3-(3,4,5-trimethoxyphenyl)prop-2-enoyl]-2,3-dihydropyridin-6-one				
+ING_00280	1-[1-(4-chlorophenyl)cyclobutyl]-N,N,3-trimethylbutan-1-amine				
+ING_00281	1-[3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidine-2,4-dione				
+ING_00282	1-benzhydryl-4-(3-phenylprop-2-enyl)piperazine				
+ING_00283	1-benzyl-2,3-dimethylguanidine				
+ING_00284	1-cyclohexyl-1-phenyl-3-piperidin-1-ylpropan-1-ol				
+ING_00285	1-cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid				
+ING_00286	1-ethenyl-1-methyl-2,4-bis(prop-1-en-2-yl)cyclohexane				
+ING_00287	1-ethyl-7-methyl-4-oxo-1,8-naphthyridine-3-carboxylic acid				
+ING_00288	1-hydroxy-2-[(2S)-1-hydroxypropan-2-yl]-8,8-dimethyl-6,7-dihydro-5H-phenanthrene-3,4-dione				
+ING_00289	1-isothiocyanato-4-methylsulfinylbutane				
+ING_00290	1-methoxy-4-[(E)-prop-1-enyl]benzene				
+ING_00291	1-methyl-4-propan-2-yl-2,3-dioxabicyclo[2.2.2]oct-5-ene				
+ING_00292	1-methylpyridin-1-ium-3-carboxylate				
+ING_00293	1-phenylethanone				
+ING_00294	10-[2-(1-methylpiperidin-2-yl)ethyl]-2-methylsulfinylphenothiazine				
+ING_00295	10H-indolo[3,2-b]quinoline				
+ING_00296	13-docosaenoic acid				
+ING_00297	18Alpha-Glycyrrhetinic Acid	73398	1449-05-4		
+ING_00298	1H-indole				
+ING_00299	1H-indole-2,3-dione				
+ING_00300	1H-pyrimidine-2,4-dione				
+ING_00301	1H-quinazolin-4-one				
+ING_00302	2,2-dichloroethenyl dimethyl phosphate				
+ING_00303	2,2-dimethyl-3H-pyrano[3,2-g]chromene-4,8-dione				
+ING_00304	2,3,5,4'-Tetrahydroxystilbene 2-O-beta-D-glucoside				
+ING_00305	2,3,5,6-tetramethylpyrazine				
+ING_00306	2,3,9,10-tetramethoxy-5,6-dihydroisoquinolino[2,1-b]isoquinolin-7-ium				
+ING_00307	2,3,9,10-tetramethoxy-6,8,13,13a-tetrahydro-5H-isoquinolino[2,1-b]isoquinoline				
+ING_00308	2,3-bis[[(Z)-octadec-9-enoyl]oxy]propyl (Z)-octadec-9-enoate				
+ING_00309	2,3-dihydroxypropanal				
+ING_00310	2,3-dimethoxy-12-methyl-[1,3]benzodioxolo[5,6-c]phenanthridin-12-ium				
+ING_00311	2,4-Decadienal	5283349	2363-88-4|25152-84-5		152.235
+ING_00312	2,4-Nonadienal	23203			
+ING_00313	2,4-decadienal	5283349	2363-88-4|25152-84-5		152.235
+ING_00314	2,4-hexadienal				
+ING_00315	2,5,9-trimethylfuro[3,2-g]chromen-7-one				
+ING_00316	2,5-Dihydroxybenzoic Acid	3469			
+ING_00317	2,5-Dimethylfuran	12266	625-86-5	51.6012236	96.14
+ING_00318	2,5-dihydroxy-3-undecylcyclohexa-2,5-diene-1,4-dione				
+ING_00319	2,6,6-trimethylcyclohexa-1,3-diene-1-carbaldehyde				
+ING_00320	2,6-Dimethylnaphthalene	11387	581-42-0	19.2149828	156.24
+ING_00321	2,6-diacetyl-7,9-dihydroxy-8,9b-dimethyldibenzofuran-1,3-dione				
+ING_00322	2,6-ditert-butyl-4-methylphenol				
+ING_00323	2,8-dihydroxy-1-methoxy-3-methylanthracene-9,10-dione				
+ING_00324	2,9,10-trimethoxy-13-methyl-5,6-dihydroisoquinolino[2,1-b]isoquinolin-7-ium-3-ol				
+ING_00325	2,9,10-trimethoxy-5,6-dihydroisoquinolino[2,1-b]isoquinolin-7-ium-3-ol				
+ING_00326	2-((1S,6S)-3-Methyl-6-(Prop-1-En-2-Yl)Cyclohex-2-Enyl)-5-Pentylbenzene-1,3-Diol				
+ING_00327	2-(1H-imidazol-5-yl)ethanamine				
+ING_00328	2-(1H-indol-3-yl)acetic acid				
+ING_00329	2-(1H-indol-3-yl)ethanamine				
+ING_00330	2-(2,2-diphenylacetyl)indene-1,3-dione				
+ING_00331	2-(2,3-dihydroxyphenyl)-5,7-dihydroxychromen-4-one				
+ING_00332	2-(2,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one				
+ING_00333	2-(2,4-dihydroxyphenyl)-5,7-dihydroxy-3,8-bis(3-methylbut-2-enyl)chromen-4-one				
+ING_00334	2-(2-hydroxy-1H-indol-3-yl)indol-3-one				
+ING_00335	2-(2-hydroxy-5-prop-2-enylphenyl)-4-prop-2-enylphenol				
+ING_00336	2-(2-hydroxybenzoyl)oxybenzoic acid				
+ING_00337	2-(2-hydroxypropan-2-yl)-4-methoxy-7-[[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxymethyl]-2,3-dihydrofuro[3,2-g]chromen-5-one				
+ING_00338	2-(3,4,5-trihydroxyphenyl)chromenylium-3,5,7-triol				
+ING_00339	2-(3,4,5-trihydroxyphenyl)chromenylium-3,5,7-triol;chloride				
+ING_00340	2-(3,4,5-trimethoxyphenyl)ethanamine				
+ING_00341	2-(3,4-Dihydroxyphenyl)-5,7-dihydroxy-4-oxo-4H-1-benzopyran-3-yl 6-deoxyhexopyranoside				
+ING_00342	2-(3,4-dihydroxy-5-methoxyphenyl)chromenylium-3,5,7-triol				
+ING_00343	2-(3,4-dihydroxyphenyl)-3,5,6,7-tetrahydroxychromen-4-one				
+ING_00344	2-(3,4-dihydroxyphenyl)-3,5,7-trihydroxychromen-4-one				
+ING_00345	2-(3,4-dihydroxyphenyl)-3,5-dihydroxy-7-methoxychromen-4-one				
+ING_00346	2-(3,4-dihydroxyphenyl)-3,7-dihydroxychromen-4-one				
+ING_00347	2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-2,3-dihydrochromen-4-one				
+ING_00348	2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-3-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxychromen-4-one				
+ING_00349	2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-6-methoxychromen-4-one				
+ING_00350	2-(3,4-dihydroxyphenyl)-5,7-dihydroxychromen-4-one				
+ING_00351	2-(3,4-dihydroxyphenyl)chromenylium-3,5,7-triol				
+ING_00352	2-(3,4-dihydroxyphenyl)chromenylium-3,5,7-triol;chloride				
+ING_00353	2-(3,4-dimethoxyphenyl)-5,6,7,8-tetramethoxychromen-4-one				
+ING_00354	2-(3,4-dimethoxyphenyl)-5,6,7-trimethoxychromen-4-one				
+ING_00355	2-(3,4-dimethoxyphenyl)-5,7-dihydroxy-6-methoxychromen-4-one				
+ING_00356	2-(3,4-dimethoxyphenyl)-5-hydroxy-3,6,7-trimethoxychromen-4-one				
+ING_00357	2-(4-hydroxy-3-prop-2-enylphenyl)-4-prop-2-enylphenol				
+ING_00358	2-(4-hydroxyphenyl)chromenylium-3,5,7-triol				
+ING_00359	2-(diethylamino)-1-phenylpropan-1-one				
+ING_00360	2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide				
+ING_00361	2-(hydroxymethyl)oxane-2,3,4,5-tetrol				
+ING_00362	2-(methylamino)acetic acid				
+ING_00363	2-(trimethylazaniumyl)acetate				
+ING_00364	2-Decanone	12741	693-54-9	21.18214809	156.3
+ING_00365	2-Heptenal				
+ING_00366	2-Hydroxyanthraquinone	11796	605-32-3	27.45490846	224.22
+ING_00367	2-Hydroxybutyric Acid				
+ING_00368	2-Methylnaphthalene	7055	7419-61-6|91-57-6	33.68526746	142.2
+ING_00369	2-Methylpropanedioic Acid				
+ING_00370	2-Nonenal	5283335	2463-53-8	21.1047397	140.25
+ING_00371	2-O-Sulfohexopyranuronosyl-(1->4)-2-deoxy-3-O-sulfo-2-(sulfoamino)hexopyranosyl-(1->4)-2-O-sulfohexopyranuronosyl-(1->4)-2-acetamido-2-deoxy-6-O-sulfohexopyranose				
+ING_00372	2-Octenal				
+ING_00373	2-Pentylfuran	19602			
+ING_00374	2-Undecanone	8163	112-12-9		170.294
+ING_00375	2-[(1E,7E)-nona-1,7-dien-3,5-diynyl]furan				
+ING_00376	2-[(1S)-4-methylcyclohex-3-en-1-yl]propan-2-ol				
+ING_00377	2-[(3S,6R,9S,12R,15S)-6-(1H-indol-3-ylmethyl)-9-(2-methylpropyl)-2,5,8,11,14-pentaoxo-12-propan-2-yl-1,4,7,10,13-pentazabicyclo[13.3.0]octadecan-3-yl]acetic acid				
+ING_00378	2-[(5R,7R)-13,14,15,18,19,20,31,35,36-nonahydroxy-2,10,23,28,32-pentaoxo-5-(3,4,5-trihydroxybenzoyl)oxy-3,6,9,24,27,33-hexaoxaheptacyclo[28.7.1.04,25.07,26.011,16.017,22.034,38]octatriaconta-1(37),11,13,15,17,19,21,34(38),35-nonaen-29-yl]acetic acid				
+ING_00379	2-[(E)-3-(4-hydroxy-3,5-dimethoxyphenyl)prop-2-enoyl]oxyethyl-trimethylazanium				
+ING_00380	2-[2,3-dichloro-4-(2-methylidenebutanoyl)phenoxy]acetic acid				
+ING_00381	2-[2-[6-[4,5-dihydroxy-6-(hydroxymethyl)-3-methyloxan-2-yl]oxy-3,12-dihydroxy-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-17-yl]-6-methylhept-5-en-2-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol;oxane-2,3,4,5-tetrol				
+ING_00382	2-[2-[[17-[2-[6-[[3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]oxymethyl]-3,4,5-trihydroxyoxan-2-yl]oxy-6-methylhept-5-en-2-yl]-12-hydroxy-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-yl]oxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00383	2-[2-[[3,12-dihydroxy-4,4,8,10,14-pentamethyl-17-[6-methyl-2-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyhept-5-en-2-yl]-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-6-yl]oxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00384	2-[3-[3-[1-carboxy-2-(3,4-dihydroxyphenyl)ethoxy]carbonyl-2-(3,4-dihydroxyphenyl)-7-hydroxy-2,3-dihydro-1-benzofuran-4-yl]prop-2-enoyloxy]-3-(3,4-dihydroxyphenyl)propanoic acid				
+ING_00385	2-[4-[(2S)-2-hydroxy-3-(propan-2-ylamino)propoxy]phenyl]acetamide				
+ING_00386	2-[[12-hydroxy-17-(2-hydroxy-6-methylhept-5-en-2-yl)-4,4,8,10,14-pentamethyl-2,3,5,6,7,9,11,12,13,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-yl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol				
+ING_00387	2-[carbamimidoyl(methyl)amino]acetic acid				
+ING_00388	2-[tert-butyl(dimethyl)silyl]oxy-5-trimethylsilylpent-4-ynal;ethoxyethane;[(E,6R)-10-methoxy-6-methyl-10-oxodec-2-en-4-ynoxy]-oxophosphanium;methyl (5R,8E,10E,12R)-5,12-dihydroxypentadeca-8,10-dien-6,14-diynoate;methyl (5R,8E,10E,12R)-5,12-dimethyl-15-trimethylsilylpentadeca-8,10-dien-6,14-diynoate				
+ING_00389	2-acetyloxybenzoic acid				
+ING_00390	2-acetyloxyethyl(trimethyl)azanium				
+ING_00391	2-amino-3,7-dihydropurin-6-one				
+ING_00392	2-aminoacetic acid				
+ING_00393	2-aminoethanesulfonic acid				
+ING_00394	2-aminoethanethiol				
+ING_00395	2-benzhydryloxy-N,N-dimethylethanamine;8-chloro-1,3-dimethyl-7H-purine-2,6-dione				
+ING_00396	2-hydroxy-1-methoxyanthracene-9,10-dione				
+ING_00397	2-hydroxy-6-[(8E,11E)-pentadeca-8,11,14-trienyl]benzoic acid				
+ING_00398	2-hydroxy-6-[(E)-pentadec-8-enyl]benzoic acid				
+ING_00399	2-hydroxy-6-pentadecylbenzoic acid				
+ING_00400	2-hydroxybenzoic acid				
+ING_00401	2-hydroxyethyl(trimethyl)azanium				
+ING_00402	2-hydroxyethyl(trimethyl)azanium;chloride				
+ING_00403	2-hydroxyethyl(trimethyl)azanium;hydroxide				
+ING_00404	2-hydroxypropane-1,2,3-tricarboxylic acid				
+ING_00405	2-hydroxypropanoic acid				
+ING_00406	2-methoxy-4-[(E)-prop-1-enyl]phenol				
+ING_00407	2-methoxy-4-prop-2-enylphenol				
+ING_00408	2-methoxy-5-[2-(3,4,5-trimethoxyphenyl)ethyl]phenol				
+ING_00409	2-methoxyphenol	460			
+ING_00410	2-methyl-2-(4-methylpent-3-enyl)-7-pentylchromen-5-ol				
+ING_00411	2-methyl-3-[(E,7R,11R)-3,7,11,15-tetramethylhexadec-2-enyl]naphthalene-1,4-dione				
+ING_00412	2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one				
+ING_00413	2-methyl-5-propan-2-ylphenol				
+ING_00414	2-methylnaphthalene-1,4-dione				
+ING_00415	2-methylphenol				
+ING_00416	2-oxopropanal				
+ING_00417	2-oxopropanoic acid				
+ING_00418	2-phenyl-2,3-dihydrochromen-4-one				
+ING_00419	2-phenyl-3,4-dihydro-2H-chromen-4-ol				
+ING_00420	2-phenylchromen-4-one				
+ING_00421	2-phenylethanamine				
+ING_00422	2-phenylethanol				
+ING_00423	2-phenylethyl (E)-3-(3,4-dihydroxyphenyl)prop-2-enoate				
+ING_00424	20-Hydroxyecdysone				
+ING_00425	25-hydroxycholesterol				
+ING_00426	3'-O-Methylorobol	5319744	36190-95-1	57.40900238	300.28
+ING_00427	3'-Uridylic acid				
+ING_00428	3,13,21-triazapentacyclo[11.8.0.02,10.04,9.015,20]henicosa-1(21),4,6,8,15,17,19-heptaen-14-one				
+ING_00429	3,4,5-trihydroxy-6-(5-hydroxy-8-methoxy-4-oxo-2-phenylchromen-7-yl)oxyoxane-2-carboxylic acid				
+ING_00430	3,4,5-trihydroxybenzoic acid	370	149-91-7	31.69129601	170.13
+ING_00431	3,4-Dicaffeoylquinic acid	5281780	14534-61-3	1.709078457	515.48
+ING_00432	3,4-Dihydroxybenzoic acid	72			
+ING_00433	3,4-Dimethoxybenzoic Acid				
+ING_00434	3,4-dihydroxybenzaldehyde	8768			
+ING_00435	3,4-dihydroxybenzoic acid	72			
+ING_00436	3,5,7,8-tetrahydroxy-2-(4-hydroxyphenyl)chromen-4-one				
+ING_00437	3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)chromen-4-one				
+ING_00438	3,5,7-trihydroxy-2-(4-hydroxy-3-methoxyphenyl)chromen-4-one				
+ING_00439	3,5,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one				
+ING_00440	3,5,7-trihydroxy-2-(4-methoxyphenyl)-8-(3-methylbut-2-enyl)chromen-4-one				
+ING_00441	3,5,7-trihydroxy-2-phenylchromen-4-one				
+ING_00442	3,5-Dihydroxybenzoic Acid				
+ING_00443	3,5-dihydroxybenzoic acid				
+ING_00444	3,7,7-trimethylbicyclo[4.1.0]hept-3-ene				
+ING_00445	3,7-dimethyloct-6-en-1-ol				
+ING_00446	3,7-dimethylocta-1,6-dien-3-ol				
+ING_00447	3,7-dimethylocta-1,6-dien-3-yl acetate				
+ING_00448	3,7-dimethylpurine-2,6-dione				
+ING_00449	3,8a-dimethyl-5-methylidene-4a,6,7,8-tetrahydro-4H-benzo[f][1]benzofuran-2-one				
+ING_00450	3,9,10-trimethoxy-5,6-dihydroisoquinolino[2,1-b]isoquinolin-7-ium-2-ol				
+ING_00451	3,9-dihydroxy-1-methoxy-2-(3-methylbut-2-enyl)-[1]benzofuro[3,2-c]chromen-6-one				
+ING_00452	3,9-dihydroxy-1-methoxy-[1]benzofuro[3,2-c]chromen-6-one				
+ING_00453	3,9-dihydroxy-2-(3-methylbut-2-enyl)-[1]benzofuro[3,2-c]chromen-6-one				
+ING_00454	3,9-dihydroxy-[1]benzofuro[3,2-c]chromen-6-one				
+ING_00455	3-(2,2-dimethylchromen-6-yl)-7-hydroxychromen-4-one				
+ING_00456	3-(2,4-dihydroxyphenyl)-7-hydroxy-5-methoxy-6-(3-methylbut-2-enyl)chromen-2-one				
+ING_00457	3-(2-aminoethyl)-1H-indol-5-ol				
+ING_00458	3-(2-hydroxy-1H-indol-3-yl)indol-2-one				
+ING_00459	3-(2-hydroxyphenyl)prop-2-enal				
+ING_00460	3-(2-methoxyphenoxy)propane-1,2-diol				
+ING_00461	3-(4-hydroxyphenyl)-1-(2,4,6-trihydroxyphenyl)propan-1-one				
+ING_00462	3-(prop-2-enyltrisulfanyl)prop-1-ene				
+ING_00463	3-Formylindole	10256	487-89-8	19.81572653	145.17
+ING_00464	3-Hydroxybenzoic Acid	7420			
+ING_00465	3-Hydroxyglabrol	480854	74148-41-7	4.726275135	408.53
+ING_00466	3-O-(Beta-D-Xylopyranosyl(1->3)-Beta-D-Glucopyranosiduronic Acid)Oleanolic Acid				
+ING_00467	3-O-Methylquercetin	5280681	1486-70-0	10.09694522	316.28
+ING_00468	3-Phenylpropanoic Acid				
+ING_00469	3-[(2S)-1-methylpyrrolidin-2-yl]pyridine				
+ING_00470	3-[(2Z,5Z)-2-[[3-(2-carboxylatoethyl)-5-[(Z)-(3-ethenyl-4-methyl-5-oxopyrrol-2-ylidene)methyl]-4-methyl-1H-pyrrol-2-yl]methylidene]-5-[(4-ethenyl-3-methyl-5-oxopyrrol-2-yl)methylidene]-4-methylpyrrol-3-yl]propanoate				
+ING_00471	3-[(S)-prop-2-enylsulfinyl]sulfanylprop-1-ene				
+ING_00472	3-[7,12-bis[1-[2-amino-3-(methylamino)-3-oxopropyl]sulfanylethyl]-18-(2-carboxyethyl)-3,8,13,17-tetramethylporphyrin-21,23-diid-2-yl]propanoic acid;iron(2+)				
+ING_00473	3-beta-Hydroxy-16alpha-Acetoxy-Lanosta-7,9(11),24-Trien-21-Oicacid				
+ING_00474	3-beta-Hydroxy-5alpha-Androstan-17-One				
+ING_00475	3-butyl-3H-2-benzofuran-1-one				
+ING_00476	3-butyl-4,5-dihydro-3H-2-benzofuran-1-one				
+ING_00477	3-ethoxy-4-hydroxybenzaldehyde				
+ING_00478	3-hydroxy-2-phenylchromen-4-one				
+ING_00479	3-hydroxy-4-methoxybenzaldehyde				
+ING_00480	3-hydroxy-5-(hydroxymethyl)-2-methylpyridine-4-carbaldehyde				
+ING_00481	3-hydroxybenzoic acid	7420			
+ING_00482	3-isothiocyanatoprop-1-ene				
+ING_00483	3-methyl-1H-indole				
+ING_00484	3-methyl-2-[(Z)-pent-2-enyl]cyclopent-2-en-1-one				
+ING_00485	3-methylbutyl nitrite				
+ING_00486	3-prop-2-enylsulfanylprop-1-ene				
+ING_00487	3-prop-2-enylsulfinylsulfanylprop-1-ene				
+ING_00488	3Alpha,17-Dihydroxy-5Beta-Androstane				
+ING_00489	3H-1,3-benzothiazole-2-thione				
+ING_00490	3alpha,7alpha-Dihydroxy-5-beta-Cholanicacid				
+ING_00491	3alpha-Hydroxy-5-beta-Androstan-17-One				
+ING_00492	4,4,8-trimethyl-2,3,8,9-tetrahydro-1H-naphtho[2,1-f][1]benzofuran-7,11-dione				
+ING_00493	4,5,6,7-tetrahydro-[1,2]oxazolo[5,4-c]pyridin-3-one				
+ING_00494	4,5-bis(hydroxymethyl)-2-methylpyridin-3-ol				
+ING_00495	4,5-dihydroxy-9,10-dioxoanthracene-2-carboxylic acid				
+ING_00496	4,7-dioxadispiro[4.0.46.25]dodeca-1,9-diene-3,8-dione				
+ING_00497	4,9-dioxatricyclo[5.3.0.02,6]decane-3,5,8,10-tetrone				
+ING_00498	4-(2,2-dimethylhydrazinyl)-4-oxobutanoic acid				
+ING_00499	4-(2-amino-1-hydroxyethyl)phenol				
+ING_00500	4-(2-aminoethyl)benzene-1,2-diol				
+ING_00501	4-(2-aminoethyl)phenol				
+ING_00502	4-(2-hydroxyethyl)benzene-1,2-diol				
+ING_00503	4-(2-hydroxyethyl)phenol				
+ING_00504	4-(3,5-dihydroxyphenoxy)dibenzo-p-dioxin-1,3,6,8-tetrol				
+ING_00505	4-(3-methylbut-2-enoxy)furo[3,2-g]chromen-7-one				
+ING_00506	4-(4-hydroxy-3-methoxyphenyl)butan-2-one				
+ING_00507	4-(diaminomethylideneamino)butyl 4-hydroxy-3,5-dimethoxybenzoate				
+ING_00508	4-(hydroxymethyl)phenol				
+ING_00509	4-Caffeoylquinic Acid	9798666	905-99-7	10.47562636	353.33
+ING_00510	4-Hydroxy-3,5-Dimethoxycinnamic Acid				
+ING_00511	4-Hydroxybenzaldehyde	126			
+ING_00512	4-Hydroxybenzoic Acid	135			
+ING_00513	4-Hydroxycinnamic Acid	637542			
+ING_00514	4-Methoxycinnamic Acid				
+ING_00515	4-[(1E,3S)-3-ethenyl-3,7-dimethylocta-1,6-dienyl]phenol				
+ING_00516	4-[(1R)-2-amino-1-hydroxyethyl]benzene-1,2-diol				
+ING_00517	4-[(2E)-5-hydroxy-3,7-dimethylocta-2,6-dienoxy]furo[3,2-g]chromen-7-one				
+ING_00518	4-[(3R)-3-hydroxybutyl]phenol	919205	501-96-2	43.89246788	166.24
+ING_00519	4-[(3R)-8,8-dimethyl-3,4-dihydro-2H-pyrano[2,3-f]chromen-3-yl]benzene-1,3-diol				
+ING_00520	4-[(3R,12S)-3,12-dihydroxy-10,13-dimethyl-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-17-yl]pentanoic acid				
+ING_00521	4-[(4-chlorophenyl)methyl]-2-(1-methylazepan-4-yl)phthalazin-1-one				
+ING_00522	4-[(E)-2-(3,5-dihydroxyphenyl)ethenyl]benzene-1,3-diol				
+ING_00523	4-[(E)-2-(3,5-dimethoxyphenyl)ethenyl]phenol				
+ING_00524	4-[2-(4-hydroxy-3-methoxyphenyl)ethyl]-2,6-dimethoxyphenol				
+ING_00525	4-[3-(4-butoxyphenoxy)propyl]morpholine				
+ING_00526	4-[4-(3,4-dihydroxyphenyl)-2,3-dimethylbutyl]benzene-1,2-diol				
+ING_00527	4-[[(1R)-6,7-dimethoxy-2-methyl-3,4-dihydro-1H-isoquinolin-1-yl]methyl]-2-[[6-methoxy-1-[(4-methoxyphenyl)methyl]-2-methyl-3,4-dihydro-1H-isoquinolin-7-yl]oxy]phenol				
+ING_00528	4-aminobenzoic acid				
+ING_00529	4-aminobutanoic acid				
+ING_00530	4-aminohex-5-enoic acid				
+ING_00531	4-butyl-1-(4-hydroxyphenyl)-2-phenylpyrazolidine-3,5-dione				
+ING_00532	4-carboxy-2-hydroxyphenolate				
+ING_00533	4-chlorophenol				
+ING_00534	4-ethenyl-4-methyl-1-propan-2-yl-3-prop-1-en-2-ylcyclohexene				
+ING_00535	4-hydroxy-3-[(4-hydroxy-2-oxochromen-3-yl)methyl]chromen-2-one				
+ING_00536	4-hydroxy-3-methoxybenzaldehyde				
+ING_00537	4-hydroxy-3-methoxybenzoic acid				
+ING_00538	4-hydroxybenzoic acid	135			
+ING_00539	4-hydroxybutanoic acid				
+ING_00540	4-hydroxychromen-2-one				
+ING_00541	4-hydroxyfuro[3,2-g]chromen-7-one				
+ING_00542	4-methoxy-6-[(E)-2-phenylethenyl]pyran-2-one				
+ING_00543	4-methoxy-7-methylfuro[3,2-g]chromen-5-one				
+ING_00544	4-methoxy-9-(3-methylbut-2-enoxy)furo[3,2-g]chromen-7-one				
+ING_00545	4-methoxyfuro[2,3-b]quinoline				
+ING_00546	4-methoxyfuro[3,2-g]chromen-7-one				
+ING_00547	4-methyl-1-propan-2-ylcyclohex-3-en-1-ol				
+ING_00548	4-methyl-1H-pyrazole				
+ING_00549	4-methylphenol				
+ING_00550	4-prop-2-enylphenol				
+ING_00551	4alpha-Phorbol 12-myristate 13-acetate				
+ING_00552	5 Alpha-Androstan-3,17-Dione				
+ING_00553	5'-Atp				
+ING_00554	5'-Cytidylic acid				
+ING_00555	5,11-dimethyl-6H-pyrido[4,3-b]carbazole				
+ING_00556	5,6,7,8-tetramethoxy-2-(4-methoxyphenyl)chromen-4-one				
+ING_00557	5,6,7-Trimethoxycoumarin	148724	55085-47-7	32.53718675	236.24
+ING_00558	5,6,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one				
+ING_00559	5,6,7-trihydroxy-2-phenylchromen-4-one				
+ING_00560	5,7,11,18,22,24-hexahydroxy-13,16-dimethyloctacyclo[13.11.1.12,10.03,8.04,25.019,27.021,26.014,28]octacosa-1(27),2(28),3,5,7,10,12,14,16,18,21,23,25-tridecaene-9,20-dione				
+ING_00561	5,7-Dihydroxychromone	5281343	31721-94-5	26.04054084	178.15
+ING_00562	5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)-2,3-dihydrochromen-4-one				
+ING_00563	5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)-3,6-dimethoxychromen-4-one				
+ING_00564	5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)chromen-4-one				
+ING_00565	5,7-dihydroxy-2-(4-hydroxy-3,5-dimethoxyphenyl)chromen-4-one				
+ING_00566	5,7-dihydroxy-2-(4-hydroxy-3-methoxyphenyl)chromen-4-one				
+ING_00567	5,7-dihydroxy-2-(4-hydroxyphenyl)-2,3-dihydrochromen-4-one				
+ING_00568	5,7-dihydroxy-2-(4-hydroxyphenyl)-6-methoxychromen-4-one				
+ING_00569	5,7-dihydroxy-2-(4-hydroxyphenyl)chromen-4-one				
+ING_00570	5,7-dihydroxy-2-(4-methoxyphenyl)-8-(3-methylbut-2-enyl)-3-[(2S,3S,4S,5S,6R)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxychromen-4-one				
+ING_00571	5,7-dihydroxy-2-(4-methoxyphenyl)chromen-4-one				
+ING_00572	5,7-dihydroxy-2-phenylchromen-4-one				
+ING_00573	5,7-dihydroxy-3-(3-hydroxy-4,5-dimethoxyphenyl)-6-methoxychromen-4-one				
+ING_00574	5,7-dihydroxy-3-(4-hydroxyphenyl)-6-methoxychromen-4-one				
+ING_00575	5,7-dihydroxy-3-(4-hydroxyphenyl)chromen-4-one				
+ING_00576	5,7-dihydroxy-3-(4-methoxyphenyl)chromen-4-one				
+ING_00577	5,7-dihydroxy-6-methoxy-2-(4-methoxyphenyl)chromen-4-one				
+ING_00578	5,7-dihydroxy-6-methoxy-2-phenylchromen-4-one				
+ING_00579	5,7-dihydroxy-6-methoxy-3-(4-methoxyphenyl)chromen-4-one				
+ING_00580	5,7-dihydroxy-8-methoxy-2-phenylchromen-4-one				
+ING_00581	5,7-dimethoxychromen-2-one				
+ING_00582	5,8-dihydroxy-2-(1-hydroxy-4-methylpent-3-enyl)naphthalene-1,4-dione				
+ING_00583	5,8-dihydroxy-2-[(1R)-1-hydroxy-4-methylpent-3-enyl]naphthalene-1,4-dione				
+ING_00584	5,8-dihydroxynaphthalene-1,4-dione				
+ING_00585	5-(5,6-dimethoxy-1-benzofuran-2-yl)benzene-1,3-diol				
+ING_00586	5-(8-methyl-7,10-dihydrofuro[2,3-g][1]benzoxepin-2-yl)benzene-1,3-diol				
+ING_00587	5-[(3S,8R,9R,10R,13R,14S,17R)-14-hydroxy-10,13-dimethyl-3-[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy-1,2,3,6,7,8,9,11,12,15,16,17-dodecahydrocyclopenta[a]phenanthren-17-yl]pyran-2-one				
+ING_00588	5-[(E)-2-(3-hydroxy-4-methoxyphenyl)ethenyl]benzene-1,3-diol				
+ING_00589	5-[(E)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]benzene-1,3-diol				
+ING_00590	5-[(E)-2-(4-hydroxyphenyl)ethenyl]benzene-1,3-diol				
+ING_00591	5-[(E)-2-phenylethenyl]benzene-1,3-diol				
+ING_00592	5-[2-(tert-butylamino)-1-hydroxyethyl]benzene-1,3-diol				
+ING_00593	5-beta-Androstan-3,17-Dione				
+ING_00594	5-bromo-N-(4,5-dihydro-1H-imidazol-2-yl)quinoxalin-6-amine				
+ING_00595	5-chloro-2-(2,4-dichlorophenoxy)phenol				
+ING_00596	5-chloro-N-[2-[4-(cyclohexylcarbamoylsulfamoyl)phenyl]ethyl]-2-methoxybenzamide				
+ING_00597	5-ethenyl-3,4-dihydropyrano[3,4-c]pyridin-1-one				
+ING_00598	5-hydroxy-1,7-bis(4-hydroxy-3-methoxyphenyl)heptan-3-one				
+ING_00599	5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-3,6,7-trimethoxychromen-4-one				
+ING_00600	5-hydroxy-2-(3-hydroxy-4-methoxyphenyl)-6,7-dimethoxychromen-4-one				
+ING_00601	5-hydroxy-2-(4-hydroxy-3-methoxyphenyl)-6,7-dimethoxychromen-4-one				
+ING_00602	5-hydroxy-2-(hydroxymethyl)pyran-4-one				
+ING_00603	5-hydroxy-3-(4-hydroxyphenyl)-7-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxychromen-4-one				
+ING_00604	5-hydroxy-3-(4-hydroxyphenyl)-7-methoxychromen-4-one				
+ING_00605	5-hydroxy-7-methoxy-2-phenylchromen-4-one				
+ING_00606	5-hydroxynaphthalene-1,4-dione				
+ING_00607	5-methyl-2-[(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trienyl]benzene-1,3-diol				
+ING_00608	5-methyl-2-propan-2-ylcyclohexan-1-ol				
+ING_00609	5-methyl-2-propan-2-ylphenol				
+ING_00610	5-methylbenzene-1,3-diol				
+ING_00611	5-oxopyrrolidine-2-carboxylic acid				
+ING_00612	5-pentan-2-yl-5-prop-2-enyl-1,3-diazinane-2,4,6-trione				
+ING_00613	5-prop-2-enyl-1,3-benzodioxole				
+ING_00614	5-prop-2-enyl-3-(3-prop-2-enylphenoxy)benzene-1,2-diol				
+ING_00615	5alpha-Androstan-3,17-Dione				
+ING_00616	6,6'-Bieckol				
+ING_00617	6,6,9-trimethyl-3-pentylbenzo[c]chromen-1-ol				
+ING_00618	6,6-dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde				
+ING_00619	6,7-dihydroxychromen-2-one				
+ING_00620	6,7-dimethoxychromen-2-one				
+ING_00621	6,9,12-octadecatrienoic acid				
+ING_00622	6-Dehydrogingerdione	22321203		23.7290308	290.39
+ING_00623	6-Hydroxycoumarin	99477	6093-68-1	15.80192514	162.15
+ING_00624	6-[(2S)-2,3-dihydroxy-3-methylbutyl]-7-hydroxychromen-2-one				
+ING_00625	6-[2-[[(6aR,6bS,8aS,11S,12aS,14aS,14bS)-11-carboxy-4,4,6a,6b,8a,11,14b-heptamethyl-14-oxo-2,3,4a,5,6,7,8,9,10,12,12a,14a-dodecahydro-1H-picen-3-yl]oxy]-6-carboxy-4,5-dihydroxyoxan-3-yl]oxy-3,4,5-trihydroxyoxane-2-carboxylic acid				
+ING_00626	6-methoxycyclohexane-1,2,3,4,5-pentol				
+ING_00627	6a,9,10-trihydroxy-6,7-dihydroindeno[2,1-c]chromen-3-one				
+ING_00628	7,8-dihydroxy-6-methoxychromen-2-one				
+ING_00629	7,8-dihydroxychromen-2-one				
+ING_00630	7-Isorhyncophylline	3037048			
+ING_00631	7-Ketocholesterol				
+ING_00632	7-[(2E)-3,7-dimethylocta-2,6-dienoxy]chromen-2-one				
+ING_00633	7-[(2Z)-3,7-dimethylocta-2,6-dienoxy]chromen-2-one				
+ING_00634	7-hydroxy-3-(3-hydroxy-4-methoxyphenyl)chromen-4-one				
+ING_00635	7-hydroxy-3-(4-hydroxyphenyl)-6-methoxychromen-4-one				
+ING_00636	7-hydroxy-3-(4-hydroxyphenyl)-8-[(2S,3S,5S)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]chromen-4-one				
+ING_00637	7-hydroxy-3-(4-hydroxyphenyl)chromen-4-one				
+ING_00638	7-hydroxy-3-(4-methoxyphenyl)-4-oxochromen-5-olate				
+ING_00639	7-hydroxy-3-(4-methoxyphenyl)chromen-4-one				
+ING_00640	7-hydroxy-5-methoxy-2-phenyl-2,3-dihydrochromen-4-one				
+ING_00641	7-hydroxy-6-methoxychromen-2-one				
+ING_00642	7-hydroxy-8-(3-methylbut-2-enyl)chromen-2-one				
+ING_00643	7-methoxy-1-methyl-9H-pyrido[3,4-b]indole				
+ING_00644	7-methoxy-6-(3-methylbut-2-enyl)chromen-2-one				
+ING_00645	7-methoxy-8-(3-methylbut-2-enyl)chromen-2-one				
+ING_00646	7-nitro-5-phenyl-1,3-dihydro-1,4-benzodiazepin-2-one				
+ING_00647	7H-purin-6-amine				
+ING_00648	8,8-dimethylpyrano[2,3-f]chromen-2-one				
+ING_00649	8-(2-hydroxy-3-methylbut-3-enyl)-7-methoxychromen-2-one				
+ING_00650	8-Gingerol	168114	30462-35-2	3.013720692	868.75
+ING_00651	8-methoxy-6-nitronaphtho[2,1-g][1,3]benzodioxole-5-carboxylic acid				
+ING_00652	9-(1,3-benzodioxol-5-yl)-4-hydroxy-6,7-dimethoxy-3H-benzo[f][2]benzofuran-1-one				
+ING_00653	9-(3-methylbut-2-enoxy)furo[3,2-g]chromen-7-one				
+ING_00654	9-Octadecenoic Acid	965	112-80-1	39.77315109	212.37
+ING_00655	9-[(2R)-2,3-dihydroxy-3-methylbutoxy]-4-methoxyfuro[3,2-g]chromen-7-one				
+ING_00656	9-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-3H-purin-6-one				
+ING_00657	9-[(2R,4S,5R)-4-hydroxy-5-(hydroxymethyl)oxolan-2-yl]-3H-purin-6-one				
+ING_00658	9-[(2R,5S)-5-(hydroxymethyl)oxolan-2-yl]-3H-purin-6-one				
+ING_00659	9-hydroxyfuro[3,2-g]chromen-7-one				
+ING_00660	9-methoxyfuro[3,2-g]chromen-7-one				
+ING_00661	Abietic Acid				
+ING_00662	Abscisic Acid	5280896			
+ING_00663	Acacetin	5280442	480-44-4	34.97357273	284.28
+ING_00664	Acenaphthene	6734	83-32-9	46.5071793	154.22
+ING_00665	Acenaphthylene	9161	208-96-8	28.55222781	152.195
+ING_00666	Acetic acid	176	110-49-6|64-19-7	47.86521346	60.06
+ING_00667	Acetyl-11-Keto-Beta-Boswellic Acid				
+ING_00668	Acetylsalicylic Acid				
+ING_00669	Acitretin				
+ING_00670	Aconitin				
+ING_00671	Aconitine	71313016	302-27-2	7.951407297	645.82
+ING_00672	Adenine	190	73-24-5|73-42-5	62.80583588	135.15
+ING_00673	Adenosine	60961	58-61-7	19.85317634	255.27
+ING_00674	Adenosine Triphosphate	5957		8.229794672	491.22
+ING_00675	Adonitol	6912	488-81-3	17.61367587	152.17
+ING_00676	Afzelin	5316673	482-39-3	3.834104981	432.41
+ING_00677	Agrimoniin	16129621		19.37536979	338.24
+ING_00678	Ailanthone				
+ING_00679	Al2O3				
+ING_00680	Alanine	602			
+ING_00681	Albafuran A	5281297	84323-14-8	1.050097199	378.5
+ING_00682	Albiflorin	98047147	39011-90-0	12.08676282	480.51
+ING_00683	Aldosterone				
+ING_00684	Alisol A	15558616	19885-10-0	18.27595163	490.8
+ING_00685	Alisol B	91885284		34.47307308	472.78
+ING_00686	Alkannin-beta-hydroxyisovalerate				
+ING_00687	Allantoin	204	97-59-6		158.12
+ING_00688	Allitridin	16315	2050-87-5	28.40272442	178.37
+ING_00689	Allopregnanolone				
+ING_00690	Alpha-Amyrin	73170	638-95-9	10.2789795	426.8
+ING_00691	Alpha-Carotene	6419725	86851-60-7		
+ING_00692	Alpha-Spinasterol	146158993			
+ING_00693	Alprostadil				
+ING_00694	Amarogentin	115149	21018-84-8	1.89091497	576.55
+ING_00695	Amentoflavone	5281600	1617-53-4	2.95215394	538.48
+ING_00696	Ammonium Glycyrrhizate	62074			
+ING_00697	Amurensin	5318156	641-94-1	3.743380727	534.56
+ING_00698	Amygdalin	2180	29883-15-6	4.415053799	457.429
+ING_00699	Amylodextrin				
+ING_00700	Andrographolide	5318517	5508-58-7		350.452
+ING_00701	Androst-4,6-Diene-3,17-Dione				
+ING_00702	Androst-4-En-3,17-Dione				
+ING_00703	Androstane-3,17-diol				
+ING_00704	Androsterone				
+ING_00705	Anisic Acid	7478			
+ING_00706	Anonaine	160597	1862-41-5	25.1408525	265.33
+ING_00707	Antiarol	69505	642-71-7	71.23607787	184.21
+ING_00708	Apicidin	6918328			
+ING_00709	Apigenin	5280443	520-36-5	23.06216102	270.25
+ING_00710	Apocynin	2214	498-02-2	31.71173474	166.19
+ING_00711	Arachidic Acid	10467	506-30-9		312.534
+ING_00712	Arachidonic Acid	444899	506-32-1|93444-49-6	45.57324991	304.52
+ING_00713	Arbutin	440936	497-76-7	6.815629908	272.28
+ING_00714	Arctiin	100528	20362-31-6	34.44847493	534.61
+ING_00715	Arginine	6322			
+ING_00716	Aristolone	165536	6831-17-0	45.30748966	218.37
+ING_00717	Arjungenin	12444386			
+ING_00718	Arjunolic Acid	73641	465-00-9	23.21613925	488.78
+ING_00719	Arsenic				
+ING_00720	Artemisinin	49796325	63968-64-9	49.8792598	282.37
+ING_00721	Artenimol				
+ING_00722	Artepillin C	5472440	72944-19-5	38.39458697	300.43
+ING_00723	Ascorbic Acid	16078	1972-08-3		
+ING_00724	Asiatic Acid	119034	464-92-6	41.38281219	488.78
+ING_00725	Asiaticoside	133640195	16830-15-2	9.366859371	975.26
+ING_00726	Asimilobine	160875	6871-21-2	25.33844739	267.35
+ING_00727	Aspartic Acid	5960			
+ING_00728	Astaxanthin				
+ING_00729	Astilbin	119258	29838-67-3	36.46195914	450.43
+ING_00730	Astragalin	5282102	480-10-4	14.02684507	448.382
+ING_00731	Atractylenolide I	5321018	73069-13-3	37.36543134	230.33
+ING_00732	Atractylenolide Iii	155948	73030-71-4	68.11299859	248.35
+ING_00733	Atropine	174174	51-55-8	34.52788687	289.38
+ING_00734	Aucubin	91458	479-98-1	35.55985652	346.33
+ING_00735	Auraptene	1550607	495-02-3	25.62359138	298.41
+ING_00736	Aureusidin	5281220	38216-54-5	53.42321251	286.25
+ING_00737	Avicularin	5490064	158560-11-3|572-30-5	2.061023767	434.356
+ING_00738	Ayanin	5280682	572-32-7	14.95581209	344.34
+ING_00739	B-Alanine				
+ING_00740	Baicalein	5281605	491-67-8	33.51891869	270.25
+ING_00741	Baicalin	64982	21967-41-9|31564-28-0	40.12360996	446.35
+ING_00742	Bavachin	14236566			
+ING_00743	Bavachinin	10337211			
+ING_00744	Beauvericin				
+ING_00745	Benzaldehyde	240	100-52-7		106.123
+ING_00746	Benzoic Acid	243	65-85-0		122.122
+ING_00747	Benzoylpaeoniflorin				
+ING_00748	Benzylacetone	17355	2550-26-7	25.77923349	148.22
+ING_00749	Berbamine	12300053	478-61-5	27.60895698	608.79
+ING_00750	Berberine	25201694	2086-83-1	36.86124504	336.39
+ING_00751	Berberrubine	72703	15401-69-1	35.73551127	322.36
+ING_00752	Bergenin	66065	477-90-7	14.1130214	328.27
+ING_00753	Besigomsin	3001662	58546-54-6	28.52265836	416.51
+ING_00754	Beta-Boswellic Acid	168928			
+ING_00755	Beta-Carotene	5280489	7235-40-7	37.18433337	536.96
+ING_00756	Beta-D-Fructopyranose				
+ING_00757	Beta-D-Glucose				
+ING_00758	Beta-Elemene	6918391	122-78-1|515-13-9	25.63362343	204.39
+ING_00759	Beta-Eudesmol	91457	473-15-4	26.09155723	222.369
+ING_00760	Beta-Sitosterol	222284	83-46-5	36.91390583	414.713
+ING_00761	Betulin	72326	473-98-3		442.723
+ING_00762	Betulinic Acid	64971			
+ING_00763	Bicuculline	10237	485-49-4	69.6674637	367.38
+ING_00764	Bilirubin	5280352			
+ING_00765	Biliverdin	5353439			
+ING_00766	Bilobetin	5315459	521-32-4	7.266010147	552.51
+ING_00767	Biochanin A	5280373			
+ING_00768	Biosone				
+ING_00769	Biotin	253	58-85-5		
+ING_00770	Boldine	10154	476-70-0	31.18386919	327.41
+ING_00771	Borneol, (-)-				
+ING_00772	Brucine	442021	357-57-3	7.607378065	394.51
+ING_00773	Butein	5281222	21849-70-7	1.374285613	272.27
+ING_00774	Butenone	6570	78-94-4	67.39691224	70.1
+ING_00775	Butylcyclohexane	15506	1678-93-9	35.6837099	140.3
+ING_00776	Butyric Acid				
+ING_00777	Byakangelicin	10211	482-25-7	27.67069071	334.35
+ING_00778	Byakangelicol	3055167	26091-79-2	41.42285227	316.33
+ING_00779	Cadmium				
+ING_00780	Caffeic Acid	689043	331-39-5	25.76439804	180.15
+ING_00781	Caffeine	2519	58-08-2|71701-02-5	89.45816798	194.22
+ING_00782	Calceolarioside A	5273566	84744-28-5	1.560921275	478.49
+ING_00783	Calceolarioside B	5273567	105471-98-5	1.58222776	478.49
+ING_00784	Calcium				
+ING_00785	Calcium Carbonate	10112			
+ING_00786	Calcium Phosphate	24456			
+ING_00787	Calenduladiol	461835	10070-48-1	22.12279526	442.8
+ING_00788	Calycosin	5280448	20575-57-9	47.75182783	284.28
+ING_00789	Camphor	2537	464-49-3|76-22-2		152.235
+ING_00790	Cannabidiol	644019	13956-29-1	3.967290479	314.51
+ING_00791	Cannabidiolic acid	160570			
+ING_00792	Cannabinol	2543	521-35-7	22.03738201	310.47
+ING_00793	Capillarin	3083811	3570-28-3	87.01016656	198.23
+ING_00794	Caprylic Acid	379	68937-74-6	16.39796669	144.24
+ING_00795	Capsaicin(E)				
+ING_00796	Capsanthin	5281228	465-42-9	47.51820207	584.96
+ING_00797	Carnosic Acid				
+ING_00798	Carnosol	442009	5957-80-2	14.95925619	330.46
+ING_00799	Castanin		550-79-8	23.540734	298.31
+ING_00800	Casuariin	14035442		7.73761292	782.61
+ING_00801	Catalpol	133611792	2415-24-9	5.068249661	362.37
+ING_00802	Catalposide	232494	6736-85-2	13.52228235	482.48
+ING_00803	Catapol	24721256	2415-24-9	3.96104704	362.37
+ING_00804	Catechin	107957	7295-85-4	17.82666076	288.32
+ING_00805	Cathine	441457	492-39-7	68.94297183	151.23
+ING_00806	Cedrol	65575	13567-37-8|77-53-2	16.23454047	222.369
+ING_00807	Celastrol	122724			
+ING_00808	Cellulose				
+ING_00809	Chelerythrine	2703	34316-15-9	34.18377333	332.37
+ING_00810	Chelidonine	197810	476-32-4	48.32368003	353.4
+ING_00811	Chenodeoxycholic Acid	10133	474-25-9	27.16752028	392.64
+ING_00812	Chloramphenicol				
+ING_00813	Chlorogenic Acid	1794427	327-97-9	13.60786525	354.3
+ING_00814	Cholest-4-En-3-One				
+ING_00815	Cholesterol	5997	57-88-5	5.685229489	384.76
+ING_00816	Cholic Acid				
+ING_00817	Cholic acid				
+ING_00818	Choline	305	62-49-7	0.474664771	104.2
+ING_00819	Chromium				
+ING_00820	Chromone	10286			
+ING_00821	Cimicifuga Glycoside				
+ING_00822	Cinobufagin	11969542	470-37-1	16.28545887	442.6
+ING_00823	Cirsilineol	162464	41365-32-6	4.812923957	344.34
+ING_00824	Cirsiliol	160237	34334-69-5	43.46202928	330.31
+ING_00825	Cistanoside F	137796530		4.74309693	488.49
+ING_00826	Citric Acid	311	77-92-9	56.2198911	192.14
+ING_00827	Cobalt				
+ING_00828	Cocaine	446220			
+ING_00829	Codeine	5284371	76-57-3	45.47890504	299.4
+ING_00830	Coenzyme Q10				
+ING_00831	Colchicine	6167	64-86-8		399.44
+ING_00832	Coniferin	5280372	109664-02-0	31.1099992	314.41
+ING_00833	Copper				
+ING_00834	Coptisine	72322	3486-66-6	30.671852	320.34
+ING_00835	Cordycepin	6303	73-03-0		251.244
+ING_00836	Corilagin	73568	23094-69-1	3.013720692	634.49
+ING_00837	Corosolic Acid				
+ING_00838	Corticosterone				
+ING_00839	Cortisol				
+ING_00840	Cortisone				
+ING_00841	Corynoline	177014	18797-79-0	30.53163065	367.43
+ING_00842	Corynoxeine	44568160	51014-29-0	57.12549812	382.5
+ING_00843	Costunolide	6436243	553-21-9	29.07033256	232.35
+ING_00844	Coumurrayin	176911	17245-25-9	31.56385212	274.34
+ING_00845	Coyne (Chrysin)				
+ING_00846	Creatinine	588			
+ING_00847	Crocetin	5281232	27876-94-4	35.29636648	328.44
+ING_00848	Crocin	133562570	42553-65-1	7.061533114	977.08
+ING_00849	Crotonic Acid				
+ING_00850	Cryptotanshinone	25181389	35825-57-1	52.34196226	296.39
+ING_00851	Cryptoxanthin	6384256	472-70-8	25.15706663	552.96
+ING_00852	Cucurbitacin E	5281319	18444-66-1	7.509655249	556.76
+ING_00853	Cupressuflavone	5281609	3952-18-9	18.82911899	538.48
+ING_00854	Curculigoside A				
+ING_00855	Curcumin	969516	458-37-7|485-37-7	5.150768132	368.37
+ING_00856	Cyanin	441688	523-42-2	47.42092269	411.66
+ING_00857	Cyanocobalamin; tannic acid; zinc acetate				
+ING_00858	Cyasterone	119444	17086-76-9		
+ING_00859	Cyclanoline	3082134	18556-27-9	2.638620912	342.45
+ING_00860	Cyclopamine	442972	4449-51-8	55.42172002	411.69
+ING_00861	Cyclosporin A				
+ING_00862	Cynarine				
+ING_00863	Cynaropicrin	119093	35730-78-0	67.50407647	346.41
+ING_00864	Cystine				
+ING_00865	Cytisine	22407	485-35-8	69.40008462	190.27
+ING_00866	Cytochalasin B				
+ING_00867	D-(-)-Fructose				
+ING_00868	D-Alanine				
+ING_00869	D-Biotin				
+ING_00870	D-Borneol	1201518			
+ING_00871	D-Camphor				
+ING_00872	D-Fructose				
+ING_00873	D-Galactose				
+ING_00874	D-Glucosamine				
+ING_00875	D-Mannitol	6251			
+ING_00876	D-Pantothenic Acid				
+ING_00877	D-Phenylalanine	71567	673-06-3	92.86028238	165.21
+ING_00878	DHA				
+ING_00879	Daidzin	107971	552-66-9	14.31528504	416.41
+ING_00880	Daucosterol	5742590	474-58-8	20.63193686	576.95
+ING_00881	Daunorubicin				
+ING_00882	Dauricine	73400	524-17-4		624.75
+ING_00883	Decanal	8175	112-31-2	29.80505997	156.3
+ING_00884	Decursin	442126	5928-25-6	39.26720593	328.39
+ING_00885	Decursinol	442127	23458-02-8	23.51310591	246.28
+ING_00886	Dehydroeburicoic Acid	15250826		44.17229867	453.75
+ING_00887	Dehydroeburiconic Acid				
+ING_00888	Dehydroepiandrosterone				
+ING_00889	Dehydrotrametenolic Acid				
+ING_00890	Dehydrotumulosic Acid	15225964			
+ING_00891	Demethoxycurcumin	5469424	22608-11-3|24939-17-1	4.369120272	338.38
+ING_00892	Deoxycholic Acid	222528	83-44-3	40.7230221	392.64
+ING_00893	Deoxycorticosterone	6166			
+ING_00894	Deoxycorticosterone acetate				
+ING_00895	Deoxynojirimycin				
+ING_00896	Deoxypodophyllotoxin	345501	19186-35-7	37.74939537	398.44
+ING_00897	Deoxyschizandrin	43595			
+ING_00898	Deoxyvasicinone	68261	530-53-0	56.29372666	186.23
+ING_00899	Dibutyl Phthalate	3026	87-74-2		278.346
+ING_00900	Dihydroartemisinin	6918483	71939-50-9	50.75046198	284.39
+ING_00901	Dihydrobaicalin	14135325		20.85451048	448.41
+ING_00902	Dihydrocapsaicin	107982	19408-84-5	47.07062881	307.48
+ING_00903	Dihydrochelerythrine	485077	6880-91-7	32.73180838	349.41
+ING_00904	Dihydrocubebin	193042	24563-03-9	49.63522558	358.42
+ING_00905	Dihydroferulic Acid				
+ING_00906	Dihydroresveratrol	185914	58436-28-5	87.27301908	230.28
+ING_00907	Diisobutyl Phthalate				
+ING_00908	Dioscin	119245	19057-60-4	17.75251957	869.08
+ING_00909	Diosgenin	99474	512-04-9	80.87792491	414.69
+ING_00910	Diosmetin	5281612	520-34-3	31.13794879	300.28
+ING_00911	Diosmin	5281613	520-27-4	12.70427833	608.6
+ING_00912	Dipentene	22311			
+ING_00913	Docosanoic Acid	8215	112-85-6		340.588
+ING_00914	Dulcitol	11850			
+ING_00915	ELATERIN, alpha				
+ING_00916	EPA	446284	10417-94-4	45.65937895	302.5
+ING_00917	Eburicol	634628			
+ING_00918	Ecdysone	19212			
+ING_00919	Elemicin	10248	487-11-6	21.94067579	208.28
+ING_00920	Eleutheroside A	5742590	474-58-8	20.63193686	576.95
+ING_00921	Ellagic Acid	5281855	476-66-4	43.06455858	302.2
+ING_00922	Ellagic acid dihydrate				
+ING_00923	Embelin	3218	550-24-3	37.71811671	294.43
+ING_00924	Embinin	3085014	52589-13-6	33.91173423	606.63
+ING_00925	Endosulfan				
+ING_00926	Enhydrin	5281441	33880-85-2	40.56299369	464.51
+ING_00927	Enoxaparin	25244225	9005-49-6		
+ING_00928	Ephedrine	9294			
+ING_00929	Epiberberine	160876	6873/9/2	43.09233228	336.39
+ING_00930	Epicatechin	1203	490-46-0		
+ING_00931	Epicatechin Gallate	107905	863-03-6	17.88586712	442.4
+ING_00932	Epigallocatechin	72277	970-74-1|98032-84-9	24.18243338	306.29
+ING_00933	Epigallocatechin Gallate				
+ING_00934	Ergocalciferol				
+ING_00935	Ergone				
+ING_00936	Ergosta-7,22-Dien-3-One	6436804		44.87660559	396.72
+ING_00937	Ergosterol	444679	57-87-4	14.29091381	396.72
+ING_00938	Ergosterol Peroxide	5351516		40.36268048	430.74
+ING_00939	Ergotamine	8223			
+ING_00940	Eriocitrin	42607972	13463-28-0	4.516021491	596.59
+ING_00941	Ermanin	5352001	20869-95-8	58.94812557	314.31
+ING_00942	Erythrodiol	101761	545-48-2	17.52507963	442.8
+ING_00943	Esculentoside A			5.540985326	827.08
+ING_00944	Esculin	5281417	531-75-9	20.4258435	340.28
+ING_00945	Estradiol				
+ING_00946	Estradiol Dipropionate				
+ING_00947	Estragole	8815	140-67-0		148.204
+ING_00948	Estriol	5756	50-27-1	27.31618215	288.42
+ING_00949	Estrone	5870	53-16-7	53.56116319	270.4
+ING_00950	Ethinylestradiol				
+ING_00951	Ethylcyclohexane	15504	1678-91-7	54.12526055	112.24
+ING_00952	Eucalyptol	2758	470-82-6|97-53-0	60.62475549	154.251
+ING_00953	Eugeniin	442679	58970-75-5	10.06143672	938.7
+ING_00954	Eugenin	10189	480-34-2	38.76412631	206.21
+ING_00955	Eukeratin				
+ING_00956	Euparin	119039	532-48-9	29.41169136	216.25
+ING_00957	Euphol	441678	514-47-6	42.11918897	426.8
+ING_00958	Evodiamine	442088	518-17-2	86.01614999	303.363
+ING_00959	Falcarindiol	5283263	55297-87-5	39.30157908	260.41
+ING_00960	Fangchinoline	321937			
+ING_00961	Farnesol	1549109	106-28-5	28.44199135	222.41
+ING_00962	Fe2O3				
+ING_00963	Ferulic Acid	445858	1135-24-6	40.43430661	192.23
+ING_00964	Fisetin	5281614	528-48-3	52.59567099	286.25
+ING_00965	Floxuridine				
+ING_00966	Folic Acid				
+ING_00967	Formic Acid	284	64-18-6		46.0248
+ING_00968	Formononetin	5280378	485-72-3	69.67388061	268.28
+ING_00969	Forsythiaside	5281773	79916-77-1	3.048589855	624.65
+ING_00970	Forsythoside A	5281773			
+ING_00971	Forsythoside B	23928102		3.303246626	756.78
+ING_00972	Fraxidin Methyl Ether	3083928	6035-49-0	18.15264857	236.24
+ING_00973	Fructose	2723872			
+ING_00974	Fucosterol	16061350	17605-67-3	43.77639556	412.77
+ING_00975	Fumaric Acid	444972	110-17-8		116.072
+ING_00976	Fustin	439493	20725-03-5	50.90612036	288.27
+ING_00977	Galactitol				
+ING_00978	Galactosamine				
+ING_00979	Galactose	6036	381716-33-2	10.21786123	489.54
+ING_00980	Galangin	5281616	548-83-4	45.55331638	270.25
+ING_00981	Galgravin	101749	528-63-2	57.11892168	372.5
+ING_00982	Gallic Acid	370	149-91-7		170.12
+ING_00983	Gallocatechin	65084	1617-55-6|970-73-0	2.256233275	306.29
+ING_00984	Galuteolin	5280637	20344-46-1	2.700517525	448.41
+ING_00985	Gamabufotalin				
+ING_00986	Gambogic Acid				
+ING_00987	Gamma-Aminobutyric Acid	119	1956/12/2|56-12-2	24.08906813	103.14
+ING_00988	Gancaonin I	480777	126716-36-7	21.89626296	354.43
+ING_00989	Gancaonin P	5481966	129145-54-6	1.413917273	370.38
+ING_00990	Ganoderic Acid Dm	102004431	173075-45-1	38.79984584	468.74
+ING_00991	Ganoderic Acid F	23247895	98665-15-7	24.03532506	570.74
+ING_00992	Gastrin				
+ING_00993	Gastrodin	115067	62499-27-8	8.189869846	286.31
+ING_00994	Geniposide	16394645	24512-63-8	3.777078405	388.41
+ING_00995	Genistein	5280961	446-72-0	17.93287825	270.25
+ING_00996	Genkwanin	5281617	437-64-9	37.13043182	284.28
+ING_00997	Gentiopicroside	88708	20831-76-9	5.903981664	368.37
+ING_00998	Geraniin	115063	60976-49-0|81905-83-1	47.98770717	952.68
+ING_00999	Ginkgetin	5271805	481-46-9	22.1896269	566.54
+ING_01000	Ginkgolide C	152743397	15291-76-6	48.32924382	440.44
+ING_01001	Ginkgolide J	163776	107438-79-9	44.83632412	424.44
+ING_01002	Ginsenoside F1	9809542			
+ING_01003	Ginsenoside F2	9918692	62025-49-4	36.43174722	785.14
+ING_01004	Ginsenoside Rb1	9898279	41753-43-9	6.236328734	1109.46
+ING_01005	Ginsenoside Rb2	6917976			
+ING_01006	Ginsenoside Rb3		68406-26-8	6.02161521	1079.43
+ING_01007	Ginsenoside Rd	3036963	52705-93-8		947.165
+ING_01008	Ginsenoside Re	73149	51542-56-4|52286-59-6	4.272725573	947.158
+ING_01009	Ginsenoside Rf	441922	52286-58-5	15.32745324	801.14
+ING_01010	Ginsenoside Rg1	441923	22427-39-0		801.017
+ING_01011	Ginsenoside Rg2	21599924	52286-74-5	8.316890814	785.14
+ING_01012	Ginsenoside Rh2	14081290	78214-33-2	36.31951162	622.98
+ING_01013	Glabranin	124049	41983-91-9	52.89565508	324.4
+ING_01014	Glabrene	480774	60008-03-9	46.26685721	322.38
+ING_01015	Glabridin	124052	59870-68-7	53.24514328	324.4
+ING_01016	Glabrone	5317652	60008-02-8	52.51217419	336.36
+ING_01017	Gluconic Acid	10690			
+ING_01018	Glucosamine				
+ING_01019	Glucose	5793			
+ING_01020	Glutamic Acid	33032			
+ING_01021	Glutaric Acid				
+ING_01022	Glyasperin C	480859	142474-53-1	45.56380662	356.45
+ING_01023	Glycerin				
+ING_01024	Glycine	750			
+ING_01025	Glycocholic Acid				
+ING_01026	Glycodeoxycholic Acid				
+ING_01027	Glycohyodeoxycholic Acid				
+ING_01028	Glycolithocholic Acid				
+ING_01029	Glycycoumarin	5317756	94805-82-0	23.56188327	368.41
+ING_01030	Glycyrol	5320083	23013-84-5	90.77578223	366.39
+ING_01031	Glycyrrhetinic Acid	10114	471-53-4		470.14
+ING_01032	Glycyrrhizin	14982	103000-77-7|1405-86-3	9.056950622	823.04
+ING_01033	Glyoxylic Acid				
+ING_01034	Gossypin				
+ING_01035	Gossypol	3503			
+ING_01036	Gracillin	154724018	19083-00-2	27.38861051	885.17
+ING_01037	Guaiol	227829	489-86-1	38.76858945	222.41
+ING_01038	Guanidine	3520	113-00-8	23.99882617	59.09
+ING_01039	Guanine	135398634			
+ING_01040	Guanosine	135398635	118-00-3	21.42643906	283.28
+ING_01041	Guggulsterone	3084731	95975-55-6	42.4492479	312.49
+ING_01042	Guvacine	3532	498-96-4	98.35354092	127.143
+ING_01043	Haplopine	5281846	5876-17-5	32.27081993	245.25
+ING_01044	Harman	5281404	486-84-0	33.09558027	182.24
+ING_01045	Harpagoside	5281542	19210-12-9	15.53137837	494.54
+ING_01046	Hastatoside	92043450	50816-24-5	9.684896859	404.41
+ING_01047	Helenalin	23205	6754-13-8	77.01051009	262.33
+ING_01048	Heptadecane	12398	629-78-7		240.471
+ING_01049	Heptadecanoic Acid	10465			
+ING_01050	Heptaldehyde				
+ING_01051	Heptaphylline	5318015		14.80675874	279.36
+ING_01052	Herbacetin	5280544	527-95-7	36.07447339	302.25
+ING_01053	Hesperetin	72281	520-33-2	70.31208881	302.3
+ING_01054	Hesperidin	10621	520-26-3	13.33460023	610.62
+ING_01055	Hexahydrocurcumin	5318039	36062-05-2	4.876340237	374.47
+ING_01056	Hexanal	6184	66-25-1	55.70702938	100.18
+ING_01057	HgS				
+ING_01058	Hinokinin	442879	26543-89-5	56.50020193	354.38
+ING_01059	Hirsutine	3037884		34.44054379	313.43
+ING_01060	Hirsutrin	5378597	21637-25-2	1.858078251	464.41
+ING_01061	Hispaglabridin A	442774	68978-03-0	14.59553437	392.53
+ING_01062	Hispaglabridin B	15228661		22.93823512	390.51
+ING_01063	Hispanolone	5458747	18676-07-8	18.89252476	318.5
+ING_01064	Histidine	6274			
+ING_01065	Homoarginine				
+ING_01066	Hordenine	68313	539-15-1	46.95696293	165.235
+ING_01067	Hydroflumethiazide				
+ING_01068	Hydroquinone	785	123-31-9|57534-13-1	29.2590351	110.12
+ING_01069	Hydroxybenzoic Acid				
+ING_01070	Hydroxyprogesterone Caproate				
+ING_01071	Hydroxyproline				
+ING_01072	Hyocholic Acid				
+ING_01073	Hyodeoxycholic Acid				
+ING_01074	Hyperforin	441298	11079-53-1	44.03317487	536.87
+ING_01075	Hypericin	3663	548-04-9	14.66493019	504.46
+ING_01076	Hyperin	5281643	482-36-0	6.93898582	464.41
+ING_01077	Hyperoside	5281643	482-36-0		464.37
+ING_01078	Hypoxanthine	135398638			
+ING_01079	Icariin	5318997	489-32-7	41.5834004	676.73
+ING_01080	Ikiizlytispeni-yridssqksa-				
+ING_01081	Imatinib				
+ING_01082	Indigo	10215	12000-74-7|482-89-3	38.1997042	262.267
+ING_01083	Inosine	135398641	58-63-9	11.17146168	268.26
+ING_01084	Inositol	892	6917-35-7|87-89-8	18.85949242	180.18
+ING_01085	Iodine				
+ING_01086	Irisflorentin	170569	41743-73-1	12.51641631	386.38
+ING_01087	Iristectorigenin A	5491637	39012-01-6	63.3636228	330.31
+ING_01088	Iron	23925			
+ING_01089	Isoacteoside				
+ING_01090	Isoalantolactone	73285	470-17-7	53.43059371	232.35
+ING_01091	Isobavachin	11609510		54.44274322	324.4
+ING_01092	Isobutyric Acid	6590	79-31-2	75.36852222	88.12
+ING_01093	Isochlorogenic Acid A				
+ING_01094	Isochlorogenic Acid C	137704517	32451-88-0	1.778091067	516.49
+ING_01095	Isocorynoxeine	3037448	51014-29-0		
+ING_01096	Isoevodiamine	151289			
+ING_01097	Isofangchinoline				
+ING_01098	Isoginkgetin	5318569	548-19-6	21.55757968	566.54
+ING_01099	Isoglycyrol	124050	23013-86-7	44.69922568	366.39
+ING_01100	Isoguanine	76900	3373-53-3	68.19303192	151.15
+ING_01101	Isoguanosine				
+ING_01102	Isoimperatorin	68081	482-45-1	45.46424674	270.3
+ING_01103	Isoindigo	164610	476-34-6	94.3018038	262.28
+ING_01104	Isoleucine				
+ING_01105	Isolicoflavonol	5318585	94805-83-1	45.16999058	354.38
+ING_01106	Isolinderalactone	564869			
+ING_01107	Isoliquiritin	5318591	5041-81-6	8.609739273	418.43
+ING_01108	Isomitraphylline				
+ING_01109	Isoorientin	114776	4261-42-1	23.29539077	448.41
+ING_01110	Isopteropodine	9885603			
+ING_01111	Isoquercetin				
+ING_01112	Isorhamnetin	5281654	480-19-3	49.60437705	316.28
+ING_01113	Isorhynchophylline	3000634	1811243|39032-62-7	12.71071555	370.49
+ING_01114	Isosafrole	637796	4043-71-4	38.00581062	162.2
+ING_01115	Isosakuranetin				
+ING_01116	Isoschaftoside	3084995	52012-29-0	17.38401148	564.493
+ING_01117	Isoscopoletin	69894	776-86-3	23.45740683	192.18
+ING_01118	Isosorbide				
+ING_01119	Isosorbide Dinitrate				
+ING_01120	Isosorbide Mononitrate				
+ING_01121	Isovanillin	12127	621-59-0	31.00630395	152.16
+ING_01122	Isovitexin	162350	38953-85-4|61838-34-4	31.29464288	432.41
+ING_01123	Isoxanthohumol	513197	521-48-2	56.81068162	354.43
+ING_01124	Isradipine				
+ING_01125	Juglanin	5318717	5041-67-8	2.728217561	418.38
+ING_01126	KCl				
+ING_01127	Kadsurenone	122159	95851-37-9	54.72301284	356.45
+ING_01128	Kaempferide	5281666			
+ING_01129	Kaempferol	5280863	520-18-3	41.88224954	286.25
+ING_01130	Karanjin	100633	521-88-0	69.55686505	292.3
+ING_01131	Koparin	5318834	65048-75-1	2.237407039	300.28
+ING_01132	Kurarinol	44563198	52482-99-2	0.946182693	456.58
+ING_01133	Kurarinone	26209049	34981-26-5	23.74816184	424.53
+ING_01134	Kushenol X	85200255			
+ING_01135	L-Cysteine				
+ING_01136	L-Methionine				
+ING_01137	L-Ornithine				
+ING_01138	L-Proline				
+ING_01139	L-Sulforaphane	9577379	142825-10-3	56.96918415	177.32
+ING_01140	L-Tartaric acid				
+ING_01141	L-Threonine				
+ING_01142	Lactic Acid				
+ING_01143	Laminaran				
+ING_01144	Lantadene A	146158947	467-81-2	38.67942417	552.87
+ING_01145	Lariciresinol	332427	27003-73-2	5.526192384	360.44
+ING_01146	Lauric Acid	3893	143-07-7	23.58793922	200.32
+ING_01147	Lawsone	6755	83-72-7	27.62549064	174.16
+ING_01148	Leucine	6106			
+ING_01149	Levulinic Acid				
+ING_01150	Licarin A	5281836	51020-86-1	9.751827265	326.42
+ING_01151	Licoagrocarpin	15840593		58.81390287	338.43
+ING_01152	Licochalcone A	5318998	58749-22-7	40.78965199	338.43
+ING_01153	Licochalcone B	5318999	58749-23-8	76.75735485	286.3
+ING_01154	Licochalcone C	9840805	144506-14-9	4.438783878	338.43
+ING_01155	Licochalcone D				
+ING_01156	Licocoumarone	503731	118524-14-4	33.21085068	340.4
+ING_01157	Licoflavonol	5481964	60197-60-6	8.749253502	354.38
+ING_01158	Licoricidin	480865	30508-27-1	0.985551765	424.58
+ING_01159	Liensinine	160644	2586-96-1	2.43571236	610.749
+ING_01160	Ligustilide	5319022	4431-01-0	23.50282138	190.26
+ING_01161	Limonin	179651	1180-71-8	21.30198134	470.56
+ING_01162	Linalool	6549	78-70-6	49.367371	154.251
+ING_01163	Linamarin	11128	554-35-8	17.17829276	247.28
+ING_01164	Linderalactone	6450191	728-61-0	69.58409768	244.31
+ING_01165	Linoleic Acid	5280450	60-33-3		280.449
+ING_01166	Linolenic Acid	5280934	463-40-1	45.00906591	278.433
+ING_01167	Liquiritin	503737	551-15-5	65.69011165	418.43
+ING_01168	Liriodenine	10144			
+ING_01169	Lithocholic acid				
+ING_01170	Lmw heparin				
+ING_01171	Loganin	87691	18524-94-2	5.901127525	390.43
+ING_01172	Loliolide	100332	11028-27-6	44.66218848	196.27
+ING_01173	Lomatin	600670	117233-34-8	23.35984733	246.28
+ING_01174	Loureirin A	5319081	119425-89-7	40.42592817	286.35
+ING_01175	Lupeol	259846	545-47-1	12.12076413	426.8
+ING_01176	Lupiwighteone	5317480	104691-86-3	51.63569181	338.38
+ING_01177	Lupulone	68051	468-28-0	4.572334555	414.64
+ING_01178	Lutein	102514741	127-40-2	22.58655524	568.96
+ING_01179	Lutein A				
+ING_01180	Luteolin	5280445	491-70-3	36.16262934	286.25
+ING_01181	Lycopene	446925			
+ING_01182	Lycorine	72378	2188-68-3	12.6156607	287.34
+ING_01183	Lysicamine	122691	15444-20-9	15.64479944	291.32
+ING_01184	Lysine				
+ING_01185	Lyso-Phosphatidylcholine				
+ING_01186	Madecassoside	12312661		3.02934684	991.26
+ING_01187	Magnesium				
+ING_01188	Magnoflorine	73337	2141/9/5	26.68762951	342.45
+ING_01189	Magnolol	72300	528-43-8	69.19265575	266.32
+ING_01190	Malic Acid	525			
+ING_01191	Malonic Acid				
+ING_01192	Maltose	439186			
+ING_01193	Maltotriose				
+ING_01194	Manganese				
+ING_01195	Mangiferin	5281647	4773-96-0		422.345
+ING_01196	Mannitol				
+ING_01197	Mannose	18950			
+ING_01198	Marmesin	334704	13849-08-6	50.27707459	246.28
+ING_01199	Maslinic Acid	73659	4373-41-5	15.54246865	472.78
+ING_01200	Matridin-15-one				
+ING_01201	Matrine	285698	519-02-8	63.77493138	248.41
+ING_01202	Mauritine A	11353668	38478-72-7	14.58747081	575.78
+ING_01203	Melanin	6325610	8049-97-6	26.40036918	318.3
+ING_01204	Melanins				
+ING_01205	Melibiose				
+ING_01206	Melilotoside	5280759	618-67-7	36.85445557	326.33
+ING_01207	Menthone	26447	14073-97-3		154.251
+ING_01208	Mestranol				
+ING_01209	Methenolone Acetate				
+ING_01210	Methionine	876			
+ING_01211	Methoxyeugenol	226486	6627-88-9	65.28298442	194.25
+ING_01212	Methyl (1S,4aR,5S,8aR)-5-(2-(2,5-dihydro-2-oxo-3-furanyl)ethyl)decahydro-1,4a-dimethyl-6-methylene-1-naphthalenecarboxylate				
+ING_01213	Methyl Hexadecanoate	8181			
+ING_01214	Methyl Rosmarinate				
+ING_01215	Methyl Tetradecanoate	31284	124-10-7		242.4
+ING_01216	Methylcyclopentane	7296	5310-57-6	55.77890701	84.18
+ING_01217	Methylephedrine				
+ING_01218	Methyleugenol	7127	6380-24-1|93-15-2	73.36011441	178.23
+ING_01219	Methylophiopogonanone A				
+ING_01220	Methyltestosterone				
+ING_01221	MgSO4				
+ING_01222	Miltirone	160142	27210-57-7	38.75698635	282.41
+ING_01223	Mitraphylline				
+ING_01224	Mollugin	124219	55481-88-4	42.34186664	284.33
+ING_01225	Monocrotaline	9415			
+ING_01226	Moracin C	155248	69120-06-5	82.13154641	310.37
+ING_01227	Moracin D	641378	69120-07-6	60.92843177	308.35
+ING_01228	Moracin M	185848	56317-21-6	54.5443788	242.24
+ING_01229	Morin	5281670	480-16-0	46.22958555	302.25
+ING_01230	Morphine	5288826	57-27-2	24.69391791	285.37
+ING_01231	Morroniside	102004523			
+ING_01232	Morusin	5281671	62596-29-6	2.420059256	420.49
+ING_01233	Mulberrofuran C	157143	77996-04-4	11.03062194	580.62
+ING_01234	Muscarine	9308	300-54-9		
+ING_01235	Muscone	10947			
+ING_01236	Myrcene	31253	123-35-3	24.96376008	136.236
+ING_01237	Myricetin	5281672	529-44-2	13.74833165	318.25
+ING_01238	Myricitrin	5281673	17912-87-7	5.084579007	464.41
+ING_01239	Myristic Acid	11005	45184-05-2|544-63-8	21.18117264	228.42
+ING_01240	N'-(3-aminopropyl)butane-1,4-diamine				
+ING_01241	N,N'-bis(3-aminopropyl)butane-1,4-diamine				
+ING_01242	N-(1,2,3,10-tetramethoxy-9-oxo-6,7-dihydro-5H-benzo[a]heptalen-7-yl)acetamide				
+ING_01243	N-(furan-2-ylmethyl)-7H-purin-6-amine				
+ING_01244	N-Acetyl-Alpha-D-Glucosamine				
+ING_01245	N-Acetyl-D-Glucosamine				
+ING_01246	N-Acetyldopamine	100526	2494-12-4	8.631395164	195.24
+ING_01247	N-Benzoyl-L-Phenylalanyl				
+ING_01248	N-Hexadecane-D34				
+ING_01249	N-Methyl-1-Deoxynojirimycin	4381			
+ING_01250	N-Nonane	8141	111-84-2		128.257
+ING_01251	N-[(2R,3S)-7-(2-Acetamidoethyl)-2-(3,4-Dihydroxyphenyl)-2,3-Dihydro-1,4-Benzodioxin-3-Yl]Acetamide			20.66093636	386.44
+ING_01252	N-[(2S,3R)-7-(2-Acetamidoethyl)-3-(3,4-Dihydroxyphenyl)-2,3-Dihydro-1,4-Benzodioxin-2-Yl]Acetamide			23.10734242	386.44
+ING_01253	N-[(4-hydroxy-3-methoxyphenyl)methyl]-8-methylnonanamide				
+ING_01254	N-[(4-hydroxy-3-methoxyphenyl)methyl]nonanamide				
+ING_01255	N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide				
+ING_01256	N-benzyl-1-methyl-N-phenylpiperidin-4-amine				
+ING_01257	Na2SO4				
+ING_01258	NaCl				
+ING_01259	Nandrolone Decanoate				
+ING_01260	Naphthalene	931	91-20-3	27.55433918	128.173
+ING_01261	Naringenin	439246	480-41-1|67604-48-2	59.29389773	272.27
+ING_01262	Naringin	3000627	10236-47-2	6.917815897	580.59
+ING_01263	Narirutin	442431	14259-46-2	8.147755723	580.59
+ING_01264	Nectandrin B				
+ING_01265	Neferine	71531543	2292-16-2		624.775
+ING_01266	Neohesperidin	17751030	13241-33-3	57.44073653	302.3
+ING_01267	Nerol	643820	106-25-2	35.65742686	154.251
+ING_01268	Nerolidol	8888	7212-44-4		222.369
+ING_01269	Nevadensin	160921	10176-66-6	14.25771732	344.34
+ING_01270	Nickel				
+ING_01271	Nicotinic Acid	938	123574-58-3|59-67-6	47.64529278	123.12
+ING_01272	Nobiletin	72344	10236-47-2|478-01-3	61.66943932	402.43
+ING_01273	Nodakenin	73191	495-31-8	57.12023691	408.44
+ING_01274	Nomegestrol				
+ING_01275	Nomilin	6710776	1063-77-0	17.76887777	514.62
+ING_01276	Nonanal	31289	75718-12-6	40.27634015	142.27
+ING_01277	Nonanoic Acid	8158	112-05-0	40.508858	158.239
+ING_01278	Nonox D	8679	135-88-6	39.82171868	219.3
+ING_01279	Norartocarpetin	5481970	520-30-9	54.9325804	286.25
+ING_01280	Norathyriol	5281656	3542-72-1	18.35312405	260.21
+ING_01281	Norboldine	22179	5890-18-6	40.91758563	313.38
+ING_01282	Normuscone				
+ING_01283	Nornuciferine	41169	54750-04-8	22.63132597	281.38
+ING_01284	Noroxyhydrastinine	89047	21796-14-5	38.88839327	191.2
+ING_01285	Nortriptyline Hydrochloride				
+ING_01286	Norwogonin	5281674	4443-09-8	39.40397184	270.25
+ING_01287	Noscapine	275196	128-62-1	53.2868441	413.46
+ING_01288	Notoginsenoside R1	441934	80418-24-2	4.270561692	933.27
+ING_01289	Novobiocin	54675769	1476-53-5	21.89122174	612.69
+ING_01290	Obacunone	119041	751-03-1	81.57930479	470.56
+ING_01291	Obamegine	441064	479-37-8	2.545774899	594.76
+ING_01292	Obtusifolin	3083575	477-85-0	25.48707518	284.28
+ING_01293	Obtusin	155380	70588-05-5	81.43104348	344.34
+ING_01294	Ochnaflavone	5492110	50276-96-5	2.536944696	538.48
+ING_01295	Octanal	454			
+ING_01296	Odoratin	13965473	41929-26-4	7.827642814	344.39
+ING_01297	Oestrone				
+ING_01298	Oleanolic Acid	10494	508-02-1	29.02084142	456.71
+ING_01299	Oleic Acid	445639	112-80-1	33.12836481	282.52
+ING_01300	Oleuropein	134688908	32619-42-4	4.953235764	540.57
+ING_01301	Omacetaxine Mepesuccinate				
+ING_01302	Ononin	12313740	486-62-4	11.52205649	430.407
+ING_01303	Ophiopogonin D'				
+ING_01304	Orcinol Glucoside	12315192	21082-33-7	18.30248249	286.31
+ING_01305	Oridonin				
+ING_01306	Orientin	5281675	28608-75-5	1.789859742	448.41
+ING_01307	Oroxindin	3084961	51059-44-0	7.068479455	459.41
+ING_01308	Osajin				
+ING_01309	Oxalic				
+ING_01310	P-Hydroxybenzyl Alcohol				
+ING_01311	P-Hydroxyphenylethanol				
+ING_01312	P-Isopropyltoluene				
+ING_01313	P-Toluic Acid				
+ING_01314	Pachymic Acid	5484385	29070-92-6	33.62791957	528.85
+ING_01315	Pachypodol	5281677		75.0637056	356.4
+ING_01316	Paeoniflorigenone	70698143	80454-42-8	65.3341131	318.35
+ING_01317	Paeoniflorin	45358140	23180-57-6	53.87037516	480.51
+ING_01318	Paeonol	11092	552-41-0	28.78723811	166.19
+ING_01319	Paeonolide	442923	72520-92-4	6.298773621	460.434
+ING_01320	Palmitic Acid	985	57-10-3|67701-02-4	19.2965647	256.48
+ING_01321	Palmitoleic Acid	445638			
+ING_01322	Panaxadiol	328778	19666-76-3	33.0879606	460.82
+ING_01323	Panaxatriol	73599	32791-84-7	15.41984471	476.82
+ING_01324	Panaxydol	126312	72800-72-7	61.66659941	260.41
+ING_01325	Panduratin A				
+ING_01326	Patchouli alcohol	521903	5986-55-0	101.9647362	222.41
+ING_01327	Pectolinarigenin	5320438	520-12-7	41.1661261	314.31
+ING_01328	Peimine	131900			
+ING_01329	Pellitorin	5318516	109-26-2	23.80509944	223.4
+ING_01330	Penduletin	5320462	569-80-2	24.95628864	344.34
+ING_01331	Pentadecanoic Acid	13849	1002-84-2		242.4
+ING_01332	Pentenal	5364752	764-39-6	50.2041941	84.13
+ING_01333	Periplocin	14463159	13137-64-9	12.230663	696.92
+ING_01334	Permethrin				
+ING_01335	Phaseol	44257530		78.76621925	336.36
+ING_01336	Phaseolin	91572	22090-93-3	78.20058465	322.38
+ING_01337	Phaseollidin	119268	37831-70-2	52.04272158	324.4
+ING_01338	Phellodendrine	3081405	6873-13-8	2.610604005	342.45
+ING_01339	Phellopterin	98608	2543-94-4	40.18555771	300.33
+ING_01340	Phenylacetaldehyde	998	122-78-1		120.15
+ING_01341	Phenylalanine	6140			
+ING_01342	Phenylpropanolamine				
+ING_01343	Phillyrin	101712	487-41-2	36.39569358	534.61
+ING_01344	Phlorizin	6072	112318-65-7	2.884396766	436.45
+ING_01345	Phlorofucofuroeckol A	130976	128129-56-6	28.28915661	602.48
+ING_01346	Phorbol	442070	17673-25-5	46.80583529	364.48
+ING_01347	Phorbol 12-myristate 13-acetate				
+ING_01348	Phosphatidic Acid	5287505	308069-40-1		
+ING_01349	Physalin A	12314218		77.07792241	526.58
+ING_01350	Physcion	10639	521-61-9	22.28640405	284.28
+ING_01351	Physostigmine	5983			
+ING_01352	Phytolaccoside E				
+ING_01353	Picein	92123	530-14-3	9.477395402	298.32
+ING_01354	Picropodophyllin	72435	477-47-4	51.77021874	414.44
+ING_01355	Picroside Ii	9849283	39012-20-9	29.19442997	512.466
+ING_01356	Pimpinellin	4825	477-90-7	19.39500965	326.33
+ING_01357	Pinitol	164619	484-68-4	22.30488559	194.21
+ING_01358	Pinocembrin	68071	480-39-7	57.56254672	270.3
+ING_01359	Pinoresinol	17750970	487-36-5	4.250519374	358.42
+ING_01360	Pinostrobin				
+ING_01361	Piperanine	5320618	65937-41-9	25.37932107	287.39
+ING_01362	Piperonal	8438	30024-74-9	32.73783835	150.14
+ING_01363	Platycodin D	162859	58479-68-8	7.602755079	1225.49
+ING_01364	Plumericin				
+ING_01365	Podophyllotoxin	10607	477-47-4|518-28-5	59.93768983	414.44
+ING_01366	Polydatin	5281718	27208-80-6|65914-17-2	21.44272619	390.42
+ING_01367	Polygodial				
+ING_01368	Polypodine B	441833	18069-14-2	17.08283712	496.71
+ING_01369	Polystachoside		22255-13-6	29.86001352	434.38
+ING_01370	Poricoic Acid A	5471851	137551-38-3	30.60694619	498.77
+ING_01371	Poriferasterol	5281330	481-16-3	43.82985158	412.77
+ING_01372	Potassium				
+ING_01373	Pratol	5320693	487-24-1	20.04010534	268.28
+ING_01374	Pregnenolone				
+ING_01375	Pristimerin	159516	1258-84-0	19.2734739	464.7
+ING_01376	Procyanidin B1	11250133	20315-25-7	67.87346174	578.56
+ING_01377	Procyanidin B2	122738	29106-49-8	3.013692935	578.56
+ING_01378	Progesterone	5994	257630-50-5	13.6571475	314.51
+ING_01379	Proline	145742			
+ING_01380	Pronuciferine	200480			
+ING_01381	Propionic Acid	1032			
+ING_01382	Proscillaridin				
+ING_01383	Prostaglandin B1	5280388	13345-42-1	40.20777121	336.52
+ING_01384	Protocatechualdehyde	8768	139-85-5	38.34952596	138.13
+ING_01385	Protocatechuic Acid	72	99-50-3	25.36646796	154.12
+ING_01386	Protopine	4970	130-86-9		353.372
+ING_01387	Protoveratrine A	8931	143-57-7	82.3512129	794.05
+ING_01388	Prunetin	5281804	552-59-0	5.413647824	284.28
+ING_01389	Prunin	124300887	529-55-5	9.331576054	434.43
+ING_01390	Pseudoephedrine	7028			
+ING_01391	Pseudoephedrine Hydrochloride	9581			
+ING_01392	Pteropodine	10429112			
+ING_01393	Pterostilbene	5281727	537-42-8	77.54253594	256.32
+ING_01394	Pteryxin	5281425	17944-23-9	15.99815868	386.43
+ING_01395	Puerarin	5486172	3681-99-0	24.030898	416.41
+ING_01396	Pulegone	6988	89-82-7	51.59647117	152.235
+ING_01397	Pulmatin	442731	13241-28-6	20.85355011	416.41
+ING_01398	Putrescine	1045	1071-98-3|110-60-1	81.22505236	88.18
+ING_01399	Pyridoxine				
+ING_01400	Qacsyxcuewlgne-morslucnsa-				
+ING_01401	Quercetin	5280343	117-39-5	46.43334812	302.25
+ING_01402	Quercitrin	5353915	522-12-3	4.03765307	448.41
+ING_01403	Quinidine				
+ING_01404	Quinine				
+ING_01405	Quinizarin	6688	103220-12-8	47.33910033	240.22
+ING_01406	R-(-)-evodiamine				
+ING_01407	Raddeanin A	174742	89412-79-3	3.664898911	897.23
+ING_01408	Raffinose	439242	17629-30-0|512-69-6	11.79125414	504.5
+ING_01409	Raloxifene				
+ING_01410	Regaloside A	5459131	114420-66-5	11.38492044	400.42
+ING_01411	Rehmaglutin A	5320903		29.69750745	202.23
+ING_01412	Retinal	638015	116-31-4	22.03535238	284.48
+ING_01413	Retinol	445354			
+ING_01414	Retusin	5352005	480-86-4	25.44544205	358.37
+ING_01415	Rhamnazin	5320945	552-54-5	47.14113124	330.31
+ING_01416	Rhamnetin	5281691	90-19-7	2.398490485	316.28
+ING_01417	Rhamnocitrin	5320946	20243-59-8	12.89911753	300.28
+ING_01418	Rhaponticin	637213			
+ING_01419	Rhoifolin	5282150	17306-46-6	6.684254852	578.57
+ING_01420	Rhynchophylline	6977891	76-66-4|77-66-4	41.82250098	384.46
+ING_01421	Riboflavin				
+ING_01422	Robinetin	5281692	490-31-3	6.350398807	302.25
+ING_01423	Rosmarinic Acid	5281792	20283-92-5	1.380101411	360.34
+ING_01424	Rosthorin A	44445757		28.65893187	364.48
+ING_01425	Rotenone				
+ING_01426	Rottlerin	5281847	82-08-6		
+ING_01427	Rutaecarpine	65752	84-26-4	40.30045969	287.34
+ING_01428	Rutin	5280805	153-18-4	3.201533128	610.57
+ING_01429	Rutin(Rutinum)				
+ING_01430	S-Adenosylmethionine				
+ING_01431	Saikosaponin D	167928	20874-52-6	34.3938866	781.1
+ING_01432	Sakuranetin	73571			
+ING_01433	Salidroside	159278	10338-51-9	7.010257973	300.34
+ING_01434	Salsolinol	91588	27740-96-1	36.83409467	179.24
+ING_01435	Salvianolic acid				
+ING_01436	Salvigenin	161271	19103-54-9	49.06592606	328.34
+ING_01437	Sanguinarine	5154	2447-54-3	37.80767752	332.35
+ING_01438	Saponarin	441381	20310-89-8	7.917772152	580.54
+ING_01439	Sauchinone	11725801	177931-17-8	5.279077041	356.4
+ING_01440	Schisandrin	3001664	61281-38-7	8.296176824	388.5
+ING_01441	Schisandrin A				
+ING_01442	Schisandrin B	108130			
+ING_01443	Schisandrol A	11102092			
+ING_01444	Schisanhenol	73057	69363-14-0	8.018626778	402.53
+ING_01445	Sciadopitysin	5281696	521-34-6	0.886627301	580.57
+ING_01446	Scopolin	439514	531-44-2	22.90867653	354.34
+ING_01447	Scutellarin	185617	116122-36-2|27740-01-8	2.64348591	462.39
+ING_01448	Securinine				
+ING_01449	Selenium				
+ING_01450	Senna				
+ING_01451	Sennoside A	73111	8013-11-4	3.338174229	862.8
+ING_01452	Sennoside B	91440	128-57-4	3.338174229	862.8
+ING_01453	Serine				
+ING_01454	Serotonin	5202	50-67-9	42.9902529	176.24
+ING_01455	Sesamin	72307	607-80-7	56.5470561	354.38
+ING_01456	Sesamolin	101746	526-07-8	40.13469805	370.38
+ING_01457	Shinjulactone B	21148461	80648-28-8	98.40337637	362.41
+ING_01458	Shionone	12315507	10376-48-4?	38.88481168	426.8
+ING_01459	Silicon				
+ING_01460	Sinensetin	145659	2306-27-6	50.55684919	372.4
+ING_01461	Sinomenine	5459308	115-53-7	46.08822687	327.41
+ING_01462	Sodium				
+ING_01463	Solamargine	73611	14197-65-0|20311-51-7	10.90134289	577.89
+ING_01464	Solasonine	537159	19121-58-5	25.9411963	884.19
+ING_01465	Sophoranone	441767	23057-55-8	3.924795203	460.66
+ING_01466	Sophoricoside	135398102	152-95-4	10.4205346	432.41
+ING_01467	Sorbitol	5780	8036-93-9	1.190534267	182.2
+ING_01468	Soyasapogenol B	115012	595-15-3	16.72591941	458.8
+ING_01469	Soyasaponin I	122097	51330-27-9	2.055317878	943.26
+ING_01470	Spermidine	1102			
+ING_01471	Spermine	1103			
+ING_01472	Sphondin	108104	483-66-9	42.9902529	216.2
+ING_01473	Spinosin	155692	72063-39-9	6.307438142	608.6
+ING_01474	Stearic Acid	5281	1957/11/4|57-11-4	17.82542938	284.48
+ING_01475	Stearin	11146			
+ING_01476	Stephanine	160501	517-63-5	27.45364414	309.39
+ING_01477	Stepholidine	6917970	16562-13-3	33.10625074	327.41
+ING_01478	Stigmasterol	5280794	83-48-7	43.82985158	412.77
+ING_01479	Strictinin	73330	517-46-4	12.93034165	634.49
+ING_01480	Strychnine	5304	57-24-9		
+ING_01481	Succinic Acid	1110	110-15-6	29.62033732	118.09
+ING_01482	Sucrose	1115	25702-74-3|57-50-1	7.170822954	342.34
+ING_01483	Sumatrol	442824	82-10-0	70.92347396	410.45
+ING_01484	Susdlzpsrusarc-uhfffaoysa-				
+ING_01485	Swertiajaponin	44258368			
+ING_01486	Swertiamarin	442435	17388-39-5	21.90382697	374.38
+ING_01487	Sylvatesmin				
+ING_01488	Syringaldehyde	8655	134-96-3	67.0609961	182.19
+ING_01489	Syringic Acid	10742	530-57-4		198.175
+ING_01490	Syringin	5316860			
+ING_01491	T-Cadinol	160799	1474790	17.72433705	220.44
+ING_01492	Tamarixetin	5281699	603-61-2	32.85867145	316.28
+ING_01493	Tannic Acid				
+ING_01494	Tanshindiol B	5321620	97465-70-8	42.66581049	312.34
+ING_01495	Taraxasterol	610148	6426-43-3	8.188757308	468.84
+ING_01496	Taraxerol	5458935	22076-46-6	38.4025444	426.8
+ING_01497	Tartaric				
+ING_01498	Taurine	1123			
+ING_01499	Taurocholate	6675	81-24-3	10.25415788	515.79
+ING_01500	Taurocholic Acid				
+ING_01501	Taurodeoxycholic Acid				
+ING_01502	Taurohyodeoxycholic Acid				
+ING_01503	Taxifolin	439533	480-18-2	57.84156034	304.27
+ING_01504	Tectochrysin	5281954	520-28-5	9.573197087	268.28
+ING_01505	Tectoridin	5281810	611-40-5		462.409
+ING_01506	Tephrosin	114909	76-80-2	27.80353394	410.45
+ING_01507	Terpinen-4-Ol	11230			
+ING_01508	Testosterone	6013			
+ING_01509	Testosterone Enanthate				
+ING_01510	Testosterone Propionate				
+ING_01511	Testosterone, undecanoate				
+ING_01512	Tetracosanoic Acid	11197			
+ING_01513	Tetradecanoic Acid	11005	544-63-8		228.373
+ING_01514	Tetrahydroalstonine	72340	6474-90-4|6974-90-4	32.41977527	352.42
+ING_01515	Tetrahydrocortisone				
+ING_01516	Tetrandrine	73078	518-34-3	26.63974111	622.82
+ING_01517	Thebaine	5324289	115-37-7		
+ING_01518	Thiamine	6202	59-43-8	19.87009759	265.4
+ING_01519	Thionine				
+ING_01520	Thymidine	5789			
+ING_01521	Thymine	1135			
+ING_01522	Tilianin	5321954	4291-60-5	19.66165177	446.44
+ING_01523	Tilianine	5321954	4291-60-5	19.66165177	446.44
+ING_01524	Tiliroside	5320686	20316-62-5	1.938375893	594.56
+ING_01525	Tingenone	154731971	50802-21-6	12.03510823	420.64
+ING_01526	Tomatidine				
+ING_01527	Tormentic Acid	73193	13850-16-3	11.4040733	488.78
+ING_01528	Totarol	92783	511-15-9	15.7797457	286.5
+ING_01529	Trans-2-Decenal	5283345			
+ING_01530	Trans-2-Nonenal	5283335	18829-56-6	19.17741206	140.25
+ING_01531	Trichostachine	636537	54976-54-4	63.63264854	271.34
+ING_01532	Trifluridine				
+ING_01533	Trifolin	5282149	23627-87-4	3.097105504	448.41
+ING_01534	Trigonelline	5570	6138-40-5		137.137
+ING_01535	Trilinolein	5322095	537-40-6	34.91081599	879.55
+ING_01536	Trimethaphan 10-camphorsulfonate				
+ING_01537	Triptobenzene H	53363843			
+ING_01538	Triptolide	107985	38748-32-2	51.28850027	360.44
+ING_01539	Triptophenolide				
+ING_01540	Tryptophan	444881			
+ING_01541	Tuberostemonine	100781	6879/1/2	16.25473898	375.56
+ING_01542	Tubocurarine	6000	57-95-4	1.857145798	609.8
+ING_01543	Tumulosic Acid	12314446	508-24-7	15.9543825	486.81
+ING_01544	Tyrosine	6057			
+ING_01545	Tyrosol	10393	501-94-0	33.81193302	138.18
+ING_01546	Udp-Glucose				
+ING_01547	Uracil	1174	66-22-8	42.52555595	112.1
+ING_01548	Uralenol	5315126	139163-15-8	8.548481969	370.38
+ING_01549	Uralsaponin A	128229			
+ING_01550	Urapidil				
+ING_01551	Urea	1176			
+ING_01552	Uridine	6029	58-96-8|68184-15-6	10.48793531	244.23
+ING_01553	Ursocholanic Acid				
+ING_01554	Ursolate				
+ING_01555	Ursolic Acid	64945	77-52-1	16.77490232	456.78
+ING_01556	Valencene				
+ING_01557	Valine	6287			
+ING_01558	Vanillic Acid	846	121-34-6	35.47235319	168.149
+ING_01559	Vanilloloside	44577222		8.5770314	316.34
+ING_01560	Veraguensin	443026	19950-55-1	25.53053996	372.5
+ING_01561	Verapamil				
+ING_01562	Verbascoside	5281800			
+ING_01563	Verticinone	102063129	1357-77-3|18059-10-4	60.07032754	429.71
+ING_01564	Vestitol	92503	20879-05-4	74.65518912	272.32
+ING_01565	Vicenin-2	3084407	23666-13-9	3.415537044	594.57
+ING_01566	Visnagin	6716	82-57-5	44.24966631	230.23
+ING_01567	Vitamin B1	6042			
+ING_01568	Vitamin C	235	50-81-7	13.34350738	176.14
+ING_01569	Vitamin D3				
+ING_01570	Vitamin E	14985	1406-18-4		
+ING_01571	Vitexin	5280441	3681-93-4|521-33-5	3.050036243	432.41
+ING_01572	Wighteone	5281814	51225-30-0	42.79667217	338.38
+ING_01573	Withaferin A	265237			
+ING_01574	Wogonin	5281703	632-85-9	30.68456706	284.28
+ING_01575	Worenine ion				
+ING_01576	Xambioona	14769500		54.84916242	388.49
+ING_01577	Xanthine				
+ING_01578	Xanthohumol	639665	569-83-5	1.017583954	368.46
+ING_01579	Xanthomicrol	73207	16545-23-6	28.5805117	344.34
+ING_01580	Xanthotoxol	65090	2009-24-7	29.21393106	202.166
+ING_01581	Xenognosin B	5280551	1890-99-9	72.70763193	284.28
+ING_01582	Yohimbine	8969	146-48-5	46.41731338	354.49
+ING_01583	Yohimbine Hydrochloride				
+ING_01584	Yuanhuacin	6440205	60195-70-2	31.83244519	648.81
+ING_01585	Zaluzanin C	72646			
+ING_01586	Zeaxanthin	5280899	144-68-3	21.17385818	568.96
+ING_01587	Zerumbone	5470187	471-05-6	49.75881166	218.37
+ING_01588	Zn				
+ING_01589	ZnO	14806			
+ING_01590	[(1R)-1-(5,8-dihydroxy-1,4-dioxonaphthalen-2-yl)-4-methylpent-3-enyl] acetate				
+ING_01591	[(1R,19R,21S,22R,23R)-6,7,8,11,12,13,22,23-octahydroxy-3,16-dioxo-2,17,20-trioxatetracyclo[17.3.1.04,9.010,15]tricosa-4,6,8,10,12,14-hexaen-21-yl] 3,4,5-trihydroxybenzoate				
+ING_01592	[(1R,21S,22S)-6,7,8,11,12,13,22,23-octahydroxy-3,16-dioxo-2,17,20-trioxatetracyclo[17.3.1.04,9.010,15]tricosa-4,6,8,10,12,14-hexaen-21-yl] 3,4,5-trihydroxybenzoate				
+ING_01593	[(1R,2R,4S,7R,8S,11R,12R,13S,18R)-7-(furan-3-yl)-1,8,12,17,17-pentamethyl-5,15,20-trioxo-3,6,16-trioxapentacyclo[9.9.0.02,4.02,8.012,18]icosan-13-yl] acetate				
+ING_01594	[(1R,2R,6S,7S,8R,10S,11S,12R,14R,16S,17R,18R)-6,7-dihydroxy-8-(hydroxymethyl)-4,18-dimethyl-5-oxo-14-phenyl-16-prop-1-en-2-yl-9,13,15,19-tetraoxahexacyclo[12.4.1.01,11.02,6.08,10.012,16]nonadec-3-en-17-yl] benzoate				
+ING_01595	[(1R,2S,4R,5R,6S,7S,9R,10S,11S,12S,13S,14S,15R,22R,23S,25R)-12-benzoyloxy-10,11,22-trihydroxy-9-(hydroxymethyl)-13,15-dimethyl-4-prop-1-en-2-yl-8,24,26,27-tetraoxaheptacyclo[12.10.1.14,23.15,23.01,6.07,9.011,25]heptacosan-2-yl]methyl benzoate				
+ING_01596	[(1R,3R,4R,6S,9S)-4-hydroxy-6-methyl-8-oxo-1-[(2R,3S,4R,5R,6S)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-7-oxatricyclo[4.3.0.03,9]nonan-9-yl]methyl benzoate				
+ING_01597	[(1R,5S)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] (2S)-3-hydroxy-2-phenylpropanoate				
+ING_01598	[(1R,5S)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenylpropanoate				
+ING_01599	[(1S,2R,4R,5R,6S,8R,10S,11S,12R,14R,15S,16S,19S,21R)-4-acetyloxy-6-(furan-3-yl)-12,16,19-trihydroxy-5,11,15-trimethyl-3-oxo-9,17-dioxahexacyclo[13.3.3.01,14.02,11.05,10.08,10]henicosan-21-yl] acetate				
+ING_01600	[(1S,2R,4R,5R,8R,10S,11S,12R,14R,15R,19S,21R)-4-acetyloxy-6-(furan-3-yl)-12,16,19-trihydroxy-5,11,15-trimethyl-3-oxo-9,17-dioxahexacyclo[13.3.3.01,14.02,11.05,10.08,10]henicosan-21-yl] acetate				
+ING_01601	[(2R,3S,4R,5R)-5-(2-amino-6-oxo-3H-purin-9-yl)-3,4-dihydroxyoxolan-2-yl]methyl dihydrogen phosphate				
+ING_01602	[(2S,3R,4S,5S,6R)-6-[[(2R,3R,4R,5S,6R)-3,4-dihydroxy-6-(hydroxymethyl)-5-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxyoxan-2-yl]oxymethyl]-3,4,5-trihydroxyoxan-2-yl] (1R,3aS,5aR,5bR,7aR,8R,9S,11aR,11bR,13aR,13bS)-9-[(2S,3R,4S,5S)-4,5-dihydroxy-3-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxyoxan-2-yl]oxy-8-(hydroxymethyl)-5a,5b,8,11a-tetramethyl-1-prop-1-en-2-yl-1,2,3,4,5,6,7,7a,9,10,11,11b,12,13,13a,13b-hexadecahydrocyclopenta[a]chrysene-3a-carboxylate				
+ING_01603	[(2S,3R,4S,5S,6R)-6-[[(2R,3R,4R,5S,6R)-3,4-dihydroxy-6-(hydroxymethyl)-5-[(2S,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxyoxan-2-yl]oxymethyl]-3,4,5-trihydroxyoxan-2-yl] (1S,2R,4aS,6aR,6aR,6bR,8R,8aS,9R,10R,11R,12aR,14bS)-8,10,11-trihydroxy-9-(hydroxymethyl)-1,2,6a,6b,9,12a-hexamethyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a-carboxylate				
+ING_01604	[(3R)-2,2-dimethyl-8-oxo-3,4-dihydropyrano[3,2-g]chromen-3-yl] 3-methylbut-2-enoate				
+ING_01605	[(3aS,5R,5aS,6R,8S,8aS,9S,9aR)-9-acetyloxy-8-hydroxy-5,8a-dimethyl-1-methylidene-2-oxo-4,5,5a,6,7,8,9,9a-octahydro-3aH-azuleno[6,5-b]furan-6-yl] acetate				
+ING_01606	[(4S)-4-prop-1-en-2-ylcyclohexen-1-yl]methanol				
+ING_01607	[(6R)-6-[(2S,8S,9R,10R,13R,14S,16R,17R)-2,16-dihydroxy-4,4,9,13,14-pentamethyl-3,11-dioxo-2,7,8,10,12,15,16,17-octahydro-1H-cyclopenta[a]phenanthren-17-yl]-6-hydroxy-2-methyl-5-oxohept-3-en-2-yl] acetate				
+ING_01608	[(9E)-10-methyl-5-methylidene-6,14-dioxo-7,13-dioxatricyclo[10.2.1.04,8]pentadeca-1(15),9-dien-3-yl] 2-methylprop-2-enoate				
+ING_01609	[(E,6R)-6-[(2S,9R,10R,13R,14S,16R)-2,16-dihydroxy-4,4,9,13,14-pentamethyl-3,11-dioxo-2,7,8,10,12,15,16,17-octahydro-1H-cyclopenta[a]phenanthren-17-yl]-6-hydroxy-2-methyl-5-oxohept-3-en-2-yl] acetate				
+ING_01610	[4-hydroxy-6-methyl-8-oxo-1-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-7-oxatricyclo[4.3.0.03,9]nonan-9-yl]methyl benzoate				
+ING_01611	[9-[(Z)-but-2-enyl]-8,8-dimethyl-2-oxo-9,10-dihydropyrano[2,3-f]chromen-10-yl] acetate				
+ING_01612	[[(2S,3R,4S,5S)-5-(6-aminopurin-9-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] phosphono hydrogen phosphate				
+ING_01613	acetaldehyde	177	75-07-0	42.24642853	44.06
+ING_01614	acetamide				
+ING_01615	acetic acid	176	110-49-6|64-19-7	47.86521346	60.06
+ING_01616	adamantan-1-amine				
+ING_01617	alpha-D-Galactopyranose				
+ING_01618	alpha-D-Mannopyranose				
+ING_01619	alpha-Estradiol				
+ING_01620	alpha-Kainic acid				
+ING_01621	alpha-Pinene	6654	2439-95-8		136.236
+ING_01622	alpha-Terpineol	17100	98-55-5	34.00869756	152.31
+ING_01623	alpha-Tocopherol succinate				
+ING_01624	aluminum				
+ING_01625	aniline	6115	62-53-3		92.1283
+ING_01626	anthracene-9,10-dione				
+ING_01627	benzaldehyde	240	100-52-7		106.123
+ING_01628	benzamide				
+ING_01629	benzene	241	71-43-2		78.1134
+ING_01630	benzene-1,2,3-triol				
+ING_01631	benzene-1,2-diol				
+ING_01632	benzene-1,3,5-triol				
+ING_01633	benzene-1,4-diol				
+ING_01634	benzo[a]pyrene				
+ING_01635	benzoic acid	243	65-85-0		122.122
+ING_01636	benzyl benzoate	2345	120-51-4		212.247
+ING_01637	beta-Amyrine				
+ING_01638	beta-Bourbonene	62566	13833-27-7	16.97891757	204.39
+ING_01639	beta-D-Ribose				
+ING_01640	beta-L-arabinopyranose				
+ING_01641	beta-Maltose				
+ING_01642	beta-Punicalagin				
+ING_01643	bis(2-ethylhexyl) benzene-1,2-dicarboxylate				
+ING_01644	bismuth				
+ING_01645	bisphenol A				
+ING_01646	boron				
+ING_01647	brusatol	299645	14907-98-3	45.68672213	520.58
+ING_01648	butan-1-ol				
+ING_01649	butan-2-one				
+ING_01650	butane-1,4-diamine				
+ING_01651	butanedioate				
+ING_01652	butanedioic acid	1110			
+ING_01653	carboxymethyl(trimethyl)azanium				
+ING_01654	catechol	289	120-80-9|37349-32-9	29.86070108	110.12
+ING_01655	chikusetsusaponin IV	197091			
+ING_01656	chromen-2-one				
+ING_01657	chromium				
+ING_01658	cinnamaldehyde	637511	104-55-2	31.99042428	132.17
+ING_01659	copper				
+ING_01660	coumarin	323	91-64-5	29.16755329	146.15
+ING_01661	cyclohepta-2,4,6-trien-1-one				
+ING_01662	cyclohexa-2,5-diene-1,4-dione				
+ING_01663	cyclohexane-1,2,3,4,5,6-hexol				
+ING_01664	cyclohexanone				
+ING_01665	daidzein	5281708	486-66-8	19.44106266	254.25
+ING_01666	dibutyl benzene-1,2-dicarboxylate				
+ING_01667	dichlorocopper				
+ING_01668	diethyl 2-dimethoxyphosphinothioylsulfanylbutanedioate				
+ING_01669	dimethyl (E)-but-2-enedioate				
+ING_01670	dimethyl benzene-1,2-dicarboxylate				
+ING_01671	dimethylcarbamothioylsulfanyl N,N-dimethylcarbamodithioate				
+ING_01672	diphenylmethanone				
+ING_01673	dodecanoic acid	3893			
+ING_01674	ethane-1,2-diol				
+ING_01675	ethanol	702	64-17-5		46.0684
+ING_01676	ethyl (E)-3-(4-hydroxy-3-methoxyphenyl)prop-2-enoate				
+ING_01677	ethyl 1-methyl-4-phenylpiperidine-4-carboxylate				
+ING_01678	ethyl acetate	8857	141-78-6		88.1052
+ING_01679	ethyl hexadecanoate	12366			
+ING_01680	fluoranthene	9154	76774-50-0	24.70358597	202.26
+ING_01681	furo[2,3-h]chromen-2-one				
+ING_01682	furo[3,2-g]chromen-7-one				
+ING_01683	ginkgolide-B				
+ING_01684	guanidine	3520	113-00-8	23.99882617	59.09
+ING_01685	heptadecane	12398	629-78-7		240.471
+ING_01686	hexadecanoic acid	985			
+ING_01687	hexanal	6184	66-25-1	55.70702938	100.18
+ING_01688	indolo[2,1-b]quinazoline-6,12-dione	73549			
+ING_01689	iron	23925			
+ING_01690	iron(2+);sulfate;heptahydrate				
+ING_01691	iron;(2R,3R,4S,5S)-2,3,4,5,6-pentahydroxyhexanoic acid				
+ING_01692	magnesium;carbonate				
+ING_01693	magnesium;sulfate				
+ING_01694	manganese(2+)				
+ING_01695	methanol				
+ING_01696	methyl (4aR,7aS)-7-(hydroxymethyl)-1-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-1,4a,5,7a-tetrahydrocyclopenta[c]pyran-4-carboxylate				
+ING_01697	methyl (4aS,8aS)-3-hydroxy-1-methyl-8-[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-1,3,4,4a,8,8a-hexahydropyrano[3,4-c]pyran-5-carboxylate				
+ING_01698	methyl (Z)-2-[(3R,6'S,7'S,8'aS)-6'-ethyl-2-oxospiro[1H-indole-3,1'-3,5,6,7,8,8a-hexahydro-2H-indolizine]-7'-yl]-3-methoxyprop-2-enoate				
+ING_01699	methyl 1-methyl-3,6-dihydro-2H-pyridine-5-carboxylate				
+ING_01700	methyl 4-[(1S)-4,6-dimethoxy-3-oxo-1H-2-benzofuran-1-yl]-3,5-dimethoxybenzoate				
+ING_01701	methyl 4-[2-[2-(3,4-dihydroxyphenyl)ethoxy]-2-oxoethyl]-5-ethylidene-6-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-4H-pyran-3-carboxylate				
+ING_01702	methyl 4-hydroxy-3,5-dimethoxybenzoate				
+ING_01703	methyl hexadecanoate	8181			
+ING_01704	methylsulfanylmethane				
+ING_01705	molecular iodine				
+ING_01706	naphthalene	931	91-20-3	27.55433918	128.173
+ING_01707	naphthalene-1,4-dione				
+ING_01708	nonane	8141	111-84-2	29.22940669	128.29
+ING_01709	nonanedioic acid				
+ING_01710	nonanoic acid	8158	112-05-0	40.508858	158.239
+ING_01711	octadecanoic acid	5281			
+ING_01712	octan-1-ol				
+ING_01713	octanoate	119389	74-81-7		
+ING_01714	octanoic acid	379	124-07-2		144.212
+ING_01715	oxalic acid				
+ING_01716	phenanthrene	995	1985/1/8		178.233
+ING_01717	phenol	996			
+ING_01718	piperidine	8082			
+ING_01719	potassium				
+ING_01720	potassium;chloride				
+ING_01721	potassium;nitrate				
+ING_01722	prop-2-enal				
+ING_01723	propan-1-ol				
+ING_01724	propane-1,2,3-triol				
+ING_01725	propane-1,2-diol				
+ING_01726	propanedioic acid				
+ING_01727	propanoic acid				
+ING_01728	propyl 3,4,5-trihydroxybenzoate				
+ING_01729	prostaglandin A1(1-)				
+ING_01730	pyrene	31423	129-00-0	25.04667036	202.26
+ING_01731	pyridin-4-amine				
+ING_01732	pyridine	1049	110-86-1		79.1015
+ING_01733	pyridine-3-carboxamide				
+ING_01734	pyridine-3-carboxylic acid				
+ING_01735	pyridine-4-carbohydrazide				
+ING_01736	quinoline				
+ING_01737	silver				
+ING_01738	sodium;dodecyl sulfate				
+ING_01739	sodium;nitrite				
+ING_01740	styrene	7501	100-42-5	29.54540857	104.16
+ING_01741	sulfur dioxide	1119			
+ING_01742	terephthalic acid				
+ING_01743	tetracosanoic acid	11197			
+ING_01744	tetradecan-1-ol				
+ING_01745	tetradecane	12389	629-59-4|90622-46-1	15.94226412	198.44
+ING_01746	tetradecanoic acid	11005	544-63-8		228.373
+ING_01747	tetrasodium;(2-methyl-4-phosphonatooxynaphthalen-1-yl) phosphate				
+ING_01748	toluene	1140	108-88-3	42.5804258	92.15
+ING_01749	trans-Ferruginol				
+ING_01750	tricalcium;2-hydroxypropane-1,2,3-tricarboxylate				
+ING_01751	tricalcium;diphosphate				
+ING_01752	undecanal	8186	112-44-7	22.90445698	170.33
+ING_01753	urea	1176			
+ING_01754	zinc				
+ING_01755	ziyuglycoside II	71773126			

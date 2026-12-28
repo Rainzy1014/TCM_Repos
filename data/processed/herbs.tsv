@@ -1,0 +1,495 @@
+herb_cn	herb_pinyin	herb_en	symmap_id	properties_cn	properties_en	meridians_cn	meridians_en	class_cn	class_en
+丁香	dingxiang	CARYOPHYLLI FLOS	SMHB00107	辛,温	Pungent,Warm	脾,胃,肺,肾	Spleen,Stomach,Lung,Kidney	温里药	Warming Interior Drugs
+三七	sanqi	NOTOGINSENG RADIX ET RHIZOMA	SMHB00346	甘,微苦,温	Sweet,Slightly Bitter,Warm	肝,胃	Liver,Stomach	化瘀止血药	Stasis-Resolving Hemostatic Medicinal
+三棱	sanleng	SPARGANII RHIZOMA	SMHB00345	辛,苦,平	Pungent,Bitter,Calm	肝,脾	Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+丝瓜络	sigualuo	Luffa vegetable sponge	SMHB00556	甘,平	Sweet,Calm	肺,胃,肝	Lung,Stomach,Liver	祛风湿药	Wind-Dampnessdispelling Medicinal
+两头尖	liangtoujian	Radde anemone rhizome	SMHB00246	辛,热,有毒	Pungent,Hot,Toxic	脾	Spleen	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+丹参	danshen	SALVIAE MILTIORRHIZAE RADIX ET RHIZOMA	SMHB00093	苦,微寒	Bitter,Slightly Cold	心,肝	Heart,Liver	活血祛瘀药	Blood Activating Stasis Removing Drugs
+乌梅	wumei	MUME FRUCTUS	SMHB00414	酸,涩,平	Sour,Astringent,Calm	肝,脾,肺,大肠	Liver,Spleen,Lung,Large Intestine	收涩药	Astringent Medicinal
+乌梢蛇	wushaoshe	Zaocys	SMHB00533	甘,平	Sweet,Calm	肝	Liver	祛风湿药	Wind-Dampnessdispelling Medicinal
+乌药	wuyao	LINDERAE RADIX	SMHB00415	辛,温	Pungent,Warm	肺,脾,肾,膀胱	Lung,Spleen,Kidney,Bladder	理气药	Qi Regulating Drugs
+乌贼骨	wuzeigu	Cuttlefish bone, cuttlebone							
+乳香	ruxiang	OLIBANUM	SMHB00341	辛,苦,温	Pungent,Bitter,Warm	心,肝,脾	Heart,Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+五倍子	wubeizi	GALLA CHINENSIS	SMHB00420	酸,涩,寒	Sour,Astringent,Cold	肺,大肠,肾	Lung,Large Intestine,Kidney	收涩药	Astringent Medicinal
+五加皮	wujiapi	Slenderstyle acanthopanax root-bark equivalent plant:  acanthopanax sessiliflorus ,  acanthopanax senticosus	SMHB00530	辛,苦,温	Pungent,Bitter,Warm	肝,肾	Liver,Kidney	祛风湿药	Wind-Dampnessdispelling Medicinal
+五味子	wuweizi	SCHISANDRAE CHINENSIS FRUCTUS	SMHB00041	酸,甘,温	Sour,Sweet,Warm	肺,心,肾	Lung,Heart,Kidney	收涩药	Astringent Medicinal
+五灵脂	wulingzhi	Trogopterus dung							
+京大戟	jingdaji	EUPHORBIAE PEKINENSIS RADIX	SMHB00211	苦,寒,有毒	Bitter,Cold,Toxic	肺,脾,肾	Lung,Spleen,Kidney	通水药	Drastic Purgatives
+人参	renshen	GINSENG RADIX ET RHIZOMA	SMHB00336	甘,微苦,微温	Sweet,Slightly Bitter,Slightly Warm	脾,肺,心,肾	Spleen,Lung,Heart,Kidney	补气药	Qi Reinforcing Drugs
+仙茅	xianmao	CURCULIGINIS RHIZOMA	SMHB00429	辛,热,有毒	Pungent,Hot,Toxic	肾,肝,脾	Kidney,Liver,Spleen	补阳药	Yang Reinforcing Drugs
+仙鹤草	xianhecao	AGRIMONIAE HERBA	SMHB00428	苦,涩,平	Bitter,Astringent,Calm	心,肝	Heart,Liver	收敛止血药	Astringent Hemostatic Medicinal
+何首乌	heshouwu	POLYGONI MULTIFLORI RADIX	SMHB00589	苦,甘,涩,微温	Bitter,Sweet,Astringent,Slightly Warm	肝,心,肾	Liver,Heart,Kidney	补虚药	Tonifying And Replenishing Medicinal
+佩兰	peilan	EUPATORII HERBA	SMHB00309	辛,平	Pungent,Calm	脾,胃,肺	Spleen,Stomach,Lung	化湿药	Dampness Removing Drugs
+使君子	shijunzi	QUISQUALIS FRUCTUS	SMHB00375	甘,温	Sweet,Warm	脾,胃	Spleen,Stomach	驱虫药	Antiparasitic Drugs
+侧柏叶	cebaiye	PLATYCLADI CACUMEN	SMHB00057	苦,涩,寒	Bitter,Astringent,Cold	肺,肝,脾	Lung,Liver,Spleen	凉血止血药	Blood-Cooling Hemostatic Medicinal
+僵蚕	jiangcan	Bombyxbatryticatus	SMHB00696	咸,辛,平	Salty,Pungent,Calm	肝,肺,胃	Liver,Lung,Stomach	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+儿茶	ercha	CATECHU	SMHB00119	苦,涩,微寒	Bitter,Astringent,Slightly Cold	肺,心	Lung,Heart	活血祛瘀药	Blood Activating Stasis Removing Drugs
+党参	dangshen	CODONOPSIS RADIX	SMHB00096	甘,平	Sweet,Calm	脾,肺	Spleen,Lung	补气药	Qi Reinforcing Drugs
+全蝎	quanxie	Scorpio	SMHB00570	辛,平,有毒	Pungent,Calm,Toxic	肝	Liver	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+八角茴香	bajiaohuixiang	ANISI STELLATI FRUCTUS	SMHB00004	辛,温	Pungent,Warm	肝,肾,脾,胃	Liver,Kidney,Spleen,Stomach	温里药	Warming Interior Drugs
+六神曲	liushenqu	Medicated leaven							
+冬葵果	dongkuiguo	MALVAE FRUCTUS	SMHB00111	甘,涩,凉	Sweet,Astringent,Cool			拔毒化腐生肌药	External Medicinal (Draw Out Toxin, Resolve Putridity)
+冰片	bingpian	Borneol	SMHB00048	微寒,辛,苦	Minor cold,Pungent,Bitter	肺,脾,心	Lung,Spleen,Heart	开窍药	Resuscitative Stimulant; Resuscitative Medicinal
+冰糖	bingtang	Crystal sugar							
+决明子	juemingzi	CASSIAE SEMEN	SMHB00224	甘,苦,咸,微寒	Sweet,Bitter,Salty,Slightly Cold	肝,大肠	Liver,Large Intestine	清热泻火药	Fire Purging Drugs
+凌霄花	lingxiaohua	CAMPSIS FLOS	SMHB00249	甘,酸,寒	Sweet,Sour,Cold	肝,心包	Liver,Pericardium	活血祛瘀药	Blood Activating Stasis Removing Drugs
+刘寄奴	liujinu	Siphonostegia							
+制草乌	zhicaowu	Prepared kusnezoff monkshood root	SMHB00617	辛,苦,热,有毒	Pungent,Bitter,Hot,Toxic	心,肝,肾,脾	Heart,Liver,Kidney,Spleen	祛风湿药	Wind-Dampnessdispelling Medicinal
+制首乌	zhishouwu	Prepared fleeceflower root							
+前胡	qianhu	PEUCEDANI RADIX	SMHB00319	苦,辛,微寒	Bitter,Pungent,Slightly Cold	肺	Lung	化痰药	Phlegresolving Medicine
+北五味子	beiwuweizi	Schisandrae chinensis fructus							
+北刘寄奴	beiliujinu	SIPHONOSTEGIAE HERBA	SMHB00039	苦,寒	Bitter,Cold	脾,胃,肝,胆	Spleen,Stomach,Liver,Gallbladder	活血祛瘀药	Blood Activating Stasis Removing Drugs
+北沙参	beishashen	GLEHNIAE RADIX	SMHB00040	甘,微苦,微寒	Sweet,Slightly Bitter,Slightly Cold	肺,胃	Lung,Stomach	补阴药	Yin-Tonifying Medicinal
+千金子	qianjinzi	EUPHORBIAE SEMEN	SMHB00315	辛,温,有毒	Pungent,Warm,Toxic	肝,肾,大肠	Liver,Kidney,Large Intestine	通水药	Drastic Purgatives
+升麻	shengma	CIMICIFUGAE RHIZOMA	SMHB00366	辛,微甘,微寒	Pungent,Slightly Sweet,Slightly Cold	肺,脾,胃,大肠	Lung,Spleen,Stomach,Large Intestine	辛凉解表药	Pungent Cool Diaphoretics
+半夏	banxia	PINELLIAE RHIZOMA	SMHB00035	辛,温,有毒	Pungent,Warm,Toxic	脾,胃,肺	Spleen,Stomach,Lung	化痰药	Phlegresolving Medicine
+半夏曲	banxiaqu	Pinellia tuber leaven							
+南沙参	nanshashen	ADENOPHORAE RADIX	SMHB00297	甘,微寒	Sweet,Slightly Cold	肺,胃	Lung,Stomach	补阴药	Yin-Tonifying Medicinal
+卷柏	juanbai	SELAGINELLAE HERBA	SMHB00223	辛,平	Pungent,Calm	肝,心	Liver,Heart	化瘀止血药	Stasis-Resolving Hemostatic Medicinal
+厚朴	houpo	MAGNOLIAE OFFICINALIS CORTEX	SMHB00171	苦,辛,温	Bitter,Pungent,Warm	脾,胃,肺,大肠	Spleen,Stomach,Lung,Large Intestine	化湿药	Dampness Removing Drugs
+吴茱萸	wuzhuyu	EUODIAE FRUCTUS	SMHB00418	辛,苦,热,有小毒	Pungent,Bitter,Hot,Slightly Toxic	肝,脾,胃,肾	Liver,Spleen,Stomach,Kidney	温里药	Warming Interior Drugs
+商陆	shanglu	PHYTOLACCAE RADIX	SMHB00362	苦,寒,有毒	Bitter,Cold,Toxic	肺,脾,肾,大肠	Lung,Spleen,Kidney,Large Intestine	通水药	Drastic Purgatives
+土牛膝	tuniuxi	Common achyranthes equivalent plant:  achyranthes aspera var indica							
+土茯苓	tufuling	SMILACIS GLABRAE RHIZOMA	SMHB00405	甘,淡,平	Sweet,Tasteless,Calm	肝,胃	Liver,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+土鳖虫	tubiechong	Cockroach							
+地榆	diyu	SANGUISORBAE RADIX	SMHB00105	苦,酸,涩,微寒	Bitter,Sour,Astringent,Slightly Cold	肝,大肠	Liver,Large Intestine	凉血止血药	Blood-Cooling Hemostatic Medicinal
+地肤子	difuzi	KOCHIAE FRUCTUS	SMHB00102	辛,苦,寒	Pungent,Bitter,Cold	肾,膀胱	Kidney,Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+地骨皮	digupi	LYCII CORTEX	SMHB00103	甘,寒	Sweet,Cold	肺,肝,肾	Lung,Liver,Kidney	清虚热药	Asthenic Heat Dispelling Drugs
+地黄	dihuang	Rehmanniae Radix	SMHB00703	甘,寒	Sweet,Cold	心,肝,肾	Heart,Liver,Kidney	清热凉血药	Heat Clearing Blood Cooling Drugs
+地龙	dilong	Pheretima	SMHB00557	咸,寒	Salty,Cold	肝,脾,膀胱	Liver,Spleen,Bladder	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+墨旱莲	mohanlian	ECLIPTAE HERBA	SMHB00283	甘,酸,寒	Sweet,Sour,Cold	肾,肝	Kidney,Liver	补阴药	Yin-Tonifying Medicinal
+夏枯草	xiakucao	PRUNELLAE SPICA	SMHB00426	辛,苦,寒	Pungent,Bitter,Cold	肝,胆	Liver,Gallbladder	清热泻火药	Fire Purging Drugs
+夜明砂	yemingsha	Bat dung							
+大枣	dazao	JUJUBAE FRUCTUS	SMHB00090	甘,温	Sweet,Warm	脾,胃,心	Spleen,Stomach,Heart	补气药	Qi Reinforcing Drugs
+大腹皮	dafupi	ARECAE PERICARPIUM	SMHB00084	辛,微温	Pungent,Slightly Warm	脾,胃,大肠,小肠	Spleen,Stomach,Large Intestine,Small Intestine	理气药	Qi Regulating Drugs
+大蒜	dasuan	ALLII SATIVI BULBUS	SMHB00088	辛,温	Pungent,Warm	脾,胃,肺	Spleen,Stomach,Lung	解毒杀虫燥湿止痒药	Medicinal For Detoxification、Parasiticide、Drying Dampness And Relieving Itching
+大蓟	daji	CIRSII JAPONICI HERBA	SMHB00086	甘,苦,凉	Sweet,Bitter,Cool	心,肝	Heart,Liver	凉血止血药	Blood-Cooling Hemostatic Medicinal
+大血藤	daxueteng	SARGENTODOXAE CAULIS	SMHB00089	苦,平	Bitter,Calm	大肠,肝	Large Intestine,Liver	清热解毒药	Antipyretic Detoxicate Drugs
+大豆黄卷	dadouhuangjuan	Glycine Semen Germinatum	SMHB00509	甘,平	Sweet,Calm	脾,胃,肺	Spleen,Stomach,Lung	辛凉解表药	Pungent Cool Diaphoretics
+大青叶	daqingye	ISATIDIS FOLIUM	SMHB00087	苦,寒	Bitter,Cold	心,胃	Heart,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+大青盐	daqingyan	HALITUM	SMHB00510	咸,寒	Salty,Cold	心,肾,膀胱	Heart,Kidney,Bladder	清热凉血药	Heat Clearing Blood Cooling Drugs
+大黄	daihuang	RHEI RADIX ET RHIZOMA	SMHB00085	苦,寒	Bitter,Cold	脾,胃,大肠,肝,心包	Spleen,Stomach,Large Intestine,Liver,Pericardium	攻下药	Offensive Purgative Medicinal
+天仙藤	tianxianteng	Common fibraurea	SMHB00396					祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+天冬	tiandong	ASPARAGI RADIX	SMHB00391	甘,苦,寒	Sweet,Bitter,Cold	肺,肾	Lung,Kidney	补阴药	Yin-Tonifying Medicinal
+天南星	tiannanxing	ARISAEMATIS RHIZOMA	SMHB00394	苦,辛,温,有毒	Bitter,Pungent,Warm,Toxic	肺,肝,脾	Lung,Liver,Spleen	化痰药	Phlegresolving Medicine
+天竺黄	tianzhuhuang	Chinese schinzostachyum tabasheer	SMHB00398	甘,寒	Sweet,Cold	心,肝	Heart,Liver	化痰药	Phlegresolving Medicine
+天花粉	tianhuafen	TRICHOSANTHIS RADIX	SMHB00392	甘,微苦,微寒	Sweet,Slightly Bitter,Slightly Cold	肺,胃	Lung,Stomach	清热泻火药	Fire Purging Drugs
+天葵子	tiankuizi	SEMIAQUILEGIAE RADIX	SMHB00393	甘,苦,寒	Sweet,Bitter,Cold	肝,胃	Liver,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+天门冬	tianmendong	Cochinchinese asparagus							
+天雄	tianxiong	Radix aconiti carmichaeli							
+天麻	tianma	Gastrodiae Rhizoma	SMHB00527	甘,平	Sweet,Calm	肝	Liver	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+女贞子	nvzhenzi	LIGUSTRI LUCIDI FRUCTUS	SMHB00306	甘,苦,凉	Sweet,Bitter,Cool	肝,肾	Liver,Kidney	补阴药	Yin-Tonifying Medicinal
+姜皮	jiangpi	Ginger peel							
+姜黄	jianghuang	CURCUMAE LONGAE RHIZOMA	SMHB00198	辛,苦,温	Pungent,Bitter,Warm	脾,肝	Spleen,Liver	活血祛瘀药	Blood Activating Stasis Removing Drugs
+威灵仙	weilingxian	CLEMATIDIS RADIX ET RHIZOMA	SMHB00411	辛,咸,温	Pungent,Salty,Warm	膀胱	Bladder	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+安息香	anxixiang	BENZOINUM	SMHB00003	辛,苦,平	Pungent,Bitter,Calm	心,脾	Heart,Spleen	开窍药	Resuscitative Stimulant; Resuscitative Medicinal
+密蒙花	mimenghua	BUDDLEJAE FLOS	SMHB00281	甘,微寒	Sweet,Slightly Cold	肝	Liver	清热泻火药	Fire Purging Drugs
+寒水石	hanshuishi	Mirabilitum crystallina							
+射干	yegan	BELAMCANDAE RHIZOMA	SMHB00364	苦,寒	Bitter,Cold	肺	Lung	清热解毒药	Antipyretic Detoxicate Drugs
+小茴香	xiaohuixiang	FOENICULI FRUCTUS	SMHB00437	辛,温	Pungent,Warm	肝,肾,脾,胃	Liver,Kidney,Spleen,Stomach	温里药	Warming Interior Drugs
+小蓟	xiaoji	CIRSII HERBA	SMHB00438	甘,苦,凉	Sweet,Bitter,Cool	心,肝	Heart,Liver	凉血止血药	Blood-Cooling Hemostatic Medicinal
+小麦	xiaomai	Wheat							
+山慈菇	shancigu	CREMASTRAE PSEUDOBULBUS PLEIONES PSEUDOBULBUS	SMHB00356	甘,微辛,凉	Sweet,Slightly Pungent,Cool	肝,脾	Liver,Spleen	清热解毒药	Antipyretic Detoxicate Drugs
+山楂	shanzha	CRATAEGI FRUCTUS	SMHB00515	酸,甘,微温	Sour,Sweet,Slightly Warm	脾,胃,肝	Spleen,Stomach,Liver	消食药	Digestants
+山茱萸	shanzhuyu	CORNI FRUCTUS	SMHB00361	酸,涩,微温	Sour,Astringent,Slightly Warm	肝,肾	Liver,Kidney	收涩药	Astringent Medicinal
+山药	shanyao	DIOSCOREAE RHIZOMA	SMHB00359	甘,平	Sweet,Calm	脾,肺,肾	Spleen,Lung,Kidney	补气药	Qi Reinforcing Drugs
+山豆根	shandougen	SOPHORAE TONKINENSIS RADIX ET RHIZOMA	SMHB00357	苦,寒,有毒	Bitter,Cold,Toxic	肺,胃	Lung,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+川乌	chuanwu	Aconiti Tuber	SMHB00076	辛,苦,热,有大毒	Pungent,Bitter,Hot,Extremely Poisonous	心,肝,肾,脾	Heart,Liver,Kidney,Spleen	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+川木通	chuanmutong	CLEMATIDIS ARMANDII CAULIS	SMHB00073	苦,寒	Bitter,Cold	心,小肠,膀胱	Heart,Small Intestine,Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+川楝子	chuanlianzi	TOOSENDAN FRUCTUS	SMHB00072	苦,寒,有小毒	Bitter,Cold,Slightly Toxic	肝,小肠,膀胱	Liver,Small Intestine,Bladder	理气药	Qi Regulating Drugs
+川牛膝	chuanniuxi	CYATHULAE RADIX	SMHB00074	甘,微苦,平	Sweet,Slightly Bitter,Calm	肝,肾	Liver,Kidney	活血祛瘀药	Blood Activating Stasis Removing Drugs
+川续断	chuanxuduan	Himalayan teasel equivalent plant:  dipsacus japonicus							
+川芎	chuanqiong	CHUANXIONG RHIZOMA	SMHB00077	辛,温	Pungent,Warm	肝,胆,心包	Liver,Gallbladder,Pericardium	活血祛瘀药	Blood Activating Stasis Removing Drugs
+川贝母	chuanbeimu	FRITILLARIAE CIRRHOSAE BULBUS	SMHB00070	苦,甘,微寒	Bitter,Sweet,Slightly Cold	肺,心	Lung,Heart	化痰药	Phlegresolving Medicine
+巴戟	baji	Root of morinda officinalis							
+巴戟天	bajitian	MORINDAE OFFICINALIS RADIX	SMHB00007	甘,辛,微温	Sweet,Pungent,Slightly Warm	肾,肝	Kidney,Liver	补阳药	Yang Reinforcing Drugs
+巴豆	badou	CROTONIS FRUCTUS	SMHB00006	辛,热,有大毒	Pungent,Hot,Extremely Poisonous	胃,大肠	Stomach,Large Intestine	攻下药	Offensive Purgative Medicinal
+常山	changshan	DICHROAE RADIX	SMHB00060	苦,辛,寒,有毒	Bitter,Pungent,Cold,Toxic	肺,肝,心	Lung,Liver,Heart	涌吐药	Emetic Medicinal
+干姜	ganjiang	ZINGIBERIS RHIZOMA	SMHB00136	辛,热	Pungent,Hot	脾,胃,肾,心,肺	Spleen,Stomach,Kidney,Heart,Lung	温里药	Warming Interior Drugs
+干漆	ganqi	Dried lacquer	SMHB00505	辛,温,有毒	Pungent,Warm,Toxic	肝,脾	Liver,Spleen	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+广木香	guangmuxiang	Root of saussurea							
+广藿香	guanghuoxiang	POGOSTEMONIS HERBA	SMHB00151	辛,微温	Pungent,Slightly Warm	脾,胃,肺	Spleen,Stomach,Lung	化湿药	Dampness Removing Drugs
+延胡索	yanhusuo	Yanhusuo	SMHB00451	温,辛,苦	Warm,Pungent,Bitter	脾,肝,心	Spleen,Liver,Heart	理气药	Qi Regulating Drugs
+建曲	jianqu	None							
+当归	danggui	ANGELICAE SINENSIS RADIX	SMHB00095	甘,辛,温	Sweet,Pungent,Warm	肝,心,脾	Liver,Heart,Spleen	补血药	Blood-Tonifying Medicinal
+忍冬藤	rendongteng	Lonicerae Folium et Caulis	SMHB00598	甘,寒	Sweet,Cold	肺,胃	Lung,Stomach	清热药	Heat-Clearing Medicinal
+怀牛膝	huainiuxi	Root of twotooth achyranthes							
+扁豆	biandou	Niger bean*							
+扁豆花	biandouhua	Flower of hyacinth dolichos	SMHB00046	甘,平	Sweet,Calm			化湿药	Dampness Removing Drugs
+旋覆花	xuanfuhua	INULAE FLOS	SMHB00446	苦,辛,咸,微温	Bitter,Pungent,Salty,Slightly Warm	肺,脾,胃,大肠	Lung,Spleen,Stomach,Large Intestine	化痰药	Phlegresolving Medicine
+昆布	kunbu	LAMINARIAE THALLUS ECKLONIAE THALLUS	SMHB00232	咸,寒	Salty,Cold	肝,胃,肾	Liver,Stomach,Kidney	化痰药	Phlegresolving Medicine
+木瓜	mugua	CHAENOMELIS FRUCTUS	SMHB00288	酸,温	Sour,Warm	肝,脾	Liver,Spleen	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+木贼	muzei	EQUISETI HIEMALIS HERBA	SMHB00293	甘,苦,平	Sweet,Bitter,Calm	肺,肝	Lung,Liver	辛凉解表药	Pungent Cool Diaphoretics
+木通	mutong	AKEBIAE CAULIS	SMHB00291	苦,寒	Bitter,Cold	心,小肠,膀胱	Heart,Small Intestine,Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+木香	muxiang	AUCKLANDIAE RADIX	SMHB00292	辛,苦,温	Pungent,Bitter,Warm	脾,胃,大肠,三焦,胆	Spleen,Stomach,Large Intestine,Triple Energizers,Gallbladder	理气药	Qi Regulating Drugs
+木鳖子	mubiezi	Momordicae Semen	SMHB00287	苦,微甘,凉,有毒	Bitter,Slightly Sweet,Cool,Toxic	肝,脾,胃	Liver,Spleen,Stomach	拔毒化腐生肌药	External Medicinal (Draw Out Toxin, Resolve Putridity)
+朱砂	zhusha	CINNABARIS	SMHB00564	甘,微寒,有毒	Sweet,Slightly Cold,Toxic	心	Heart	安神药	Tranguilizing Medicinal
+杏仁	xingren	Apricot seed equivalent plant:  prunus armeniaca  var  ansu							
+杜仲	duzhong	EUCOMMIAE CORTEX	SMHB00114	甘,温	Sweet,Warm	肝,肾	Liver,Kidney	补阳药	Yang Reinforcing Drugs
+杞子	qizi	True lacquer seed							
+杭芍	hangshao	White peony root							
+松节	songjie	Knotty pine wood, pine nodular branch							
+松萝	songluo	Long usnea filament equivalent plant: usnea diffracta							
+松香	songxiang	Colophony							
+板蓝根	banlangen	ISATIDIS RADIX	SMHB00033	苦,寒	Bitter,Cold	心,胃	Heart,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+枇杷叶	pipaye	ERIOBOTRYAE FOLIUM	SMHB00310	苦,微寒	Bitter,Slightly Cold	肺,胃	Lung,Stomach	止咳平喘药	Antitussive Antiasthmetics
+枣仁	zaoren	Seed of spine date							
+枣皮	zaopi	Asiatic cornelian cherry fruit							
+枫香脂	fengxiangzhi	Beautiful sweetgum resin	SMHB00603	辛,微苦,平	Pungent,Slightly Bitter,Calm	肺,脾	Lung,Spleen	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+枳壳	zhike	AURANTII FRUCTUS	SMHB00485	苦,辛,酸,微寒	Bitter,Pungent,Sour,Slightly Cold	脾,胃	Spleen,Stomach	理气药	Qi Regulating Drugs
+枳实	zhishi	AURANTII FRUCTUS IMMATURUS	SMHB00486	苦,辛,酸,微寒	Bitter,Pungent,Sour,Slightly Cold	脾,胃	Spleen,Stomach	理气药	Qi Regulating Drugs
+枸杞	gouqi	Fructus lycii							
+枸杞子	gouqizi	LYCII FRUCTUS	SMHB00143	甘,平	Sweet,Calm	肝,肾	Liver,Kidney	补阴药	Yin-Tonifying Medicinal
+柏子仁	baiziren	PLATYCLADI SEMEN	SMHB00030	甘,平	Sweet,Calm	心,肾,大肠	Heart,Kidney,Large Intestine	安神药	Tranguilizing Medicinal
+柴胡	chaihu	BUPLEURI RADIX	SMHB00058	辛,苦,微寒	Pungent,Bitter,Slightly Cold	肝,胆,肺	Liver,Gallbladder,Lung	辛凉解表药	Pungent Cool Diaphoretics
+柿蒂	shidi	KAKI CALYX	SMHB00376	苦,涩,平	Bitter,Astringent,Calm	胃	Stomach	理气药	Qi Regulating Drugs
+栀子	zhizi	GARDENIAE FRUCTUS	SMHB00483	苦,寒	Bitter,Cold	心,肺,三焦	Heart,Lung,Triple Energizers	清热泻火药	Fire Purging Drugs
+核桃仁	hetaoren	JUGLANDIS SEMEN	SMHB00162	甘,温	Sweet,Warm	肾,肺,大肠	Kidney,Lung,Large Intestine	补阳药	Yang Reinforcing Drugs
+桂枝	guizhi	CINNAMOMI RAMULUS	SMHB00155	辛,甘,温	Pungent,Sweet,Warm	心,肺,膀胱	Heart,Lung,Bladder	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+桃仁	taoren	PERSICAE SEMEN	SMHB00390	苦,甘,平	Bitter,Sweet,Calm	心,肝,大肠	Heart,Liver,Large Intestine	活血祛瘀药	Blood Activating Stasis Removing Drugs
+桑叶	sangye	MORI FOLltfM	SMHB00351	甘,苦,寒	Sweet,Bitter,Cold	肺,肝	Lung,Liver	辛凉解表药	Pungent Cool Diaphoretics
+桑寄生	sangjisheng	TAXILLI HERBA	SMHB00349	苦,甘,平	Bitter,Sweet,Calm	肝,肾	Liver,Kidney	祛风湿筋骨药	Wind-Damp-Dispelling And Sinew-Bone-Strengthening Medicinal
+桑枝	sangzhi	MORI RAMULUS	SMHB00352	微苦,平	Slightly Bitter,Calm	肝	Liver	祛风湿清热药	Wind-Dampnessdispelling And Heatclearing Medicinal
+桑白皮	sangbaipi	MORI CORTEX	SMHB00348	甘,寒	Sweet,Cold	肺	Lung	止咳平喘药	Antitussive Antiasthmetics
+桑螵蛸	sangpiaoshao	Mantidis Ootheca	SMHB00644	甘,咸,平	Sweet,Salty,Calm	肝,肾	Liver,Kidney	收涩药	Astringent Medicinal
+桔梗	jiegeng	PLATYCODONIS RADIX	SMHB00216	苦,辛,平	Bitter,Pungent,Calm	肺	Lung	化痰药	Phlegresolving Medicine
+梨皮	lipi	Pericarp of bretschneider pear							
+棕榈	zonglv	Fortune windmillpalm petiole	SMHB00662	苦,涩,平	Bitter,Astringent,Calm	肺,肝,大肠	Lung,Liver,Large Intestine	止血药	Hemostatic Medicinal
+椒目	jiaomu	Seed of bunge pricklyash							
+椿皮	chunpi	AILANTHI CORTEX	SMHB00081	苦,涩,寒	Bitter,Astringent,Cold	大肠,胃,肝	Large Intestine,Stomach,Liver	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+楮实	chushi	Papermulberry fruit							
+榧子	feizi	TORREYAE SEMEN	SMHB00687	甘,平	Sweet,Calm	肺,胃,大肠	Lung,Stomach,Large Intestine	驱虫药	Antiparasitic Drugs
+槐花	huaihua	SOPHORAE FLOS	SMHB00182	苦,微寒	Bitter,Slightly Cold	肝,大肠	Liver,Large Intestine	凉血止血药	Blood-Cooling Hemostatic Medicinal
+槐角	huaijiao	SOPHORAE FRUCTUS	SMHB00183	苦,寒	Bitter,Cold	肝,大肠	Liver,Large Intestine	凉血止血药	Blood-Cooling Hemostatic Medicinal
+槟榔	binglang	ARECAE SEMEN	SMHB00047	苦,辛,温	Bitter,Pungent,Warm	胃,大肠	Stomach,Large Intestine	驱虫药	Antiparasitic Drugs
+樟脑	zhangnao	Camphorum							
+橘核	juhe	Tangerine seed	SMHB00219	苦,平	Bitter,Calm	肝,肾	Liver,Kidney	理气药	Qi Regulating Drugs
+橘皮	jupi	Tangerine pericarp							
+橘红	juhong	CITRI EXOCARPIUM RUBRUM	SMHB00220	辛,苦,温	Pungent,Bitter,Warm	肺,脾	Lung,Spleen	理气药	Qi Regulating Drugs
+檀香	tanxiang	SANTALI ALBI LIGNUM	SMHB00389	辛,温	Pungent,Warm	脾,胃,心,肺	Spleen,Stomach,Heart,Lung	理气药	Qi Regulating Drugs
+款冬花	kuandonghua	FARFARAE FLOS	SMHB00231	辛,微苦,温	Pungent,Slightly Bitter,Warm	肺	Lung	止咳平喘药	Antitussive Antiasthmetics
+水牛角	shuiniujiao	Bubali Cornu	SMHB00535	苦,寒	Bitter,Cold	心,肝	Heart,Liver	清热药	Heat-Clearing Medicinal
+水蛭	shuizhi	Hirudo	SMHB00536	辛,热,有大毒	Pungent,Hot,Extremely Poisonous	胃,大肠	Stomach,Large Intestine	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+汉防己	hanfangji	Yellowmouth dutchmanspipe							
+沉香	chenxiang	AQUILARIAE LIGNUM RESINATUM	SMHB00063	辛,苦,微温	Pungent,Bitter,Slightly Warm	脾,胃,肾	Spleen,Stomach,Kidney	理气药	Qi Regulating Drugs
+沙参	shashen	Glehnia root							
+沙苑子	shayuanzi	ASTRAGALI COMPLANATI SEMEN	SMHB00354	甘,温	Sweet,Warm	肝,肾	Liver,Kidney	补阳药	Yang Reinforcing Drugs
+没药	moyao	MYRRHA	SMHB00277	辛,苦,平	Pungent,Bitter,Calm	心,肝,脾	Heart,Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+泽兰	zelan	Shiny bugleweed	SMHB00478	苦,辛,微温	Bitter,Pungent,Slightly Warm	肝,脾	Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+泽泻	zexie	ALISMATIS RHIZOMA	SMHB00480	甘,淡,寒	Sweet,Tasteless,Cold	肾,膀胱	Kidney,Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+浙贝母	zhebeimu	Thunberg fritillary	SMHB00481	苦,寒	Bitter,Cold	肺,心	Lung,Heart	化痰药	Phlegresolving Medicine
+浮小麦	fuxiaomai	Light wheat							
+浮萍	fuping	SPIRODELAE HERBA	SMHB00130	辛,寒	Pungent,Cold	肺	Lung	辛凉解表药	Pungent Cool Diaphoretics
+海松子	haisongzi	Korean pine seed							
+海桐皮	haitongpi	Oriental variegated coralbean bark	SMHB00158	苦,辛,平	Bitter,Pungent,Calm	肝,脾	Liver,Spleen	祛风湿清热药	Wind-Dampnessdispelling And Heatclearing Medicinal
+海藻	haizao	SARGASSUM	SMHB00159	苦,咸,寒	Bitter,Salty,Cold	肝,胃,肾	Liver,Stomach,Kidney	化痰药	Phlegresolving Medicine
+海螵蛸	haipiaoshao	Sepiae Endoconcha	SMHB00642	咸,涩,温	Salty,Astringent,Warm	脾,肾	Spleen,Kidney	收涩药	Astringent Medicinal
+海金沙	haijinsha	LYGODII SPORA	SMHB00157	甘,咸,寒	Sweet,Salty,Cold	膀胱,小肠	Bladder,Small Intestine	利水渗湿药	Diuretic Dampness Excreting Drugs
+海马	haima	Hippocampus	SMHB00640	甘,咸,温	Sweet,Salty,Warm	肝,肾	Liver,Kidney	补虚药	Tonifying And Replenishing Medicinal
+淡竹叶	danzhuye	Common lophatherum	SMHB00660	甘,淡,寒	Sweet,Tasteless,Cold	心,胃,小肠	Heart,Stomach,Small Intestine	清热药	Heat-Clearing Medicinal
+淡豆豉	dandouchi	SOJAE SEMEN PRAEPARATUM	SMHB00094	苦,辛,凉	Bitter,Pungent,Cool	肺,胃	Lung,Stomach	辛凉解表药	Pungent Cool Diaphoretics
+淫羊藿	yinyanghuo	EPIMEDII FOLIUM	SMHB00462	辛,甘,温	Pungent,Sweet,Warm	肝,肾	Liver,Kidney	补阳药	Yang Reinforcing Drugs
+滑石	huashi	TALCUM	SMHB00675					利水渗湿药	Diuretic Dampness Excreting Drugs
+漏芦	loulu	RHAPONTICI RADIX	SMHB00254	苦,寒	Bitter,Cold	胃	Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+火麻仁	huomaren	CANNABIS FRUCTUS	SMHB00190	甘,平	Sweet,Calm	脾,胃,大肠	Spleen,Stomach,Large Intestine	润下药	Laxatives
+灯心草	dengxincao	Common rush	SMHB00099	甘,淡,微寒	Sweet,Tasteless,Slightly Cold	心,肺,小肠	Heart,Lung,Small Intestine	利水渗湿药	Diuretic Dampness Excreting Drugs
+炉甘石	luganshi	CALAMINA	SMHB00612	甘,平	Sweet,Calm	肝,脾	Liver,Spleen	拔毒化腐生肌药	External Medicinal (Draw Out Toxin, Resolve Putridity)
+炒枳壳	chaozhike	Prepared fruit of seville orange							
+炙甘草	zhigancao	Prepared liauorice root	SMHB00537	甘,平	Sweet,Calm	心,肺,脾,胃	Heart,Lung,Spleen,Stomach	补虚药	Tonifying And Replenishing Medicinal
+炙草	zhicao	Prepared root of ural licorice							
+炙黄芪	zhihuangqi	Prepared manyinflorescenced sweetvetch root	SMHB00646	甘,温	Sweet,Warm	肺,脾	Lung,Spleen	补虚药	Tonifying And Replenishing Medicinal
+炮姜	paojiang	Prepared ginger	SMHB00504	辛,热	Pungent,Hot	脾,胃,肾	Spleen,Stomach,Kidney	止血药	Hemostatic Medicinal
+煅龙齿	duanlongchi	Prepared dens draconis fossilia dragon's teeth							
+熟地黄	shudihuang	REHMANNIAE RADIX PRAEPARATA	SMHB00377	甘,微温	Sweet,Slightly Warm	肝,肾	Liver,Kidney	补血药	Blood-Tonifying Medicinal
+片姜黄	pianjianghuang	Wenyujin concise rhizome	SMHB00532	辛,苦,温	Pungent,Bitter,Warm	脾,肝	Spleen,Liver	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+牙皂	yazao	Chinese honeylocust abnormal fruit							
+牛膝	niuxi	ACHYRANTHIS BIDENTATAE RADIX	SMHB00304	苦,甘,酸,平	Bitter,Sweet,Sour,Calm	肝,肾	Liver,Kidney	活血祛瘀药	Blood Activating Stasis Removing Drugs
+牛蒡子	niubangzi	Great burdock fruit	SMHB00301	辛,苦,寒	Pungent,Bitter,Cold	肺,胃	Lung,Stomach	辛凉解表药	Pungent Cool Diaphoretics
+牛蒡根	niubanggen	Great burdock root							
+牛黄	niuhuang	Bovisc Alculus	SMHB00303	甘,凉	Sweet,Cool	心,肝	Heart,Liver	开窍药	Resuscitative Stimulant; Resuscitative Medicinal
+牡丹皮	mudanpi	MOUTAN CORTEX	SMHB00284	苦,辛,微寒	Bitter,Pungent,Slightly Cold	心,肝,肾	Heart,Liver,Kidney	清热凉血药	Heat Clearing Blood Cooling Drugs
+牡荆子	mujingzi	Shrubalthea fruit	SMHB00286	苦,辛,温	Bitter,Pungent,Warm	肺,大肠	Lung,Large Intestine	止咳平喘药	Antitussive Antiasthmetics
+牡蛎	muli	Oyster	SMHB00587	咸,微寒	Salty,Slightly Cold	心,肝,肾	Heart,Liver,Kidney	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+牵牛子	qianniuzi	PHARBITIDIS SEMEN	SMHB00318	苦,寒,有毒	Bitter,Cold,Toxic	肺,肾,大肠	Lung,Kidney,Large Intestine	通水药	Drastic Purgatives
+犀角	xijiao	Rhinoceros horn							
+狗脊	gouji	CIBOTII RHIZOMA	SMHB00611	苦,甘,温	Bitter,Sweet,Warm	肝,肾	Liver,Kidney	祛风湿药	Wind-Dampnessdispelling Medicinal
+独活	duhuo	ANGELICAE PUBESCENTIS RADIX	SMHB00113	辛,苦,微温	Pungent,Bitter,Slightly Warm	肾,膀胱	Kidney,Bladder	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+狼毒	langdu	UPHORBIAE EBRACTEOLATAE RADIX	SMHB00637	辛,平,有毒	Pungent,Calm,Toxic	肝,脾	Liver,Spleen	通水药	Drastic Purgatives
+猪牙皂	zhuyazao	GLEDITSIAE FRUCTUS ABNORMALIS	SMHB00489	辛,咸,温,有小毒	Pungent,Salty,Warm,Slightly Toxic	肺,大肠	Lung,Large Intestine	化痰药	Phlegresolving Medicine
+猪胆汁	zhudanzhi	Pig bile							
+猪胆粉	zhudanfen	Suis Fellis Pulvis	SMHB00654	苦,寒	Bitter,Cold	肝,胆,肺,大肠	Liver,Gallbladder,Lung,Large Intestine	清热解毒药	Antipyretic Detoxicate Drugs
+猪脊髓	zhujisui	Pig's spinal cord							
+猪苓	zhuling	Polyporus	SMHB00488	甘,淡,平	Sweet,Tasteless,Calm	肾,膀胱	Kidney,Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+玄参	xuancan	SCROPHULARIAE RADIX	SMHB00445	甘,苦,咸,微寒	Sweet,Bitter,Salty,Slightly Cold	肺,胃,肾	Lung,Stomach,Kidney	清热凉血药	Heat Clearing Blood Cooling Drugs
+玄明粉	xuanmingfen	NATRII SULFAS EXSICCATUS	SMHB00551	咸,苦,寒	Salty,Bitter,Cold	胃,大肠	Stomach,Large Intestine	攻下药,泻下药	Offensive Purgative Medicinal
+玉竹	yuzhu	POLYGONATI ODORATI RHIZOMA	SMHB00468	甘,微寒	Sweet,Slightly Cold	肺,胃	Lung,Stomach	补阴药	Yin-Tonifying Medicinal
+王不留行	wangbuliuxing	VACCARIAE SEMEN	SMHB00410	苦,平	Bitter,Calm	肝,胃	Liver,Stomach	活血祛瘀药	Blood Activating Stasis Removing Drugs
+玫瑰花	meiguihua	ROSAE RUGOSAE FLOS	SMHB00278	甘,微苦,温	Sweet,Slightly Bitter,Warm	肝,脾	Liver,Spleen	理气药	Qi Regulating Drugs
+珍珠	zhenzhu	Margarita	SMHB00613	甘,咸,寒	Sweet,Salty,Cold	心,肝	Heart,Liver	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+琥珀	hupo	Amber, succinus							
+瓜蒌	gualou	TRICHOSANTHIS FRUCTUS	SMHB00147	甘,微苦,寒	Sweet,Slightly Bitter,Cold	肺,胃,大肠	Lung,Stomach,Large Intestine	化痰药	Phlegresolving Medicine
+瓜蒌子	gualouzi	Trichosanthis Semen	SMHB00547	甘,寒	Sweet,Cold	肺,胃,大肠	Lung,Stomach,Large Intestine	化痰药	Phlegresolving Medicine
+瓦楞子	walengzi	Arcae Concha	SMHB00408	咸,平	Salty,Calm	肺,胃,肝	Lung,Stomach,Liver	化痰药	Phlegresolving Medicine
+甘松	gansong	Nardostachyos Radix et Rhizoma	SMHB00134	辛,甘,温	Pungent,Sweet,Warm	脾,胃	Spleen,Stomach	理气药	Qi Regulating Drugs
+甘草	gancao	GLYCYRRHIZAE RADIX ET RHIZOMA	SMHB00133	甘,平	Sweet,Calm	心,肺,脾,胃	Heart,Lung,Spleen,Stomach	补气药	Qi Reinforcing Drugs
+甘遂	gansui	KANSUI RADIX	SMHB00135	苦,寒,有毒	Bitter,Cold,Toxic	肺,肾,大肠	Lung,Kidney,Large Intestine	通水药	Drastic Purgatives
+甜瓜蒂	tianguadi	Muskmelon stem							
+生地黄	shengdihuang	Fresh rehmannia root							
+生姜	shengjiang	ZINGIBERIS RHIZOMA RECENS	SMHB00367	辛,微温	Pungent,Slightly Warm	肺,脾,胃	Lung,Spleen,Stomach	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+生姜汁	shengjiangzhi	None							
+白僵蚕	baijiangcan	Silkworm larva							
+白前	baiqian	CYNANCHI STAUNTONII RHIZOMA ET RADIX	SMHB00019	辛,苦,微温	Pungent,Bitter,Slightly Warm	肺	Lung	化痰药	Phlegresolving Medicine
+白及	baiji	BLETILLAE RHIZOMA	SMHB00014	苦,甘,涩,微寒	Bitter,Sweet,Astringent,Slightly Cold	肺,肝,胃	Lung,Liver,Stomach	收敛止血药	Astringent Hemostatic Medicinal
+白头翁	baitouweng	PULSATILLAE RADIX	SMHB00023	苦,寒	Bitter,Cold	胃,大肠	Stomach,Large Intestine	清热解毒药	Antipyretic Detoxicate Drugs
+白扁豆	baibiandou	White hyacinth bean	SMHB00009	甘,微温	Sweet,Slightly Warm	脾,胃	Spleen,Stomach	补气药	Qi Reinforcing Drugs
+白术	baizhu	Atractylodis Rhizoma Alba	SMHB00022	苦,甘,温	Bitter,Sweet,Warm	脾,胃	Spleen,Stomach	补气药	Qi Reinforcing Drugs
+白果	baiguo	GINKGO SEMEN	SMHB00011	甘,苦,涩,平,有毒	Sweet,Bitter,Astringent,Calm,Toxic	肺,肾	Lung,Kidney	止咳平喘药	Antitussive Antiasthmetics
+白矾	baifan	ALUMEN	SMHB00545	酸,涩,寒	Sour,Astringent,Cold	肺,脾,肝,大肠	Lung,Spleen,Liver,Large Intestine	攻毒杀虫止痒药	Toxin-Attacking And Worm-Expelling And Itch-Relieving Medicinal
+白胶香	baijiaoxiang	Beautiful sweetgum resin							
+白芍	baishao	PAEONIAE RADIX ALBA	SMHB00021	苦,酸,微寒	Bitter,Sour,Slightly Cold	肝,脾	Liver,Spleen	补血药	Blood-Tonifying Medicinal
+白芥子	baijiezi	White mustard seed							
+白芷	baizhi	ANGELICAE DAHURICAE RADIX	SMHB00027	辛,温	Pungent,Warm	胃,大肠,肺	Stomach,Large Intestine,Lung	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+白茅根	baimaogen	IMPERATAE RHIZOMA	SMHB00018	甘,寒	Sweet,Cold	肺,胃,膀胱	Lung,Stomach,Bladder	凉血止血药	Blood-Cooling Hemostatic Medicinal
+白蒺藜	baijili	Tribulus fruit							
+白蔹	bailian	AMPELOPSIS RADIX	SMHB00015	苦,微寒	Bitter,Slightly Cold	心,胃	Heart,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+白薇	baiwei	CYNANCHI ATRATI RADIX ET RHIZOMA	SMHB00024	苦,咸,寒	Bitter,Salty,Cold	胃,肝,肾	Stomach,Liver,Kidney	清虚热药	Asthenic Heat Dispelling Drugs
+白豆蔻	baidoukou	Round cardamom							
+白附子	baifuzi	TYPHONII RHIZOMA	SMHB00010	辛,温,有毒	Pungent,Warm,Toxic	胃,肝	Stomach,Liver	化痰药	Phlegresolving Medicine
+白鲜皮	baixianpi	DICTAMNI CORTEX	SMHB00025	苦,寒	Bitter,Cold	脾,胃,膀胱	Spleen,Stomach,Bladder	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+百合	baihe	LILII BULBUS	SMHB00029	甘,寒	Sweet,Cold	心,肺	Heart,Lung	补阴药	Yin-Tonifying Medicinal
+百部	baibu	STEMONAE RADIX	SMHB00028	甘,苦,微温	Sweet,Bitter,Slightly Warm	肺	Lung	止咳平喘药	Antitussive Antiasthmetics
+皂角刺	zaojiaoci	GLEDITSIAE SPINA	SMHB00477	辛,温	Pungent,Warm	肝,胃	Liver,Stomach	化痰药	Phlegresolving Medicine
+益智	yizhi	ALPINIAE OXYPHYLLAE FRUCTUS	SMHB00457	辛,温	Pungent,Warm	脾,肾	Spleen,Kidney	补阳药	Yang Reinforcing Drugs
+益智仁	yizhiren	Sharpleaf galangal							
+益母草	yimucao	LEONURI HERBA	SMHB00456	苦,辛,微寒	Bitter,Pungent,Slightly Cold	肝,心包,膀胱	Liver,Pericardium,Bladder	活血祛瘀药	Blood Activating Stasis Removing Drugs
+瞿麦	qumai	DIANTHI HERBA	SMHB00334	苦,寒	Bitter,Cold	心,小肠	Heart,Small Intestine	利水渗湿药	Diuretic Dampness Excreting Drugs
+知母	zhimu	ANEMARRHENAE RHIZOMA	SMHB00482	苦,甘,寒	Bitter,Sweet,Cold	肺,胃,肾	Lung,Stomach,Kidney	清热泻火药	Fire Purging Drugs
+石决明	shijueming	Haliotidis Concha	SMHB00540	咸,寒	Salty,Cold	肝	Liver	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+石南	shinan	Chinese photinia							
+石斛	shihu	Dendrobii Caulis	SMHB00541	甘,微寒	Sweet,Slightly Cold	胃,肾	Stomach,Kidney	补虚药	Tonifying And Replenishing Medicinal
+石莲子	shilianzi	Lotus seed							
+石菖蒲	shichangpu	ACORI TATARINOWII RHIZOMA	SMHB00370	辛,苦,温	Pungent,Bitter,Warm	心,胃	Heart,Stomach	开窍药	Resuscitative Stimulant; Resuscitative Medicinal
+石韦	shiwei	PYRROSIAE FOLIUM	SMHB00374	甘,苦,微寒	Sweet,Bitter,Slightly Cold	肺,膀胱	Lung,Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+砂仁	sharen	AMOMI FRUCTUS	SMHB00355	辛,温	Pungent,Warm	脾,胃,肾	Spleen,Stomach,Kidney	化湿药	Dampness Removing Drugs
+破故纸	poguzhi	Fruit of malaytea scurfpea							
+硇砂	naosha	Sal ammoniaci							
+硝石	xiaoshi	Saltpeter							
+磁石	cishi	Magnetite	SMHB00690	咸,寒	Salty,Cold	肝,心,肾	Liver,Heart,Kidney	安神药	Tranguilizing Medicinal
+秦皮	qinpi	FRAXINI CORTEX	SMHB00325	苦,涩,寒	Bitter,Astringent,Cold	肝,胆,大肠	Liver,Gallbladder,Large Intestine	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+秦艽	qinjiao	GENTIANAE MACROPHYLLAE RADIX	SMHB00324	辛,苦,平	Pungent,Bitter,Calm	胃,肝,胆	Stomach,Liver,Gallbladder	祛风湿清热药	Wind-Dampnessdispelling And Heatclearing Medicinal
+积雪草	jixuecao	CENTELLAE HERBA	SMHB00195	苦,辛,寒	Bitter,Pungent,Cold	肝,脾,肾	Liver,Spleen,Kidney	清热解毒药	Antipyretic Detoxicate Drugs
+穿山甲	chuanshanjia	Pangolin							
+竹沥	zhuli	Bamboo juice	SMHB00491	甘,苦,寒	Sweet,Bitter,Cold	心,肝,肺	Heart,Liver,Lung	清热解毒药	Antipyretic Detoxicate Drugs
+粉萆薢	fenbixie	Hypoglaucous collett yam rhizome	SMHB00124		Bitter,Calm	肾,胃	Kidney,Stomach	利水渗湿药	Diuretic Dampness Excreting Drugs
+粳米	jingmi	Rice							
+紫河车	ziheche	Human placenta							
+紫石英	zishiying	Fluorite	SMHB00665	甘,温	Sweet,Warm	肾,心,肺	Kidney,Heart,Lung	补虚药	Tonifying And Replenishing Medicinal
+紫花地丁	zihuadiding	VIOLAE HERBA	SMHB00494	寒,辛,苦	Cold,Pungent,Bitter	肝,心	Liver,Heart	清热解毒药	Antipyretic Detoxicate Drugs
+紫苏	zisu	Common perilla equivalent plant: perilla frutescens var acuta,  perilla frutescens var  crispa							
+紫苏叶	zisuye	Perillae Folium	SMHB00496	辛,温	Pungent,Warm	肺,脾	Lung,Spleen	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+紫苏子	zisuzi	PERILLAE FRUCTUS	SMHB00497	辛,温	Pungent,Warm	肺	Lung	止咳平喘药	Antitussive Antiasthmetics
+紫苏梗	zisugeng	Common perilla stem equivalent plant: perilla frutescens var  crispa	SMHB00666	辛,温	Pungent,Warm	肺,脾	Lung,Spleen	解表药	Exterior-Releasing Medicinal
+紫草	zicao	ARNEBIAE RADIX	SMHB00493	甘,咸,寒	Sweet,Salty,Cold	心,肝	Heart,Liver	清热凉血药	Heat Clearing Blood Cooling Drugs
+紫菀	ziwan	ASTERIS RADIX ET RHIZOMA	SMHB00498	辛,苦,温	Pungent,Bitter,Warm	肺	Lung	止咳平喘药	Antitussive Antiasthmetics
+红花	honghua	CARTHAMI FLOS	SMHB00168	辛,温	Pungent,Warm	心,肝	Heart,Liver	活血祛瘀药	Blood Activating Stasis Removing Drugs
+红豆蔻	hongdoukou	Galanga galangal fruit	SMHB00577	辛,温	Pungent,Warm	脾,肺	Spleen,Lung	温里药	Warming Interior Drugs
+细辛	xixin	ASARI RADIX ET RHIZOMA	SMHB00425	辛,温	Pungent,Warm	心,肺,肾	Heart,Lung,Kidney	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+络石藤	luoshiteng	TRACHELOSPERMI CAULIS ET FOLIUM	SMHB00261	苦,微寒	Bitter,Slightly Cold	心,肝,肾	Heart,Liver,Kidney	祛风湿清热药	Wind-Dampnessdispelling And Heatclearing Medicinal
+续断	xuduan	DIPSACI RADIX	SMHB00443	苦,辛,微温	Bitter,Pungent,Slightly Warm	肝,肾	Liver,Kidney	补阳药	Yang Reinforcing Drugs
+绵萆薢	mianbixie	DIOSCOREAE SPONGIOSAE RHIZOMA	SMHB00282	苦,平	Bitter,Calm	肾,胃	Kidney,Stomach	利水渗湿药	Diuretic Dampness Excreting Drugs
+绵马贯众	mianmaguanzhong	Male fern rhizome	SMHB00150	苦,微寒,有小毒	Bitter,Slightly Cold,Slightly Toxic	肝,胃	Liver,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+绿豆	lvdou	Common sainfoin	SMHB00262	甘,寒	Sweet,Cold	心,肝,胃	Heart,Liver,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+绿豆皮	lvdoupi	Cortex vignae radiatae							
+缩砂仁	susharen	Villous amomum fruit							
+罂粟壳	yingsuke	PAPAVERIS PERICARPIUM	SMHB00463	酸,涩,平,有毒	Sour,Astringent,Calm,Toxic	肺,大肠,肾	Lung,Large Intestine,Kidney	收涩药	Astringent Medicinal
+羊肉	yangrou	Mutton							
+羌活	qianghuo	NOTOPTERYGII RHIZOMA ET RADIX	SMHB00322	辛,苦,温	Pungent,Bitter,Warm	膀胱,肾	Bladder,Kidney	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+羚羊角	lingyangjiao	Saigae Tataricae Cornu	SMHB00659	咸,寒	Salty,Cold	肝,心	Liver,Heart	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+肉桂	rougui	CINNAMOMI CORTEX	SMHB00340	辛,甘,大热	Pungent,Sweet,Big Hot	肾,脾,心,肝	Kidney,Spleen,Heart,Liver	温里药	Warming Interior Drugs
+肉苁蓉	roucongrong	CISTANCHES HERBA	SMHB00338	甘,咸,温	Sweet,Salty,Warm	肾,大肠	Kidney,Large Intestine	补阳药	Yang Reinforcing Drugs
+肉豆蔻	roudoukou	MYRISTICAE SEMEN	SMHB00339	辛,温	Pungent,Warm	脾,胃,大肠	Spleen,Stomach,Large Intestine	收涩药	Astringent Medicinal
+胆星	danxing	Bile arisaema							
+胡桃仁	hutaoren	English walnut seed							
+胡椒	hujiao	PIPERIS FRUCTUS	SMHB00173	辛,热	Pungent,Hot	胃,大肠	Stomach,Large Intestine	温里药	Warming Interior Drugs
+胡黄连	huhuanglian	PICRORHIZAE RHIZOMA	SMHB00172	苦,寒	Bitter,Cold	肝,胃,大肠	Liver,Stomach,Large Intestine	清虚热药	Asthenic Heat Dispelling Drugs
+自然铜	zirantong	PYRITUM	SMHB00567	辛,平	Pungent,Calm	肝	Liver	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+艾叶	aiye	ARTEMISIAE ARGYI FOLIUM	SMHB00002	辛,苦,温,有小毒	Pungent,Bitter,Warm,Slightly Toxic	肝,脾,肾	Liver,Spleen,Kidney	温经止血药	Channel-Warming Hemostatic
+芒硝	mangxiao	NATRII SULFAS	SMHB00558	咸,苦,寒	Salty,Bitter,Cold	胃,大肠	Stomach,Large Intestine	攻下药,泻下药	Offensive Purgative Medicinal
+芜荑	wuyi	Fruit of ulmus macrocarpa							
+芡实	qianshi	Seed of gordon euryale	SMHB00320	甘,涩,平	Sweet,Astringent,Calm	脾,肾	Spleen,Kidney	收涩药	Astringent Medicinal
+芥子	jiezi	SINAPIS SEMEN	SMHB00201	辛,温	Pungent,Warm	肺	Lung	化痰药	Phlegresolving Medicine
+芦根	lugen	PHRAGMITIS RHIZOMA	SMHB00255	甘,寒	Sweet,Cold	肺,胃	Lung,Stomach	清热泻火药	Fire Purging Drugs
+芦荟	luhui	Aloe	SMHB00256	苦,寒	Bitter,Cold	肝,胃,大肠	Liver,Stomach,Large Intestine	攻下药	Offensive Purgative Medicinal
+芫花	yuanhua	GENKWA FLOS	SMHB00472	苦,辛,温,有毒	Bitter,Pungent,Warm,Toxic	肺,脾,肾	Lung,Spleen,Kidney	通水药	Drastic Purgatives
+花椒	huajiao	ZANTHOXYLI PERICARPIUM	SMHB00178	辛,温	Pungent,Warm	脾,胃,肾	Spleen,Stomach,Kidney	温里药	Warming Interior Drugs
+花粉	huafen	Root of pedateleaf snakegourd							
+苍术	cangzhu	ATRACTYLODIS RHIZOMA	SMHB00052	辛,苦,温	Pungent,Bitter,Warm	脾,胃,肝	Spleen,Stomach,Liver	化湿药	Dampness Removing Drugs
+苍耳	canger	Siberian cocklebur							
+苍耳子	cangerzi	XANTHII FRUCTUS	SMHB00051	辛,苦,温,有毒	Pungent,Bitter,Warm,Toxic	肺	Lung	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+苎麻根	zhumagen	Boehmeriae Radix	SMHB00492	甘,寒	Sweet,Cold	肝,心,膀胱	Liver,Heart,Bladder	凉血止血药	Blood-Cooling Hemostatic Medicinal
+苏叶	suye	Perilla leaf							
+苏合香	suhexiang	STYRAX	SMHB00385	辛,温	Pungent,Warm	心,脾	Heart,Spleen	开窍药	Resuscitative Stimulant; Resuscitative Medicinal
+苏子	suzi	Purple perilla fruit, perilla seed							
+苏木	sumu	SAPPAN LIGNUM	SMHB00584	甘,咸,平	Sweet,Salty,Calm	心,肝,脾	Heart,Liver,Spleen	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+苏梗	sugeng	Stem of common perilla							
+苦丁茶	kudingcha	Plumleaf cratoxylum	SMHB00227	甘,苦,寒	Sweet,Bitter,Cold	肝,肺,胃	Liver,Lung,Stomach	清热泻火药	Fire Purging Drugs
+苦参	kushen	SOPHORAE FLAVESCENTIS RADIX	SMHB00225	苦,寒	Bitter,Cold	心,肝,胃,大肠,膀胱	Heart,Liver,Stomach,Large Intestine,Bladder	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+苦杏仁	kuxingren	ARMENIACAE SEMEN AMARUM	SMHB00230	苦,微温,有小毒	Bitter,Slightly Warm,Slightly Toxic	肺,大肠	Lung,Large Intestine	止咳平喘药	Antitussive Antiasthmetics
+苦楝皮	kulianpi	MELIAE CORTEX	SMHB00228	苦,寒,有毒	Bitter,Cold,Toxic	肝,脾,胃	Liver,Spleen,Stomach	驱虫药	Antiparasitic Drugs
+茜草	xicao	RUBIAE RADIX ET RHIZOMA	SMHB00321	苦,寒	Bitter,Cold	肝	Liver	化瘀止血药	Stasis-Resolving Hemostatic Medicinal
+茯神	fushen	Indian bread with pine							
+茯神木	fushenmu	Radix pini in poria							
+茯苓	fuling	Poria	SMHB00129	甘,淡,平	Sweet,Tasteless,Calm	心,肺,脾,肾	Heart,Lung,Spleen,Kidney	利水渗湿药	Diuretic Dampness Excreting Drugs
+茯苓皮	fulingpi	Poriae Cutis	SMHB00619	甘,淡,平	Sweet,Tasteless,Calm	肺,脾,肾	Lung,Spleen,Kidney	利水渗湿药	Diuretic Dampness Excreting Drugs
+茴香	huixiang	Fennel fruit							
+茵陈	yinchen	ARTEMISIAE SCOPARIAE HERBA	SMHB00459	苦,辛,微寒	Bitter,Pungent,Slightly Cold	脾,胃,肝,胆	Spleen,Stomach,Liver,Gallbladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+茶叶	chaye	Common tea							
+茺蔚子	chongweizi	LEONURI FRUCTUS	SMHB00067	辛,苦,微寒	Pungent,Bitter,Slightly Cold	心包,肝	Pericardium,Liver	活血祛瘀药	Blood Activating Stasis Removing Drugs
+荆芥	jingjie	SCHIZONEPETAE HERBA	SMHB00212	辛,微温	Pungent,Slightly Warm	肺,肝	Lung,Liver	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+荆芥穗	jingjiesui	SCHIZONEPETAE SPICA	SMHB00213	辛,微温	Pungent,Slightly Warm	肺,肝	Lung,Liver	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+草乌	caowu	Kusnezoff monkshood root	SMHB00055	辛,苦,热,有大毒	Pungent,Bitter,Hot,Extremely Poisonous	心,肝,肾,脾	Heart,Liver,Kidney,Spleen	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+草乌头	caowutou	Radix aconiti							
+草果	caoguo	TSAOKO FRUCTUS	SMHB00054	辛,温	Pungent,Warm	脾,胃	Spleen,Stomach	化湿药	Dampness Removing Drugs
+草豆蔻	caodoukou	Katsumada galangal	SMHB00618	辛,温	Pungent,Warm	脾,胃	Spleen,Stomach	化湿药	Dampness Removing Drugs
+荔枝核	lizhihe	LITCHI SEMEN	SMHB00239	甘,微苦,温	Sweet,Slightly Bitter,Warm	肝,肾	Liver,Kidney	理气药	Qi Regulating Drugs
+荜澄茄	bichengjia	LITSEAE FRUCTUS	SMHB00043	辛,温	Pungent,Warm	脾,胃,肾,膀胱	Spleen,Stomach,Kidney,Bladder	温里药	Warming Interior Drugs
+荜茇	biba	PIPERIS LONGI FRUCTUS	SMHB00042	辛,热	Pungent,Hot	胃,大肠	Stomach,Large Intestine	温里药	Warming Interior Drugs
+荷叶	heye	NELUMBINIS FOLIUM	SMHB00161	苦,平	Bitter,Calm	肝,脾,胃	Liver,Spleen,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+荷叶蒂	heyedi	Hindu lotus leaf-base							
+荷梗	hegeng	Hindu lotus petiole							
+莪术	eshu	CURCUMAE RHIZOMA	SMHB00117	辛,苦,温	Pungent,Bitter,Warm	肝,脾	Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+莱菔子	laifuzi	RAPHANI SEMEN	SMHB00234	辛,甘,平	Pungent,Sweet,Calm	肺,脾,胃	Lung,Spleen,Stomach	消食药	Digestants
+莲子	lianzi	NELUMBINIS SEMEN	SMHB00633	甘,涩,平	Sweet,Astringent,Calm	脾,肾,心	Spleen,Kidney,Heart	收涩药	Astringent Medicinal
+莲子心	lianzixin	NELUMBINIS PLUMULA	SMHB00244	苦,寒	Bitter,Cold	心,肾	Heart,Kidney	收涩药	Astringent Medicinal
+莲须	lianxu	NELUMBINIS STAMEN	SMHB00243	甘,涩,平	Sweet,Astringent,Calm	心,肾	Heart,Kidney	收涩药	Astringent Medicinal
+菊花	juhua	CHRYSANTHEMI FLOS	SMHB00217	甘,苦,微寒	Sweet,Bitter,Slightly Cold	肺,肝	Lung,Liver	辛凉解表药	Pungent Cool Diaphoretics
+菖蒲	changpu	Rhizome of grassleaf sweetflag.							
+菟丝子	tusizi	CUSCUTAE SEMEN	SMHB00407	辛,甘,平	Pungent,Sweet,Calm	肝,肾,脾	Liver,Kidney,Spleen	补阳药	Yang Reinforcing Drugs
+萆薢	bixie	Hypoglaucous collett yam equivalent plant: dioscorea gracillima , dioscorea tokoro							
+萹蓄	bianxu	POLYGONI AVICULARIS HERBA	SMHB00045	微寒,苦	Minor cold,Bitter	膀胱	Bladder	利水渗湿药	Diuretic Dampness Excreting Drugs
+葛根	gegen	PUERARIAE LOBATAE RADIX	SMHB00499	甘,辛,凉	Sweet,Pungent,Cool	脾,胃,肺	Spleen,Stomach,Lung	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+葛花	gehua	Flower bud of lobed kudzuvine	SMHB00139	甘,凉	Sweet,Cool	脾,胃	Spleen,Stomach	辛凉解表药	Pungent Cool Diaphoretics
+葫芦巴	huluba	Common fenugreek							
+葱白	congbai	Fistular onion	SMHB00082	辛,温	Pungent,Warm	肺,胃	Lung,Stomach	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+葶苈子	tinglizi	DESCURAINIAE SEMEN LEPIDII SEMEN	SMHB00402	辛,苦,大寒	Pungent,Bitter,Big Chill	肺,膀胱	Lung,Bladder	止咳平喘药	Antitussive Antiasthmetics
+蒲公英	pugongying	Taraxaci Herba	SMHB00679	苦,甘,寒	Bitter,Sweet,Cold	肝,胃	Liver,Stomach	清热药	Heat-Clearing Medicinal
+蒲黄	puhuang	Typhae Pollen	SMHB00312	甘,平	Sweet,Calm	肝,心包	Liver,Pericardium	化瘀止血药	Stasis-Resolving Hemostatic Medicinal
+蒺藜	jili	TRIBULI FRUCTUS	SMHB00197	辛,苦,微温,有小毒	Pungent,Bitter,Slightly Warm,Slightly Toxic	肝	Liver	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+蓖麻子	bimazi	Ricini Semen	SMHB00044	甘,辛,平,有毒	Sweet,Pungent,Calm,Toxic	大肠,肺	Large Intestine,Lung	拔毒化腐生肌药	External Medicinal (Draw Out Toxin, Resolve Putridity)
+蔓荆子	manjingzi	VITICIS FRUCTUS	SMHB00274	微寒,辛,苦	Minor cold,Pungent,Bitter	膀胱,胃,肝	Bladder,Stomach,Liver	辛凉解表药	Pungent Cool Diaphoretics
+蕲蛇	qishe	Agkistrodon	SMHB00693	甘,咸,温,有毒	Sweet,Salty,Warm,Toxic	肝	Liver	祛风湿药	Wind-Dampnessdispelling Medicinal
+薄荷	bohe	MENTHAE HAPLOCALYCIS HERBA	SMHB00037	辛,凉	Pungent,Cool	肺,肝	Lung,Liver	辛凉解表药	Pungent Cool Diaphoretics
+薄荷脑	bohenao	Menthol							
+薏苡仁	yiyiren	COICIS SEMEN	SMHB00458	甘,淡,凉	Sweet,Tasteless,Cool	脾,胃,肺	Spleen,Stomach,Lung	利水渗湿药	Diuretic Dampness Excreting Drugs
+薤白	xiebai	ALLII MACROSTEMONIS BULBUS	SMHB00440	辛,苦,温	Pungent,Bitter,Warm	心,肺,胃,大肠	Heart,Lung,Stomach,Large Intestine	理气药	Qi Regulating Drugs
+藁本	gaoben	LIGUSTICI RHIZOMA ET RADIX	SMHB00138	辛,温	Pungent,Warm	膀胱	Bladder	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+藕汁	ouzhi	Lotus rhizome							
+藕节	oujie	Node of lotus rhizome	SMHB00307	甘,涩,平	Sweet,Astringent,Calm	肝,肺,胃	Liver,Lung,Stomach	收敛止血药	Astringent Hemostatic Medicinal
+藤黄	tenghuang	Gamboge tree resin							
+藿香	huoxiang	Agastachis Herba							
+虎骨	hugu	Tiger's bone							
+虫白蜡	chongbaila	Cera Chinensis	SMHB00563	甘,淡,温	Sweet,Tasteless,Warm	肝	Liver		
+蛇床子	shechuangzi	CNIDII FRUCTUS	SMHB00363	辛,苦,温,有小毒	Pungent,Bitter,Warm,Slightly Toxic	肾	Kidney	解毒杀虫燥湿止痒药	Medicinal For Detoxification、Parasiticide、Drying Dampness And Relieving Itching
+蛇蜕	shetui	Snake slough	SMHB00653	咸,甘,平	Salty,Sweet,Calm	肝	Liver	祛风湿药	Wind-Dampnessdispelling Medicinal
+蛤壳	hake	Meretricis Concha Cyclinae Concha	SMHB00669	苦,咸,寒	Bitter,Salty,Cold	肺,肾,胃	Lung,Kidney,Stomach	化痰药	Phlegresolving Medicine
+蜀椒	shujiao	Pricklyash peel							
+蜂房	fengfang	Vespaenidus	SMHB00681	甘,平	Sweet,Calm	胃	Stomach	攻毒杀虫止痒药	Toxin-Attacking And Worm-Expelling And Itch-Relieving Medicinal
+蜂蜜	fengmi	Mel	SMHB00684	甘,平	Sweet,Calm	肺,脾,大肠	Lung,Spleen,Large Intestine	补气药	Qi Reinforcing Drugs
+蜂蜡	fengla	Ceraflava	SMHB00683	甘,微温	Sweet,Slightly Warm	脾	Spleen	解毒杀虫燥湿止痒药	Medicinal For Detoxification、Parasiticide、Drying Dampness And Relieving Itching
+蝉蜕	chantui	Cicadaeperiostracum	SMHB00059	甘,寒	Sweet,Cold	肺,肝	Lung,Liver	辛凉解表药	Pungent Cool Diaphoretics
+血余炭	xueyutan	Crinis Carbonisatus	SMHB00568	苦,平	Bitter,Calm	肝,胃	Liver,Stomach	止血药	Hemostatic Medicinal
+血竭	xuejie	Draconis Sanguis	SMHB00569	甘,咸,平	Sweet,Salty,Calm	心,肝	Heart,Liver	活血化瘀药	Blood-Activating And Stasis-Resolving Medicinal
+补骨脂	buguzhi	Psoraleae Semen	SMHB00595	辛,苦,温	Pungent,Bitter,Warm	肾,脾	Kidney,Spleen	补虚药	Tonifying And Replenishing Medicinal
+西洋参	xiyangshen	PANACIS QUINQUEFOLII RADIX	SMHB00423	甘,微苦,凉	Sweet,Slightly Bitter,Cool	心,肺,肾	Heart,Lung,Kidney	补气药	Qi Reinforcing Drugs
+西红花	xihonghua	CROCI STIGMA	SMHB00422	甘,平	Sweet,Calm	心,肝	Heart,Liver	活血祛瘀药	Blood Activating Stasis Removing Drugs
+覆盆子	fupenzi	RUBI FRUCTUS	SMHB00132	甘,酸,温	Sweet,Sour,Warm	肝,肾,膀胱	Liver,Kidney,Bladder	收涩药	Astringent Medicinal
+诃子	hezi	CHEBULAE FRUCTUS	SMHB00160	苦,酸,涩,平	Bitter,Sour,Astringent,Calm	肺,大肠	Lung,Large Intestine	收涩药	Astringent Medicinal
+谷精草	gujingcao	Pipewart	SMHB00144	辛,甘,平	Pungent,Sweet,Calm	肝,肺	Liver,Lung	清热泻火药	Fire Purging Drugs
+谷芽	guya	Millet sprout	SMHB00592	甘,温	Sweet,Warm	脾,胃	Spleen,Stomach	消食药	Digestants
+豆蔻	doukou	AMOMI FRUCTUS ROTUNDUS	SMHB00112	辛,温	Pungent,Warm	肺,脾,胃	Lung,Spleen,Stomach	化湿药	Dampness Removing Drugs
+贝母	beimu	Bulb of fritillary							
+败酱	baijiang	Whiteflower patrinia equivalent plant:  patrinia scabiosaefolia							
+败酱草	baijiangcao	Patriniae Radix	SMHB00031	苦,辛,凉	Bitter,Pungent,Cool	大肠,胃,肝	Large Intestine,Stomach,Liver	清热解毒药	Antipyretic Detoxicate Drugs
+贯众	guanzhong	Root of chinese angelica							
+赤小豆	chixiaodou	VIGNAE SEMEN	SMHB00066	甘,酸,平	Sweet,Sour,Calm	心,小肠	Heart,Small Intestine	利水渗湿药	Diuretic Dampness Excreting Drugs
+赤芍	chishao	PAEONIAE RADIX RUBRA	SMHB00065	苦,微寒	Bitter,Slightly Cold	肝	Liver	清热凉血药	Heat Clearing Blood Cooling Drugs
+赤茯苓	chifuling	Rubra poria							
+赭石	zheshi	HAEMATITUM	SMHB00692	苦,寒	Bitter,Cold	肝,心,肺,胃	Liver,Heart,Lung,Stomach	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+车前	cheqian	Asiatic plantain equivalent plant:  plantago major ,  plantago depressa							
+车前子	cheqianzi	PLANTAGINIS SEMEN	SMHB00062	甘,寒	Sweet,Cold	肝,肾,肺,小肠	Liver,Kidney,Lung,Small Intestine	利水渗湿药	Diuretic Dampness Excreting Drugs
+车前草	cheqiancao	PLANTAGINIS HERBA	SMHB00061	甘,寒	Sweet,Cold	肝,肾,肺,小肠	Liver,Kidney,Lung,Small Intestine	利水渗湿药	Diuretic Dampness Excreting Drugs
+辛夷	xinyi	MAGNOLIAE FLOS	SMHB00441	辛,温	Pungent,Warm	肺,胃	Lung,Stomach	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+远志	yuanzhi	POLYGALAE RADIX	SMHB00581	苦,辛,温	Bitter,Pungent,Warm	心,肾,肺	Heart,Kidney,Lung	安神药	Tranguilizing Medicinal
+连翘	lianqiao	FORSYTHIAE FRUCTUS	SMHB00241	苦,微寒	Bitter,Slightly Cold	肺,心,小肠	Lung,Heart,Small Intestine	清热解毒药	Antipyretic Detoxicate Drugs
+透骨草	tougucao	Tuberculate speranskia							
+通草	tongcao	Puth of ricepaperplant	SMHB00403	甘,淡,微寒	Sweet,Tasteless,Slightly Cold	肺,胃	Lung,Stomach	利水渗湿药	Diuretic Dampness Excreting Drugs
+郁李仁	yuliren	PRUNI SEMEN	SMHB00470	辛,苦,甘,平	Pungent,Bitter,Sweet,Calm	脾,大肠,小肠	Spleen,Large Intestine,Small Intestine	润下药	Laxatives
+郁金	yujin	CURCUMAE RADIX	SMHB00469	辛,苦,寒	Pungent,Bitter,Cold	肝,心,肺	Liver,Heart,Lung	活血祛瘀药	Blood Activating Stasis Removing Drugs
+酒大黄	jiudahuang	Root and rhziome of sorrel rhubarb in wine							
+酸枣仁	suanzaoren	ZIZIPHI SPINOSAE SEMEN	SMHB00386	甘,酸,平	Sweet,Sour,Calm	肝,胆,心	Liver,Gallbladder,Heart	安神药	Tranguilizing Medicinal
+重楼	zhonglou	Paris root	SMHB00626	苦,微寒,有小毒	Bitter,Slightly Cold,Slightly Toxic	肝	Liver	清热药	Heat-Clearing Medicinal
+野菊花	yejuhua	CHRYSANTHEMI INDICI FLOS	SMHB00453	苦,辛,微寒	Bitter,Pungent,Slightly Cold	肝,心	Liver,Heart	清热解毒药	Antipyretic Detoxicate Drugs
+金樱子	jinyingzi	ROSAE LAEVIGATAE FRUCTUS	SMHB00208	酸,甘,涩,平	Sour,Sweet,Astringent,Calm	肾,膀胱,大肠	Kidney,Bladder,Large Intestine	收涩药	Astringent Medicinal
+金钱白花蛇	jinqianbaihuashe	Bungarus Parvus	SMHB00608	甘,咸,温,有毒	Sweet,Salty,Warm,Toxic	肝	Liver	祛风湿药	Wind-Dampnessdispelling Medicinal
+金银花	jinyinhua	LONICERAE JAPONICAE FLOS	SMHB00207	甘,寒	Sweet,Cold	肺,心,胃	Lung,Heart,Stomach	清热解毒药	Antipyretic Detoxicate Drugs
+钩藤	gouteng	UNCARIAE RAMULUS CUM UNCIS	SMHB00141	甘,凉	Sweet,Cool	肝,心包	Liver,Pericardium	平肝熄风药	Liver-Pacifying Wind-Extinguishing Medicinal
+铜绿	tonglv	Verdigris							
+银柴胡	yinchaihu	STELLARIAE RADIX	SMHB00460	甘,微寒	Sweet,Slightly Cold	肝,胃	Liver,Stomach	清虚热药	Asthenic Heat Dispelling Drugs
+锁阳	suoyang	CYNOMORII HERBA	SMHB00672	甘,温	Sweet,Warm	肝,肾,大肠	Liver,Kidney,Large Intestine	补虚药	Tonifying And Replenishing Medicinal
+防己	fangji	STEPHANIAE TETRANDRAE RADIX	SMHB00123	苦,寒	Bitter,Cold	膀胱,肺	Bladder,Lung	祛风湿清热药	Wind-Dampnessdispelling And Heatclearing Medicinal
+防风	fangfeng	SAPOSHNIKOVIAE RADIX	SMHB00122	辛,甘,微温	Pungent,Sweet,Slightly Warm	膀胱,肝,脾	Bladder,Liver,Spleen	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+阿胶	ejiao	Asini Corii Colla	SMHB00596	甘,平	Sweet,Calm	肺,肝,肾	Lung,Liver,Kidney	补虚药	Tonifying And Replenishing Medicinal
+阿魏	awei	FERULAE RESINA	SMHB00597	苦,辛,温	Bitter,Pungent,Warm	脾,胃	Spleen,Stomach	消食药	Digestants
+附子	fuzi	ACONm LATERALIS RADIX PRAEPARAIA	SMHB00131	辛,甘,大热,有毒	Pungent,Sweet,Big Hot,Toxic	心,肾,脾	Heart,Kidney,Spleen	温里药	Warming Interior Drugs
+陈皮	chenpi	CITRI RETICULATAE PERICARPIUM	SMHB00064	苦,辛,温	Bitter,Pungent,Warm	肺,脾	Lung,Spleen	理气药	Qi Regulating Drugs
+降香	jiangxiang	DALBERGIAE ODORIFERAE LIGNUM	SMHB00199	辛,温	Pungent,Warm	肝,脾	Liver,Spleen	理气药	Qi Regulating Drugs
+零陵香	linglingxiang	Lysimachiae foenigraeci herba	SMHB00250	微甘,平	Slightly Sweet,Calm			辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+雷丸	leiwan	Omphalia	SMHB00238	微苦,寒	Slightly Bitter,Cold	胃,大肠	Stomach,Large Intestine	驱虫药	Antiparasitic Drugs
+青皮	qingpi	CITRI RETICULATAE PERICARPIUMVIRIDE	SMHB00330	苦,辛,温	Bitter,Pungent,Warm	肝,胆,胃	Liver,Gallbladder,Stomach	理气药	Qi Regulating Drugs
+青礞石	qingmengshi	CHLORITI LAPIS	SMHB00600	甘,咸,平	Sweet,Salty,Calm	肺,心,肝	Lung,Heart,Liver	化痰药	Phlegresolving Medicine
+青葙子	qingxiangzi	CELOSIAE SEMEN	SMHB00331		Bitter,Slightly Cold	肝	Liver	清热泻火药	Fire Purging Drugs
+青蒿	qinghao	ARTEMISIAE ANNUAE HERBA	SMHB00329	苦,辛,寒	Bitter,Pungent,Cold	肝,胆	Liver,Gallbladder	清虚热药	Asthenic Heat Dispelling Drugs
+青黛	qingdai	INDIGO NATURALIS	SMHB00326	咸,寒	Salty,Cold	肝	Liver	清热解毒药	Antipyretic Detoxicate Drugs
+韭子	jiuzi	Tuber onion seed							
+首乌藤	shouwuteng	Tuber fleeceflower stem	SMHB00630	甘,平	Sweet,Calm	心,肝	Heart,Liver	安神药	Tranguilizing Medicinal
+香橼	xiangyuan	CITRI FRUCTUS	SMHB00436	辛,苦,酸,温	Pungent,Bitter,Sour,Warm	肝,脾,肺	Liver,Spleen,Lung	理气药	Qi Regulating Drugs
+香薷	xiangru	MOSLAE HERBA	SMHB00435	辛,微温	Pungent,Slightly Warm	肺,胃	Lung,Stomach	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+香附	xiangfu	CYPERI RHIZOMA	SMHB00432	辛,微苦,微甘,平	Pungent,Slightly Bitter,Slightly Sweet,Calm	肝,脾,三焦	Liver,Spleen,Triple Energizers	理气药	Qi Regulating Drugs
+马兜铃	madouling	ARISTOLOCHIAE FRUCTUS	SMHB00269	寒,微辛,苦	Cold,Slightly Pungent,Bitter	肺,大肠	Lung,Large Intestine	止咳平喘药	Antitussive Antiasthmetics
+马勃	mabo	LASIOSPHAERA CALVATIA	SMHB00267	辛,平	Pungent,Calm	肺	Lung	清热解毒药	Antipyretic Detoxicate Drugs
+马钱子	maqianzi	STRYCHNI SEMEN	SMHB00270	苦,温,有大毒	Bitter,Warm,Extremely Poisonous	肝,脾	Liver,Spleen	祛风湿散寒药	Wind-Dampnessdispelling And Colddispersing Medicinal
+马鞭草	mabiancao	VERBENAE HERBA	SMHB00266	苦,凉	Bitter,Cool	肝,脾	Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+马齿苋	machixian	PORTULACAE HERBA	SMHB00268	酸,寒	Sour,Cold	肝,大肠	Liver,Large Intestine	清热解毒药	Antipyretic Detoxicate Drugs
+骨碎补	gusuibu	DRYNARIAE RHIZOMA	SMHB00145	苦,温	Bitter,Warm	肝,肾	Liver,Kidney	补阳药	Yang Reinforcing Drugs
+高良姜	gaoliangjiang	ALPINIAE OFFICINARUM RHIZOMA	SMHB00137	辛,热	Pungent,Hot	脾,胃	Spleen,Stomach	温里药	Warming Interior Drugs
+鬼箭羽	guijianyu	Euonymi Ramuli Suberalatum	SMHB00153	苦,辛,寒	Bitter,Pungent,Cold	肝,脾	Liver,Spleen	活血祛瘀药	Blood Activating Stasis Removing Drugs
+鬼臼	guijiu	Common dysosma							
+鳖甲	biejia	Trionycis Carapax	SMHB00701	咸,微寒	Salty,Slightly Cold	肝,肾	Liver,Kidney	补虚药	Tonifying And Replenishing Medicinal
+鸡内金	jinajin	Gall21 Gigerii Endothelium Corneum	SMHB00599	甘,平	Sweet,Calm	脾,胃,小肠,膀胱	Spleen,Stomach,Small Intestine,Bladder	消食药	Digestants
+鸡血藤	jixueteng	SPATHOLOBI CAULIS	SMHB00194	苦,甘,温	Bitter,Sweet,Warm	肝,肾	Liver,Kidney	活血祛瘀药	Blood Activating Stasis Removing Drugs
+鹤虱	heshi	CARPESII FRUCTUS	SMHB00163	苦,辛,平,有小毒	Bitter,Pungent,Calm,Slightly Toxic	脾,胃	Spleen,Stomach	驱虫药	Antiparasitic Drugs
+鹿茸	lurong	Cervi Cornu Pantotrichum	SMHB00658	甘,咸,温	Sweet,Salty,Warm	肾,肝	Kidney,Liver	补虚药	Tonifying And Replenishing Medicinal
+鹿角	lujiao	Cervi Cornu	SMHB00655	咸,温	Salty,Warm	肾,肝	Kidney,Liver	补虚药	Tonifying And Replenishing Medicinal
+鹿角胶	lujiaojiao	Cervi Cornus Colla	SMHB00656	甘,咸,温	Sweet,Salty,Warm	肾,肝	Kidney,Liver	补虚药	Tonifying And Replenishing Medicinal
+鹿角霜	lujiaoshuang	Cervi Cornu Degelatinatum	SMHB00657	咸,涩,温	Salty,Astringent,Warm	肝,肾	Liver,Kidney	补虚药	Tonifying And Replenishing Medicinal
+麝香	shexiang	Moschus	SMHB00702	辛,温	Pungent,Warm	心,脾	Heart,Spleen	开窍药	Resuscitative Stimulant; Resuscitative Medicinal
+麦冬	maidong	Liriopis seu Ophiopogonis Tuber	SMHB00580	甘,微苦,微寒	Sweet,Slightly Bitter,Slightly Cold	心,肺,胃	Heart,Lung,Stomach	补虚药	Tonifying And Replenishing Medicinal
+麦芽	maiya	HORDEI FRUCTUS GERMINATUS	SMHB00272	甘,平	Sweet,Calm	脾,胃	Spleen,Stomach	消食药	Digestants
+麻子仁	maziren	Hemp seed							
+麻油	mayou	Sesame oil							
+麻黄	mahuang	EPHEDRAE HERBA	SMHB00264	辛,微苦,温	Pungent,Slightly Bitter,Warm	肺,膀胱	Lung,Bladder	辛温解表药	Pungent-Warm Exterior-Releasing Medicinal
+麻黄根	mahuanggen	EPHEDRAE RADIX ET RHIZOMA	SMHB00265	甘,涩,平	Sweet,Astringent,Calm	心,肺	Heart,Lung	收涩药	Astringent Medicinal
+黄柏	huangbai	PHELLODENDRI CHINENSIS CORTEX	SMHB00184	苦,寒	Bitter,Cold	肾,膀胱	Kidney,Bladder	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+黄精	huangjing	Siberian solomonseal equivalent plant:  polygonatum kingianum , polygonatum cyrtonema	SMHB00185	甘,平	Sweet,Calm	脾,肺,肾	Spleen,Lung,Kidney	补阴药	Yin-Tonifying Medicinal
+黄芩	huangqin	SCUTELLARIAE RADIX	SMHB00188	苦,寒	Bitter,Cold	肺,胆,脾,大肠,小肠	Lung,Gallbladder,Spleen,Large Intestine,Small Intestine	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+黄芪	huangqi	ASTRAGALI RADIX	SMHB00187	甘,微温	Sweet,Slightly Warm	肺,脾	Lung,Spleen	补气药	Qi Reinforcing Drugs
+黄连	huanglian	COPTIDIS RHIZOMA	SMHB00186	苦,寒	Bitter,Cold	心,脾,胃,肝,胆,大肠	Heart,Spleen,Stomach,Liver,Gallbladder,Large Intestine	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+黑木耳	heimuer	Aruicularia							
+黑芝麻	heizhima	SESAMI SEMEN NIGRUM	SMHB00166	甘,平	Sweet,Calm	肝,肾,大肠	Liver,Kidney,Large Intestine	补阴药	Yin-Tonifying Medicinal
+黑豆	heidou	SOJAE SEMEN NIGRUM	SMHB00164	甘,平	Sweet,Calm	脾,肾	Spleen,Kidney	补阴药	Yin-Tonifying Medicinal
+龙眼肉	longyanrou	Longan aril	SMHB00544	甘,温	Sweet,Warm	心,脾	Heart,Spleen	补虚药	Tonifying And Replenishing Medicinal
+龙胆	longdan	GENTIANAE RADIX ET RHIZOMA	SMHB00251	苦,寒	Bitter,Cold	肝,胆	Liver,Gallbladder	清热燥湿药	Heat-Clearing And Dampnessdrying Medicinal
+龙胆草	longdancao	Root of przewalsk gentian							
+龙骨	longgu	Fossilia Ossis Mastodi							
+龟板胶	guibanjiao	Gelatin of tortoise plastron							
+龟甲	guijia	Testudinis Carapax Et Plastrum	SMHB00593	咸,甘,微寒	Salty,Sweet,Slightly Cold	肝,肾,心	Liver,Kidney,Heart	补虚药	Tonifying And Replenishing Medicinal
