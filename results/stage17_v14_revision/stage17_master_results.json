@@ -1,5 +1,5 @@
 {
-  "runtime_sec": 549.0,
+  "runtime_sec": 32.3,
   "device": "mps",
   "cold_disease_audit": {
     "n_test_diseases": 44,
@@ -22,14 +22,14 @@
   "tie_aware_ridge": {
     "std_5f_1749": {
       "Herb_IDF": {
-        "NDCG@10": 0.26775,
-        "Recall@10": 0.294983,
+        "NDCG@10": 0.267836,
+        "Recall@10": 0.295002,
         "AP_tieaware": 0.214035,
         "AUROC_tieaware": 0.795098,
         "n_formulas": 297
       },
       "Graph_PT": {
-        "NDCG@10": 0.237598,
+        "NDCG@10": 0.237617,
         "Recall@10": 0.272881,
         "AP_tieaware": 0.191718,
         "AUROC_tieaware": 0.883811,
@@ -106,14 +106,14 @@
         "n_formulas": 297
       },
       "B2_plus_05Graph": {
-        "NDCG@10": 0.342255,
+        "NDCG@10": 0.34227,
         "Recall@10": 0.392556,
         "AP_tieaware": 0.276636,
         "AUROC_tieaware": 0.896189,
         "n_formulas": 297
       },
       "B2_plus_05HerbIDF": {
-        "NDCG@10": 0.342896,
+        "NDCG@10": 0.3429,
         "Recall@10": 0.391676,
         "AP_tieaware": 0.273771,
         "AUROC_tieaware": 0.89241,
@@ -122,14 +122,14 @@
     },
     "std_5f_1168": {
       "Herb_IDF": {
-        "NDCG@10": 0.26775,
-        "Recall@10": 0.294983,
+        "NDCG@10": 0.267845,
+        "Recall@10": 0.295011,
         "AP_tieaware": 0.214436,
         "AUROC_tieaware": 0.791336,
         "n_formulas": 297
       },
       "Graph_PT": {
-        "NDCG@10": 0.237598,
+        "NDCG@10": 0.237617,
         "Recall@10": 0.272881,
         "AP_tieaware": 0.19194,
         "AUROC_tieaware": 0.875667,
@@ -206,14 +206,14 @@
         "n_formulas": 297
       },
       "B2_plus_05Graph": {
-        "NDCG@10": 0.342255,
+        "NDCG@10": 0.34227,
         "Recall@10": 0.392556,
         "AP_tieaware": 0.276847,
         "AUROC_tieaware": 0.890293,
         "n_formulas": 297
       },
       "B2_plus_05HerbIDF": {
-        "NDCG@10": 0.342896,
+        "NDCG@10": 0.3429,
         "Recall@10": 0.391676,
         "AP_tieaware": 0.274002,
         "AUROC_tieaware": 0.886526,
@@ -222,14 +222,14 @@
     },
     "sd_5f_1749": {
       "Herb_IDF": {
-        "NDCG@10": 0.246843,
-        "Recall@10": 0.280801,
+        "NDCG@10": 0.24693,
+        "Recall@10": 0.28082,
         "AP_tieaware": 0.18875,
         "AUROC_tieaware": 0.762667,
         "n_formulas": 297
       },
       "Graph_PT": {
-        "NDCG@10": 0.225097,
+        "NDCG@10": 0.225125,
         "Recall@10": 0.265368,
         "AP_tieaware": 0.177611,
         "AUROC_tieaware": 0.855857,
@@ -306,14 +306,14 @@
         "n_formulas": 297
       },
       "B2_plus_05Graph": {
-        "NDCG@10": 0.32881,
+        "NDCG@10": 0.328825,
         "Recall@10": 0.370519,
         "AP_tieaware": 0.259237,
         "AUROC_tieaware": 0.86777,
         "n_formulas": 297
       },
       "B2_plus_05HerbIDF": {
-        "NDCG@10": 0.330467,
+        "NDCG@10": 0.330476,
         "Recall@10": 0.384686,
         "AP_tieaware": 0.255081,
         "AUROC_tieaware": 0.861279,
@@ -322,14 +322,14 @@
     },
     "sd_5f_1168": {
       "Herb_IDF": {
-        "NDCG@10": 0.246843,
-        "Recall@10": 0.280801,
+        "NDCG@10": 0.246938,
+        "Recall@10": 0.28083,
         "AP_tieaware": 0.189243,
         "AUROC_tieaware": 0.759128,
         "n_formulas": 297
       },
       "Graph_PT": {
-        "NDCG@10": 0.225097,
+        "NDCG@10": 0.225125,
         "Recall@10": 0.265368,
         "AP_tieaware": 0.177909,
         "AUROC_tieaware": 0.848064,
@@ -406,14 +406,14 @@
         "n_formulas": 297
       },
       "B2_plus_05Graph": {
-        "NDCG@10": 0.32881,
+        "NDCG@10": 0.328825,
         "Recall@10": 0.370519,
         "AP_tieaware": 0.259534,
         "AUROC_tieaware": 0.861702,
         "n_formulas": 297
       },
       "B2_plus_05HerbIDF": {
-        "NDCG@10": 0.330467,
+        "NDCG@10": 0.330476,
         "Recall@10": 0.384686,
         "AP_tieaware": 0.255402,
         "AUROC_tieaware": 0.855452,
@@ -422,14 +422,14 @@
     },
     "fam_5f_s101": {
       "Herb_IDF": {
-        "NDCG@10": 0.235315,
-        "Recall@10": 0.254189,
+        "NDCG@10": 0.235358,
+        "Recall@10": 0.254247,
         "AP_tieaware": 0.188437,
         "AUROC_tieaware": 0.744735,
         "n_formulas": 297
       },
       "Graph_PT": {
-        "NDCG@10": 0.22101,
+        "NDCG@10": 0.221016,
         "Recall@10": 0.247451,
         "AP_tieaware": 0.175103,
         "AUROC_tieaware": 0.845419,
@@ -457,15 +457,15 @@
         "n_formulas": 297
       },
       "B2_WholeFull": {
-        "NDCG@10": 0.336683,
-        "Recall@10": 0.344875,
+        "NDCG@10": 0.336537,
+        "Recall@10": 0.344501,
         "AP_tieaware": 0.277077,
         "AUROC_tieaware": 0.896308,
         "n_formulas": 297
       },
       "B2_untrunc": {
-        "NDCG@10": 0.337525,
-        "Recall@10": 0.346611,
+        "NDCG@10": 0.337379,
+        "Recall@10": 0.346237,
         "AP_tieaware": 0.277642,
         "AUROC_tieaware": 0.893679,
         "n_formulas": 297
@@ -478,15 +478,15 @@
         "n_formulas": 297
       },
       "M2_PureRolePerm": {
-        "NDCG@10": 0.336149,
-        "Recall@10": 0.350522,
+        "NDCG@10": 0.336003,
+        "Recall@10": 0.350148,
         "AP_tieaware": 0.27508,
         "AUROC_tieaware": 0.893495,
         "n_formulas": 297
       },
       "M3_StrictPairPerm": {
-        "NDCG@10": 0.336736,
-        "Recall@10": 0.349485,
+        "NDCG@10": 0.33659,
+        "Recall@10": 0.349111,
         "AP_tieaware": 0.275218,
         "AUROC_tieaware": 0.899545,
         "n_formulas": 297
@@ -513,8 +513,8 @@
         "n_formulas": 297
       },
       "B2_plus_05HerbIDF": {
-        "NDCG@10": 0.328504,
-        "Recall@10": 0.348625,
+        "NDCG@10": 0.328657,
+        "Recall@10": 0.348999,
         "AP_tieaware": 0.265627,
         "AUROC_tieaware": 0.863246,
         "n_formulas": 297
@@ -522,14 +522,14 @@
     },
     "fam_5f_no_giant82": {
       "Herb_IDF": {
-        "NDCG@10": 0.236856,
-        "Recall@10": 0.269877,
+        "NDCG@10": 0.236915,
+        "Recall@10": 0.269956,
         "AP_tieaware": 0.192488,
         "AUROC_tieaware": 0.754344,
         "n_formulas": 215
       },
       "Graph_PT": {
-        "NDCG@10": 0.222325,
+        "NDCG@10": 0.222333,
         "Recall@10": 0.269835,
         "AP_tieaware": 0.176174,
         "AUROC_tieaware": 0.838777,
@@ -557,15 +557,15 @@
         "n_formulas": 215
       },
       "B2_WholeFull": {
-        "NDCG@10": 0.342868,
-        "Recall@10": 0.370477,
+        "NDCG@10": 0.342666,
+        "Recall@10": 0.36996,
         "AP_tieaware": 0.28452,
         "AUROC_tieaware": 0.902033,
         "n_formulas": 215
       },
       "B2_untrunc": {
-        "NDCG@10": 0.343512,
-        "Recall@10": 0.371957,
+        "NDCG@10": 0.343311,
+        "Recall@10": 0.37144,
         "AP_tieaware": 0.284892,
         "AUROC_tieaware": 0.901886,
         "n_formulas": 215
@@ -578,15 +578,15 @@
         "n_formulas": 215
       },
       "M2_PureRolePerm": {
-        "NDCG@10": 0.34364,
-        "Recall@10": 0.378943,
+        "NDCG@10": 0.343438,
+        "Recall@10": 0.378426,
         "AP_tieaware": 0.282779,
         "AUROC_tieaware": 0.898676,
         "n_formulas": 215
       },
       "M3_StrictPairPerm": {
-        "NDCG@10": 0.341166,
-        "Recall@10": 0.372183,
+        "NDCG@10": 0.340964,
+        "Recall@10": 0.371667,
         "AP_tieaware": 0.282096,
         "AUROC_tieaware": 0.903656,
         "n_formulas": 215
@@ -613,8 +613,8 @@
         "n_formulas": 215
       },
       "B2_plus_05HerbIDF": {
-        "NDCG@10": 0.332459,
-        "Recall@10": 0.374156,
+        "NDCG@10": 0.332669,
+        "Recall@10": 0.374673,
         "AP_tieaware": 0.27087,
         "AUROC_tieaware": 0.873661,
         "n_formulas": 215
@@ -822,8 +822,8 @@
     },
     "homol35": {
       "Herb_IDF": {
-        "NDCG@10": 0.203442,
-        "Recall@10": 0.236296,
+        "NDCG@10": 0.203546,
+        "Recall@10": 0.236373,
         "AP_tieaware": 0.158778,
         "AUROC_tieaware": 0.652618,
         "n_formulas": 74
@@ -1231,10 +1231,10 @@
         -0.004302,
         0.005546
       ],
-      "wilcoxon_p": 0.7439338246522027,
+      "wilcoxon_p": 0.724364288579711,
       "wins": 43,
-      "ties": 202,
-      "losses": 52
+      "ties": 200,
+      "losses": 54
     },
     "std_5f_B2_vs_M5_Scrubbed": {
       "n": 297,
@@ -1259,7 +1259,7 @@
         -0.003142,
         0.003653
       ],
-      "wilcoxon_p": 0.8245726818032664,
+      "wilcoxon_p": 0.8202044022078753,
       "wins": 38,
       "ties": 225,
       "losses": 34
@@ -1582,8 +1582,8 @@
         "n_formulas": 297
       },
       "Herb_IDF": {
-        "NDCG@10": 0.278576,
-        "Recall@10": 0.301137,
+        "NDCG@10": 0.278662,
+        "Recall@10": 0.301157,
         "AP_tieaware": 0.218911,
         "AUROC_tieaware": 0.804067,
         "n_formulas": 297

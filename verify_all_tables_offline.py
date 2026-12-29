@@ -607,8 +607,8 @@ def verify_structured_latex() -> None:
         fail("Could not parse Main Table II")
     t2 = m_t2.group(0)
     for row_key, expected_cells in [
-        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8988", "0.3423", "0.3367", "0.3352", "0.2272"]),
-        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.8976", "0.3437", "0.3375", "0.3416", "0.2297"]),
+        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8988", "0.3423", "0.3365", "0.3352", "0.2272"]),
+        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.8976", "0.3437", "0.3374", "0.3416", "0.2297"]),
         ("Ridge + \\texttt{A1-cov-full}", ["0.2967", "0.8866", "0.2954", "0.2872", "0.3191", "0.1869"]),
         ("Ridge + \\texttt{A1-untrunc}", ["0.2934", "0.8924", "0.2918", "0.2901", "0.3372", "0.1852"]),
         ("HGT + \\texttt{B2} Whole-Formula", ["0.2548", "0.2620", "0.9385", "0.2535", "0.2396", "0.2738", "0.1952"]),
@@ -849,31 +849,46 @@ def verify_structured_latex() -> None:
         return auroc_wins / (n_pos * n_neg), ap_sum / n_pos, dcg / idcg
 
     rng_u = np.random.default_rng(2026)
-    syn_sc = np.zeros(600, dtype=np.float64)
-    syn_sc[:30] = np.repeat([1.5, 0.8, 0.8, 0.5, 0.5, 0.5], 5)
-    syn_sc[30:60] = -0.2
-    syn_pos = [0, 7, 12, 22, 45, 100, 250]
-    ref_m = _tie_aware_metrics(syn_sc, syn_pos)
-    for _ in range(10):
-        perm = rng_u.permutation(len(syn_sc))
-        inv_p = np.empty_like(perm)
-        inv_p[perm] = np.arange(len(perm))
-        got_m = _tie_aware_metrics(syn_sc[perm], [int(inv_p[i]) for i in syn_pos])
-        if max(abs(a - b) for a, b in zip(ref_m, got_m)) > 1e-12:
-            fail(f"Tie-aware permutation invariance unit test FAILED: {ref_m} vs {got_m}")
+    for cname, syn_sc, syn_pos in [
+        ("mixed_ties", np.concatenate([np.repeat([1.5, 0.8, 0.8, 0.5, 0.5, 0.5], 5), np.full(30, -0.2), np.zeros(540)]), [0, 7, 12, 22, 45, 100, 250]),
+        ("cross_rank10", np.array([5.0] * 8 + [1.0] * 4 + [0.0] * 20), [0, 8, 9]),
+        ("inside_top10", np.array([2.0] * 6 + [1.0] * 10 + [0.0] * 10), [1, 3, 7]),
+        ("all_zero", np.zeros(50), [3, 17, 42]),
+    ]:
+        ref_m = _tie_aware_metrics(syn_sc, syn_pos)
+        for _ in range(10):
+            perm = rng_u.permutation(len(syn_sc))
+            inv_p = np.empty_like(perm)
+            inv_p[perm] = np.arange(len(perm))
+            got_m = _tie_aware_metrics(syn_sc[perm], [int(inv_p[i]) for i in syn_pos])
+            if max(abs(a - b) for a, b in zip(ref_m, got_m)) > 1e-12:
+                fail(f"Tie-aware permutation invariance unit test FAILED ({cname}): {ref_m} vs {got_m}")
 
-    # (2) Exact Cold-Disease seed=42 split reconstruction (44 unseen DOIDs -> 184 formulas, 408 pairs!)
+    # (2) Exact Cold-Disease seed=42 split reconstruction (44 unseen DOIDs -> 184 formulas, 408 pairs) + MeSH-ID baseline (0.7535)!
     p_rows = load_tsv(DATA / "prescriptions.tsv")
     pid2idx = {r["prescription_id"]: i for i, r in enumerate(p_rows)}
     lbl_all = load_tsv(DATA / "labels_prescription_disease_clinical.tsv")
     d_sorted = sorted({int(r["disease_idx"]) for r in lbl_all})
     test_d44 = set(np.random.default_rng(42).permutation(d_sorted)[:44].tolist())
     cd_by_p = defaultdict(set)
+    all_by_p = defaultdict(set)
     for r in lbl_all:
-        if int(r["disease_idx"]) in test_d44:
-            cd_by_p[pid2idx[r["prescription_id"]]].add(int(r["disease_idx"]))
+        pi, di = pid2idx[r["prescription_id"]], int(r["disease_idx"])
+        all_by_p[pi].add(di)
+        if di in test_d44:
+            cd_by_p[pi].add(di)
     if len(cd_by_p) != 184 or sum(len(v) for v in cd_by_p.values()) != 408:
         fail(f"Cold-Disease exact seed=42 mismatch: {len(cd_by_p)}P / {sum(len(v) for v in cd_by_p.values())}p")
+    dis_sorted = sorted(dis_rows, key=lambda r: int(r["disease_idx"]))
+    mesh_vec = np.array([1.0 if r.get("mesh_ids") else 0.0 for r in dis_sorted], dtype=np.float64)
+    mesh_aucs = []
+    for pi, pos_ds in cd_by_p.items():
+        pos_s = mesh_vec[sorted(pos_ds)]
+        neg_s = np.delete(mesh_vec, sorted(all_by_p[pi]))
+        diff = pos_s[:, None] - neg_s[None, :]
+        mesh_aucs.append(float((diff > 0).mean() + 0.5 * (diff == 0).mean()))
+    if abs(float(np.mean(mesh_aucs)) - 0.7535) > 0.0002:
+        fail(f"Cold-Disease MeSH-ID baseline mismatch: {np.mean(mesh_aucs):.4f} != 0.7535")
 
     # (3) Direct offline text scan of stage17_m1_m5_verified_texts.jsonl (1,294 formulas: M1 0 herbs/roles, M3 exact pair-herb equality, M5 0 donor herbs!)
     h_lex = {r["herb_cn"].strip() for r in load_tsv(DATA / "herbs.tsv") if len(r["herb_cn"].strip()) >= 2}
@@ -945,7 +960,7 @@ def verify_structured_latex() -> None:
         ("ridge_uncap1911__B2_untrunc", 0.3583),
         ("ridge_uncap1911__A1_cov_full", 0.3084),
         ("ridge_uncap1911__A1_untrunc", 0.3012),
-        ("ridge_uncap1911__Herb_IDF", 0.2783),  # int16 stable-rank 0.2783 (tie-aware raw-score 0.2786 in stage17_master_results.json)
+        ("ridge_uncap1911__Herb_IDF", 0.2783),  # int16 stable-rank 0.2783 (tie-aware raw-score 0.2787 in stage17_master_results.json)
         ("hgt_uncap1911__B2_WholeFull", 0.2625),
         ("hgt_uncap1911__A1_cov_full", 0.2281),
         ("hgt_uncap1911__A1_untrunc", 0.2237),

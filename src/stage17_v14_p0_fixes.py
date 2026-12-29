@@ -102,32 +102,44 @@ def tie_aware_auroc_ap_ndcg(
     rec_prev = np.r_[0.0, rec[:-1]]
     ap = float(np.sum((rec - rec_prev) * prec))
 
-    # Top-10 Recall & NDCG@10 (tie-aware: if a tie straddles rank 10, compute expected mid-rank;
-    # for Ridge on active diseases, Top-10 has zero ties, verified below)
-    # Compute exact strict-above & equal counts for each positive
-    gt_cnt = np.sum(s[None, :] > s_p[:, None], axis=1)
-    eq_cnt = np.sum(s[None, :] == s_p[:, None], axis=1) - 1  # excluding self
-    # Mid-rank (0-indexed)
-    mid_r = np.sort(gt_cnt + 0.5 * eq_cnt)
-    ideal = float(np.sum(1.0 / np.log2(2.0 + np.arange(min(10, n_pos)))))
-    # Check if any positive has tie at top-10 boundary; if eq_cnt==0 for all top-10 hits, mid_r == exact integer rank
-    hits_mask = mid_r < 10.0
-    ndcg10 = float(np.sum(1.0 / np.log2(mid_r[hits_mask] + 2.0))) / ideal if hits_mask.any() else 0.0
-    rec10 = float(hits_mask.sum()) / n_pos
+    # Exact McSherry-Najork expected-discount tie-aware NDCG@10 & Recall@10
+    # (uniform random tie-breaking within each equal-score block; identical to verify_all_tables_offline.py)
+    disc10 = 1.0 / np.log2(np.arange(2, 12, dtype=np.float64))
+    ideal = float(disc10[:min(10, n_pos)].sum())
+    dcg10 = 0.0
+    exp_hits10 = 0.0
+    for sv in s_p:
+        left = int(np.count_nonzero(s > sv))
+        if left >= 10:
+            continue
+        size = int(np.count_nonzero(s == sv))
+        hi = min(10, left + size)
+        dcg10 += float(disc10[left:hi].sum()) / size
+        exp_hits10 += (hi - left) / size
+    ndcg10 = dcg10 / ideal if ideal > 0 else 0.0
+    rec10 = exp_hits10 / n_pos
     return ndcg10, rec10, ap, auroc
 
 
 def verify_permutation_invariance():
     rng = np.random.default_rng(123)
-    sc = np.zeros(200, dtype=np.float64)
-    sc[:20] = rng.normal(0.0, 1.0, size=20)
-    sc[20:25] = 0.5  # explicit tie block
-    pos = [0, 3, 21, 50, 120]
-    m0 = tie_aware_auroc_ap_ndcg(sc, pos)
-    for _ in range(10):
-        perm = rng.permutation(200)
-        inv = np.empty_like(perm)
-        inv[perm] = np.arange(200)
+    cases = [
+        ("mixed_ties", np.concatenate([rng.normal(0.0, 1.0, 20), np.full(5, 0.5), np.zeros(175)]), [0, 3, 21, 50, 120]),
+        ("cross_rank10", np.array([5.0] * 8 + [1.0] * 4 + [0.0] * 20), [0, 8, 9]),
+        ("inside_top10", np.array([2.0] * 6 + [1.0] * 10 + [0.0] * 10), [1, 3, 7]),
+        ("all_zero", np.zeros(50), [3, 17, 42]),
+    ]
+    for name, sc, pos in cases:
+        m0 = tie_aware_auroc_ap_ndcg(sc, pos)
+        for _ in range(10):
+            perm = rng.permutation(len(sc))
+            inv = np.empty_like(perm)
+            inv[perm] = np.arange(len(perm))
+            m1 = tie_aware_auroc_ap_ndcg(sc[perm], [int(inv[i]) for i in pos])
+            assert max(abs(a - b) for a, b in zip(m0, m1)) < 1e-12, f"Perm invariance failed on {name}: {m0} vs {m1}"
+        if name == "cross_rank10":
+            # pos 0 in [0..7] (size 8), pos 8,9 in [8..11] (size 4, 2 slots in top10) -> expected Recall@10 = (1 + 1)/3
+            assert abs(m0[1] - (2.0 / 3.0)) < 1e-12, f"cross_rank10 analytical Recall@10 mismatch: {m0[1]}"
         m1 = tie_aware_auroc_ap_ndcg(sc[perm], [int(inv[p]) for p in pos])
         assert max(abs(a - b) for a, b in zip(m0, m1)) < 1e-12, f"Permutation invariance FAILED: {m0} vs {m1}"
     print("[PASS] Tie-aware AUROC/AP/NDCG disease-column permutation invariance verified (<1e-12)", flush=True)
