@@ -296,7 +296,7 @@ def plot_fig3_equal_budget():
     ax.set_xticks(xb)
     ax.set_xticklabels(cats, fontsize=7.9)
     ax.set_ylim(0, 81)
-    ax.set_ylabel("Study-Level Bilingual Hits (EN + CNKI Core)\n(686 Non-Preprint Pairs, 301/301 Literal)", fontsize=8.9)
+    ax.set_ylabel("Exclusive Pairs With Qualifying Studies\n(686 Non-Preprint Records, 301/301 Literal)", fontsize=8.7)
     ax.set_title("A. Gen-1 Bilingual Audit (686 Records; 13 NCT)\n(0 API Err; 9 PPR Excl.; >=2023 Orig: 12 vs 7)", fontweight="bold", pad=8)
     ax.grid(axis="y", linestyle="--", alpha=0.35)
     ax.set_axisbelow(True)
@@ -369,5 +369,5 @@ def plot_fig3_equal_budget():
 
 
 if __name__ == "__main__":
-    plot_fig2_mechanistic()
+    plot_fig3_equal_budget()
     plot_fig3_equal_budget()

@@ -65,6 +65,7 @@ R13 = ROOT / "results" / "stage13_round3_revision"
 R14 = ROOT / "results" / "stage14_multi_reviewer_revision"
 R15 = ROOT / "results" / "stage15_v12_revision"
 R16 = ROOT / "results" / "stage16_v13_revision"
+R17 = ROOT / "results" / "stage17_v14_revision"
 PAPER = ROOT / "paper"
 
 PREPRINT_RE = re.compile(
@@ -572,7 +573,7 @@ def verify_structured_latex() -> None:
     main_tex = (PAPER / "main_jbhi.tex").read_text(encoding="utf-8")
     supp_tex = (PAPER / "supplementary_jbhi.tex").read_text(encoding="utf-8")
 
-    # 1. Hard ban on ALL 6 old mismatched PMIDs + stale values + bipartite / 1,749-DOID misnomers!
+    # 1. Hard ban on ALL 6 old mismatched PMIDs + stale values + bipartite / 1,749-DOID / v1.3 absolute wording!
     banned = [
         "23656615", "25077474", "35529055", "25651366", "21696487", "27239914",
         "-7.22", "1.91e-06", "0.3401", "0.5015", "0.4265", "0.2422", "0.2775",
@@ -580,39 +581,45 @@ def verify_structured_latex() -> None:
         "bipartite pair-graph", "bipartite connected component", "bipartite component",
         "stage12b\\_frozen", "stage12b_frozen", "API-fix restored",
         "1,749 DOID", "1,749-DOID", "1749 DOID", "Stage 14 Strengthening",
+        "Zero-Confound", "zero-confound", "0% Leak", "Pure Mech",
+        "339 p.", "0.9081", "0.8909", "v1.3-jbhi",
     ]
     for bad in banned:
         if bad in main_tex or bad in supp_tex:
             fail(f"Forbidden stale/hallucinated string found in LaTeX: {bad!r}")
     if any(ord(c) > 127 for c in main_tex) or any(ord(c) > 127 for c in supp_tex):
         fail("Non-ASCII character found in main_jbhi.tex or supplementary_jbhi.tex!")
-    if "frozen\\_4arm\\_top10\\_and\\_243\\_status.json" not in supp_tex:
-        fail("Supplementary Table S5 footnote missing frozen_4arm_top10_and_243_status.json!")
+    if "stage17_m1_m5_verified_texts.jsonl" not in supp_tex:
+        fail("Supplementary missing stage17_m1_m5_verified_texts.jsonl reference!")
     bib_txt = (PAPER / "references.bib").read_text(encoding="utf-8")
     bib_keys = set(re.findall(r"@\w+\{([^,\s]+),", bib_txt))
     cited_keys = {k.strip() for m in re.finditer(r"\\cite[a-z]*\{([^}]+)\}", main_tex) for k in m.group(1).split(",")}
     if bib_keys != cited_keys or len(bib_keys) != 34:
         fail(f"BibTeX mismatch: bib={len(bib_keys)}, cited={len(cited_keys)}, diff={bib_keys ^ cited_keys}")
 
-    # 2. Structured row-level assertions on Main Table II (v1.3 Cross-Architecture Matrix + M1-M5)
+    # 2. Structured row-level assertions on Main Table I & Table II (v1.4 Tie-Aware Cross-Architecture Matrix + Strict M3/M5)
+    m_t1 = re.search(r"\\label\{tab:dataset\}.*?\\end\{tabular\}", main_tex, re.S)
+    if not m_t1 or "408 p." not in m_t1.group(0):
+        fail("Main Table I Cold-Disease exact 408-pair check failed!")
+
     m_t2 = re.search(r"\\label\{tab:unified_summary\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t2:
         fail("Could not parse Main Table II")
     t2 = m_t2.group(0)
     for row_key, expected_cells in [
-        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8909", "0.3423", "0.3362", "0.3352", "0.2272"]),
-        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.3437", "0.3416", "0.2297"]),
-        ("Ridge + \\texttt{A1-cov-full}", ["0.2967", "0.2954", "0.2872", "0.3191", "0.1869"]),
-        ("Ridge + \\texttt{A1-untrunc}", ["0.2934", "0.2918", "0.3372", "0.1852"]),
+        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8988", "0.3423", "0.3367", "0.3352", "0.2272"]),
+        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.8976", "0.3437", "0.3375", "0.3416", "0.2297"]),
+        ("Ridge + \\texttt{A1-cov-full}", ["0.2967", "0.8866", "0.2954", "0.2872", "0.3191", "0.1869"]),
+        ("Ridge + \\texttt{A1-untrunc}", ["0.2934", "0.8924", "0.2918", "0.2901", "0.3372", "0.1852"]),
         ("HGT + \\texttt{B2} Whole-Formula", ["0.2548", "0.2620", "0.9385", "0.2535", "0.2396", "0.2738", "0.1952"]),
         ("HGT + \\texttt{A2-AttnPool}", [".2199", ".1716", ".2069", "0.1718"]),
         ("ZeroMP-1L} + \\texttt{B2}", [".1613", ".1566", "0.1650"]),
         ("Herb-IDF kNN} (Full-Train", ["0.2654", "0.2527", "0.2597", "0.2727", "0.1622"]),
-        ("M1}: Strict Pure Mech", [".3521", ".2472", "0.3346", "0.2234"]),
-        ("M2}: Pure Role Perm", [".3516", ".2552", "0.3426"]),
-        ("M3}: Pure Pair Perm", [".3564", ".2577", "0.3459"]),
-        ("M4}: Struct Only", [".3211", ".2293", "0.3128"]),
-        ("M5}: Cross-Formula", [".1931", ".2074", "0.1833"]),
+        ("M1}: Herb/Role-Scrubbed", [".3521", ".2472", "0.8753", "0.3346", "0.2234"]),
+        ("M2}: Role Perm", [".3516", ".2552", "0.8961", "0.3426"]),
+        ("M3}: Strict Pair Swap", [".3507", ".2544", "0.9000", "0.3422"]),
+        ("M4}: Struct Only", [".3211", ".2293", "0.9048", "0.3128"]),
+        ("M5}: Scrubbed Donor Swap", [".2299", ".2091", "0.8589", "0.2282"]),
     ]:
         line = next((l for l in t2.splitlines() if row_key in l), "")
         if not line or any(c not in line for c in expected_cells):
@@ -802,7 +809,161 @@ def verify_structured_latex() -> None:
     ok(
         "Tier 2d: Stage 16 (v1.3) offline recomputation & portability PASSED "
         "(Ridge 0.3512/0.3423/0.3362/0.2272; ZeroMP 0.1613/0.1309; SD SetTF 0.1718; "
-        "Fam5F HGT 0.2396 vs A1c 0.1971; Clean M1-M5 verified; 0 hardcoded /Users/ paths; stage8a included)"
+        "Fam5F HGT 0.2396 vs A1c 0.1971; 0 hardcoded /Users/ paths; stage8a included)"
+    )
+
+    # 2e. Verify Stage 17 (v1.4 P0 Fixes & Reviewer Unit Tests):
+    # (1) Disease-column permutation invariance unit test (<1e-12) for tie-aware AUROC, AP, & expected NDCG@10!
+    def _tie_aware_metrics(scores: np.ndarray, pos_idx: list[int]) -> tuple[float, float, float]:
+        n = len(scores)
+        pos_mask = np.zeros(n, dtype=bool)
+        pos_mask[pos_idx] = True
+        n_pos = int(pos_mask.sum())
+        n_neg = n - n_pos
+        uniq, inv = np.unique(-scores, return_inverse=True)
+        # Groups ordered by strictly descending score
+        auroc_wins = 0.0
+        ap_sum = 0.0
+        dcg = 0.0
+        cum_n = 0
+        cum_p = 0
+        for g in range(len(uniq)):
+            gm = (inv == g)
+            g_tot = int(gm.sum())
+            g_pos = int((gm & pos_mask).sum())
+            g_neg = g_tot - g_pos
+            # Tie-aware AUROC: wins against all lower-scoring negatives + 0.5 * tied negatives
+            lower_neg = n_neg - (cum_n - cum_p) - g_neg
+            auroc_wins += g_pos * (lower_neg + 0.5 * g_neg)
+            # Step-function AP (scikit-learn definition): precision at end of tied score group
+            if g_pos > 0:
+                ap_sum += g_pos * ((cum_p + g_pos) / (cum_n + g_tot))
+                # Tie-aware expected DCG@10 over slots [cum_n, cum_n + g_tot) intersecting [0, 10)
+                lo, hi = cum_n, min(10, cum_n + g_tot)
+                if lo < hi:
+                    slot_disc = sum(1.0 / np.log2(r + 2.0) for r in range(lo, hi))
+                    dcg += (g_pos / g_tot) * slot_disc
+            cum_n += g_tot
+            cum_p += g_pos
+        idcg = sum(1.0 / np.log2(r + 2.0) for r in range(min(10, n_pos)))
+        return auroc_wins / (n_pos * n_neg), ap_sum / n_pos, dcg / idcg
+
+    rng_u = np.random.default_rng(2026)
+    syn_sc = np.zeros(600, dtype=np.float64)
+    syn_sc[:30] = np.repeat([1.5, 0.8, 0.8, 0.5, 0.5, 0.5], 5)
+    syn_sc[30:60] = -0.2
+    syn_pos = [0, 7, 12, 22, 45, 100, 250]
+    ref_m = _tie_aware_metrics(syn_sc, syn_pos)
+    for _ in range(10):
+        perm = rng_u.permutation(len(syn_sc))
+        inv_p = np.empty_like(perm)
+        inv_p[perm] = np.arange(len(perm))
+        got_m = _tie_aware_metrics(syn_sc[perm], [int(inv_p[i]) for i in syn_pos])
+        if max(abs(a - b) for a, b in zip(ref_m, got_m)) > 1e-12:
+            fail(f"Tie-aware permutation invariance unit test FAILED: {ref_m} vs {got_m}")
+
+    # (2) Exact Cold-Disease seed=42 split reconstruction (44 unseen DOIDs -> 184 formulas, 408 pairs!)
+    p_rows = load_tsv(DATA / "prescriptions.tsv")
+    pid2idx = {r["prescription_id"]: i for i, r in enumerate(p_rows)}
+    lbl_all = load_tsv(DATA / "labels_prescription_disease_clinical.tsv")
+    d_sorted = sorted({int(r["disease_idx"]) for r in lbl_all})
+    test_d44 = set(np.random.default_rng(42).permutation(d_sorted)[:44].tolist())
+    cd_by_p = defaultdict(set)
+    for r in lbl_all:
+        if int(r["disease_idx"]) in test_d44:
+            cd_by_p[pid2idx[r["prescription_id"]]].add(int(r["disease_idx"]))
+    if len(cd_by_p) != 184 or sum(len(v) for v in cd_by_p.values()) != 408:
+        fail(f"Cold-Disease exact seed=42 mismatch: {len(cd_by_p)}P / {sum(len(v) for v in cd_by_p.values())}p")
+
+    # (3) Direct offline text scan of stage17_m1_m5_verified_texts.jsonl (1,294 formulas: M1 0 herbs/roles, M3 exact pair-herb equality, M5 0 donor herbs!)
+    h_lex = {r["herb_cn"].strip() for r in load_tsv(DATA / "herbs.tsv") if len(r["herb_cn"].strip()) >= 2}
+    role_toks = ("君药", "臣药", "佐药", "使药")
+    m_lines = (R17 / "stage17_m1_m5_verified_texts.jsonl").read_text(encoding="utf-8").splitlines()
+    if len(m_lines) != 1294:
+        fail(f"Expected 1,294 M1-M5 text rows, got {len(m_lines)}")
+    m1_hits = m5_hits = m3_add = m3_loss = 0
+    for ln in m_lines:
+        rec = json.loads(ln)
+        t1 = rec["M1_ScrubbedMech"]
+        if any(h in t1 for h in h_lex) or any(rt in t1 for rt in role_toks):
+            m1_hits += 1
+        t5_mac = rec["M5_ScrubbedDonorSwap"].split("宏观治法与生理调控机制：", 1)[-1]
+        if any(h in t5_mac for h in h_lex) or any(rt in t5_mac for rt in role_toks):
+            m5_hits += 1
+        def _explicit_herbs(txt: str) -> set[str]:
+            pre = txt.split("宏观治法与生理调控机制：", 1)[0]
+            hs = set()
+            m1 = re.search(r"核心配伍角色：([^。]+)", pre)
+            if m1:
+                for tok in m1.group(1).split("、"):
+                    h = tok.split("(")[0].strip()
+                    if h:
+                        hs.add(h)
+            m2 = re.search(r"协同药对：([^。]+)", pre)
+            if m2:
+                for pr in m2.group(1).split("；"):
+                    for h in pr.split("+"):
+                        h = h.strip()
+                        if h:
+                            hs.add(h)
+            return hs
+        orig_ph = _explicit_herbs(rec["M4_StructOnly_NoMech"])
+        m3_ph = _explicit_herbs(rec["M3_StrictPairPerm"])
+        m3_add += len(m3_ph - orig_ph)
+        m3_loss += len(orig_ph - m3_ph)
+    if (m1_hits, m5_hits, m3_add, m3_loss) != (0, 0, 0, 0):
+        fail(f"Stage 17 M1-M5 text audit failed: m1={m1_hits}, m5={m5_hits}, m3_add={m3_add}, m3_loss={m3_loss}")
+
+    # (4) Stage 17 int16 rank packs: Strict M3/M5 (Ridge + HGT) & Uncapped 1,911-Pair Fixed-Fold 5F (Ridge + HGT)!
+    z17 = np.load(R17 / "stage17_v14_ranks_int16.npz")
+    for k17, sp17, exp17 in [
+        ("ridge_std5f__M3_StrictPairPerm", folds, 0.3507),
+        ("ridge_sd5f__M3_StrictPairPerm", sd_folds, 0.3422),
+        ("ridge_temp__M3_StrictPairPerm", [sp_pub], 0.2313),
+        ("ridge_std5f__M5_ScrubbedDonorSwap", folds, 0.2299),
+        ("ridge_sd5f__M5_ScrubbedDonorSwap", sd_folds, 0.2282),
+        ("ridge_temp__M5_ScrubbedDonorSwap", [sp_pub], 0.1629),
+        ("hgt_std5f__M3_StrictPairPerm", folds, 0.2544),
+        ("hgt_std5f__M5_ScrubbedDonorMechSwap", folds, 0.2091),
+    ]:
+        got17 = ndcg_oof(z17[k17], sp17)
+        if abs(got17 - exp17) > 0.0002:
+            fail(f"Stage 17 M3/M5 mismatch for {k17}: got {got17}, exp {exp17}")
+
+    unc_rows = load_tsv(R14 / "labels_prescription_disease_uncapped.tsv")
+    if len(unc_rows) != 1911:
+        fail(f"Expected 1,911 uncapped label rows, got {len(unc_rows)}")
+    by_p_1911 = defaultdict(set)
+    for r in unc_rows:
+        by_p_1911[pid2idx[r["prescription_id"]]].add(int(r["disease_idx"]))
+    folds_1911 = [
+        {"train": {}, "val": {}, "test": {str(int(k)): sorted(by_p_1911[int(k)]) for k in f["test"]}}
+        for f in folds
+    ]
+    for k1911, exp1911 in [
+        ("ridge_uncap1911__B2_WholeFull", 0.3580),
+        ("ridge_uncap1911__B2_untrunc", 0.3583),
+        ("ridge_uncap1911__A1_cov_full", 0.3084),
+        ("ridge_uncap1911__A1_untrunc", 0.3012),
+        ("ridge_uncap1911__Herb_IDF", 0.2783),  # int16 stable-rank 0.2783 (tie-aware raw-score 0.2786 in stage17_master_results.json)
+        ("hgt_uncap1911__B2_WholeFull", 0.2625),
+        ("hgt_uncap1911__A1_cov_full", 0.2281),
+        ("hgt_uncap1911__A1_untrunc", 0.2237),
+        ("hgt_uncap1911__Herb_IDF_kNN", 0.2718),
+    ]:
+        got1911 = ndcg_oof(z17[k1911], folds_1911)
+        if abs(got1911 - exp1911) > 0.0002:
+            fail(f"Stage 17 Uncapped-1911 5F mismatch for {k1911}: got {got1911}, exp {exp1911}")
+
+    s17m = json.loads((R17 / "stage17_master_results.json").read_text(encoding="utf-8"))
+    if abs(s17m["cold_disease_audit"]["ridge_b2"]["AUROC_tieaware"] - 0.4859) > 0.0002 or abs(s17m["tie_aware_ridge"]["std_5f_1749"]["B2_WholeFull"]["AUROC_tieaware"] - 0.9051) > 0.0002:
+        fail("Stage 17 tie-aware AUROC summary check failed!")
+
+    ok(
+        "Tier 2e: Stage 17 (v1.4) P0 fixes & unit tests PASSED "
+        "(perm invariance <1e-12; Cold-D 44D/184P/408p & tie-aware Ridge 0.4859; "
+        "M1-M5 text scan 0/0/0/0; Strict M3 0.3507/0.2544; Scrubbed M5 0.2299/0.2091; "
+        "Uncapped 1,911 5F Ridge 0.3580 vs 0.3012 & HGT 0.2625 vs 0.2237)"
     )
 
     # 3. Structured row-level assertions on Table S8 (tab:S8_retro) — ALL 10 real random-30 + 5 showcase PMIDs!
@@ -819,7 +980,11 @@ def verify_structured_latex() -> None:
         if pmid not in s8_tbl:
             fail(f"Missing live-verified real PMID {pmid} in Table S8!")
 
-    # 4. Structured assertions on Table S5 (Gen-1 686 pairs incl. 13 NCT + Gen-2 2,175)
+    # 4. Structured assertions on Table S4 (Cold-D 408p, NoBias 0.8954, tie-aware Ridge 0.4859 / kNN 0.4575) & Table S5
+    m_s4 = re.search(r"\\label\{tab:S4_tiers_coldd\}.*?\\end\{tabular\}", supp_tex, re.S)
+    if not m_s4 or "408p" not in m_s4.group(0) or "0.4859" not in m_s4.group(0) or "0.4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0):
+        fail("Supplementary Table S4 Cold-Disease 408p / tie-aware check failed!")
+
     m_s5 = re.search(r"\\label\{tab:S5_stage9\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s5:
         fail("Could not parse Supplementary Table S5")
@@ -828,15 +993,15 @@ def verify_structured_latex() -> None:
         if tok not in s5_tbl:
             fail(f"Missing reconciled token {tok!r} in Table S5!")
 
-    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III cells!
+    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III (Uncapped 833p Temporal + tie-aware Ridge) cells!
     m_t3 = re.search(r"\\label\{tab:main_bench\}.*?\\end\{tabular\}", main_tex, re.S)
-    if not m_t3 or "\\underline{0.9443}" not in m_t3.group(0) or "\\underline{0.9354}" in m_t3.group(0) or "0.2925" not in m_t3.group(0) or "0.3520" not in m_t3.group(0) or "0.2285" not in m_t3.group(0):
-        fail("Main Table III structured check (Warm 0.2925, Ridge 0.3520/0.2285, Temporal AUROC underline) failed!")
+    if not m_t3 or "833" not in m_t3.group(0) or "0.2925" not in m_t3.group(0) or "0.3520" not in m_t3.group(0) or "0.3569" not in m_t3.group(0) or "0.2272" not in m_t3.group(0) or "0.2297" not in m_t3.group(0) or "0.9451" not in m_t3.group(0) or "0.8683" not in m_t3.group(0) or "0.8898" not in m_t3.group(0):
+        fail("Main Table III structured check (Uncapped 833p Temporal, Warm 0.2925, tie-aware Ridge) failed!")
     chk_txt = (ROOT / "CHECKSUMS.sha256").read_text(encoding="utf-8")
     if "__pycache__" in chk_txt or ".pyc" in chk_txt:
         fail("CHECKSUMS.sha256 contains unversioned .pyc / __pycache__ artifacts!")
 
-    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables II/III/S5/S8 exact; 34/34 BibTeX; 0 stale strings; 0 .pyc)")
+    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables I/II/III/S4/S5/S8 exact; 34/34 BibTeX; 0 stale strings; 0 .pyc)")
 
 
 def main() -> None:

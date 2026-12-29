@@ -46,7 +46,7 @@ def plot_fig4_case_anatomy():
     cag_ranks = [
         ("C1: Graph Only", 58, 18, 102, 116),
         ("A1-cov-full",    48, 34,  89, 104),
-        ("B1: PureMech",   47, 30,  89, 104),
+        ("B1: Raw Macro",  47, 30,  89, 104),
         ("B2: WholeFull",  40, 20,  79,  81),
     ]
 

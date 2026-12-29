@@ -1,10 +1,10 @@
 """
-Generate v1.3 Unified Main Figure 2 (fig3_ablation_counterfactual.pdf/.png):
+Generate v1.4 Unified Main Figure 2 (fig3_ablation_counterfactual.pdf/.png):
 Single-configuration, zero-mixing 3-panel visualization reading 100% from
-results/stage16_v13_revision/stage16_master_results.json and Stage 14B/15 JSONs:
+Stage 17 (results/stage17_v14_revision/stage17_master_results.json) and Stage 14B/15/16 JSONs:
   - Panel A: Representation x Predictor Matrix across Standard 5F, Source-Disjoint 5F,
              and Family-Grouped 5F (Jaccard < 0.50), N=297 formulas
-  - Panel B: Zero-Confound Mechanism Decomposition (M1-M5) under BOTH Ridge & 1L-Linear HGT
+  - Panel B: Controlled Text Decomposition (M1-M5, incl. Strict M3 & Scrubbed M5) under BOTH Ridge & 1L-Linear HGT
   - Panel C: Stratified Uncapped Temporal (228P: 156 Train-Seen vs. 72 Train-Unseen) & Warm (184P)
              showing exact predictor-necessity boundaries (Ridge vs. HGT vs. ZeroMP vs. kNN)
 """
@@ -24,6 +24,7 @@ ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1]))
 FIG_DIR = ROOT / "paper/figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
+S17 = json.loads((ROOT / "results/stage17_v14_revision/stage17_master_results.json").read_text())
 S16 = json.loads((ROOT / "results/stage16_v13_revision/stage16_master_results.json").read_text())
 S14 = json.loads((ROOT / "results/stage14_multi_reviewer_revision/stage14b_master_results.json").read_text())
 S15 = json.loads((ROOT / "results/stage15_v12_revision/stage15_master_results.json").read_text())
@@ -66,14 +67,14 @@ def build_fig2():
     w = 0.155
 
     r_b2 = [
-        p16a["results"]["std_5f"]["B2_WholeFull"]["NDCG@10"],
-        p16a["results"]["sd_5f"]["B2_WholeFull"]["NDCG@10"],
-        p16b["fresh_fam5f_seed101"]["Ridge_B2"]["NDCG@10"],
+        S17["tie_aware_ridge"]["std_5f_1749"]["B2_WholeFull"]["NDCG@10"],
+        S17["tie_aware_ridge"]["sd_5f_1749"]["B2_WholeFull"]["NDCG@10"],
+        S17["tie_aware_ridge"]["fam_5f_s101"]["B2_WholeFull"]["NDCG@10"],
     ]
     r_a1 = [
-        p16a["results"]["std_5f"]["A1_cov_full"]["NDCG@10"],
-        p16a["results"]["sd_5f"]["A1_cov_full"]["NDCG@10"],
-        p16b["fresh_fam5f_seed101"]["Ridge_A1cov"]["NDCG@10"],
+        S17["tie_aware_ridge"]["std_5f_1749"]["A1_cov_full"]["NDCG@10"],
+        S17["tie_aware_ridge"]["sd_5f_1749"]["A1_cov_full"]["NDCG@10"],
+        S17["tie_aware_ridge"]["fam_5f_s101"]["A1_cov_full"]["NDCG@10"],
     ]
     h_b2 = [
         S14["five_fold_cv_297"]["pooled"]["B2_WholeFull"]["oof_297_macro_ndcg"],
@@ -121,26 +122,28 @@ def build_fig2():
     ax.set_axisbelow(True)
     ax.legend(loc="upper right", ncol=2, frameon=True, facecolor="white", framealpha=0.96, fontsize=7.1, handlelength=1.05, columnspacing=0.7)
 
-    # ── PANEL B: Zero-Confound Mechanism Proof (M1-M5) Under Ridge & HGT ──
+    # ── PANEL B: Controlled Text Decomposition (M1-M5, Strict M3 & Scrubbed M5) Under Ridge & HGT ──
     ax = axes[1]
+    r17 = S17["tie_aware_ridge"]["std_5f_1749"]
+    h17 = S17["hgt_strict_m3_m5"]
     mech_rows = [
         ("B2: Full Whole", "B2_WholeFull", S14["five_fold_cv_297"]["pooled"]["B2_WholeFull"]["oof_297_macro_ndcg"]),
-        ("M1: Pure Mech\n(0% Herb/Role)", "M1_StrictPureMech", p16c["M1_StrictPureMech"]["metrics"]["NDCG@10"]),
+        ("M1: Herb-Scrubbed\n(0/1,294 Herbs/Roles)", "M1_ScrubbedMech", p16c["M1_StrictPureMech"]["metrics"]["NDCG@10"]),
         ("M2: Role Perm\n(0 Herb Change)", "M2_PureRolePerm", p16c["M2_PureRolePerm"]["metrics"]["NDCG@10"]),
-        ("M3: Pair Perm\n(0 Outside Herb)", "M3_PurePairPerm", p16c["M3_PurePairPerm"]["metrics"]["NDCG@10"]),
-        ("M4: No Mech\n(Struct Only)", "M4_StructOnly_NoMech", p16c["M4_StructOnly_NoMech"]["metrics"]["NDCG@10"]),
+        ("M3: Strict Pair Swap\n(0 Add / 0 Loss)", "M3_StrictPairPerm", h17["M3_StrictPairPerm"]["metrics"]["NDCG@10"]),
+        ("M4: No Macro\n(Struct Only, 68c)", "M4_StructOnly_NoMech", p16c["M4_StructOnly_NoMech"]["metrics"]["NDCG@10"]),
         ("A1-cov:\n0%-Drop Per-Herb", "A1_cov_full", S14["five_fold_cv_297"]["pooled"]["A1_cov_full"]["oof_297_macro_ndcg"]),
-        ("M5: Swapped\nDonor Mech", "M5_CrossFormulaMechSwap", p16c["M5_CrossFormulaMechSwap"]["metrics"]["NDCG@10"]),
+        ("M5: Scrubbed Donor\n(0 Donor Herbs)", "M5_ScrubbedDonorSwap", h17["M5_ScrubbedDonorMechSwap"]["metrics"]["NDCG@10"]),
     ]
     y = np.arange(len(mech_rows))
-    r_vals = [p16a["results"]["std_5f"][k]["NDCG@10"] for _, k, _ in mech_rows]
+    r_vals = [r17[k]["NDCG@10"] for _, k, _ in mech_rows]
     h_vals = [hv for _, _, hv in mech_rows]
 
     bh = 0.34
     for i, (lbl, k, hv) in enumerate(mech_rows):
         rv = r_vals[i]
-        c_r = C_RED if k == "M5_CrossFormulaMechSwap" else ("#D97706" if k == "M4_StructOnly_NoMech" else ("#64748B" if k == "A1_cov_full" else C_RIDGE_B2))
-        c_h = "#FCA5A5" if k == "M5_CrossFormulaMechSwap" else ("#FCD34D" if k == "M4_StructOnly_NoMech" else ("#CBD5E1" if k == "A1_cov_full" else C_HGT_B2))
+        c_r = C_RED if k == "M5_ScrubbedDonorSwap" else ("#D97706" if k == "M4_StructOnly_NoMech" else ("#64748B" if k == "A1_cov_full" else C_RIDGE_B2))
+        c_h = "#FCA5A5" if k == "M5_ScrubbedDonorSwap" else ("#FCD34D" if k == "M4_StructOnly_NoMech" else ("#CBD5E1" if k == "A1_cov_full" else C_HGT_B2))
         ax.barh(i - bh / 2, rv, bh, color=c_r, edgecolor="#1E293B", lw=0.6, label="Ridge (Std 5F)" if i == 0 else "")
         ax.barh(i + bh / 2, hv, bh, color=c_h, edgecolor="#1E293B", lw=0.6, label="1L-Linear HGT (Std 5F)" if i == 0 else "")
         ax.text(rv + 0.005, i - bh / 2, f"{rv:.4f}", va="center", ha="left", fontsize=7.1, fontweight="bold", color="#0F172A")
@@ -153,7 +156,7 @@ def build_fig2():
     ax.invert_yaxis()
     ax.set_xlim(0.12, 0.435)
     ax.set_xlabel("Macro NDCG@10 (Standard 5-Fold CV, N=297)")
-    ax.set_title("B. Zero-Confound Mechanism Decomposition (M1-M5)")
+    ax.set_title("B. Controlled Text Decomposition (M1-M5)")
     ax.grid(axis="x", ls="--", alpha=0.32)
     ax.set_axisbelow(True)
     ax.legend(loc="lower right", frameon=True, facecolor="white", framealpha=0.95, fontsize=7.2)
@@ -199,7 +202,7 @@ def build_fig2():
         fig.savefig(FIG_DIR / f"{stem}.pdf", dpi=300, bbox_inches="tight", facecolor="white")
         fig.savefig(FIG_DIR / f"{stem}.png", dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    print("Saved crisp unified v1.3 Main Fig. 2 (fig3_ablation_counterfactual.pdf & .png)")
+    print("Saved crisp unified v1.4 Main Fig. 2 (fig3_ablation_counterfactual.pdf & .png)")
 
 
 if __name__ == "__main__":

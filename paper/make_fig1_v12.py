@@ -161,7 +161,7 @@ def build_fig1():
 
     # Mechanism & Frozen Embedder Strip
     rbox(ax, 3.70, 0.22, 3.36, 0.74, fc="#F5F3FF", ec="#7C3AED", lw=1.0, r=0.10, zorder=3)
-    ax.text(5.38, 0.74, "Zero-Confound Controls: M1-M5 (0% Leak)", fontsize=7.2, fontweight="bold", color="#5B21B6", ha="center", va="center", zorder=5)
+    ax.text(5.38, 0.74, "Text Controls: M1-M5 (Scrubbed / Swapped)", fontsize=7.1, fontweight="bold", color="#5B21B6", ha="center", va="center", zorder=5)
     ax.text(5.38, 0.42, "Frozen text-embedding-v4 -> 1024-d e_p, e_d", fontsize=7.1, fontweight="bold", color="#1E293B", ha="center", va="center", zorder=5)
 
     arr(ax, 5.38, 3.60, 5.38, 3.38, color=C_PURPLE, lw=1.3)
@@ -172,7 +172,7 @@ def build_fig1():
     rbox(ax, 7.60, 3.24, 4.22, 1.16, fc="#ECFDF5", ec="#059669", lw=1.45, r=0.12, zorder=3)
     ax.text(9.71, 4.18, "Linear Predictor: Multi-Output Ridge (No Graph)", fontsize=8.0, fontweight="bold", color="#065F46", ha="center", va="center", zorder=5)
     ax.text(9.71, 3.84, r"Fixed $\lambda=1.0$, L2-norm $e_p$ (solve=SVD verified)", fontsize=7.3, color="#1E293B", ha="center", va="center", zorder=5)
-    ax.text(9.71, 3.50, "Top small-N Cold-Start / Temporal NDCG@10 (0 unseen-D)", fontsize=7.1, fontweight="bold", color="#047857", ha="center", va="center", zorder=5)
+    ax.text(9.71, 3.50, "Top small-N Cold-Start & Temporal NDCG@10", fontsize=7.1, fontweight="bold", color="#047857", ha="center", va="center", zorder=5)
 
     # Middle block: Graph Predictor (1L-Linear HGT + Matched ZeroMP Control)
     rbox(ax, 7.60, 1.44, 4.22, 1.66, fc="white", ec="#D97706", lw=1.45, r=0.12, zorder=3)
@@ -180,7 +180,7 @@ def build_fig1():
     rbox(ax, 7.74, 2.18, 3.94, 0.56, fc="#FFFBEB", ec="#F59E0B", lw=0.90, r=0.08, zorder=4)
     ax.text(9.71, 2.46, r"$x_p^{(0)}=u_p+0.35\tilde{b}_p+0.35\phi_p(e_p)$ | 2-L 4-H HGT (vs ZeroMP)", fontsize=7.1, color="#1E293B", ha="center", va="center", zorder=5)
     rbox(ax, 7.74, 1.54, 3.94, 0.54, fc="#EFF6FF", ec="#3B82F6", lw=0.90, r=0.08, zorder=4)
-    ax.text(9.71, 1.81, "0.6 BPR + 0.4 BCE | Leads Warm & pure-DOID AUROC", fontsize=7.2, fontweight="bold", color="#1E3A8A", ha="center", va="center", zorder=5)
+    ax.text(9.71, 1.81, "0.6 BPR + 0.4 BCE | Warm & 1,168-DOID AUROC", fontsize=7.2, fontweight="bold", color="#1E3A8A", ha="center", va="center", zorder=5)
 
     # Bottom block: Secondary Extension + Herb-IDF kNN
     rbox(ax, 7.60, 0.22, 4.22, 1.08, fc="#F8FAFC", ec="#64748B", lw=1.1, ls="--", r=0.12, zorder=3)
