@@ -66,6 +66,7 @@ R14 = ROOT / "results" / "stage14_multi_reviewer_revision"
 R15 = ROOT / "results" / "stage15_v12_revision"
 R16 = ROOT / "results" / "stage16_v13_revision"
 R17 = ROOT / "results" / "stage17_v14_revision"
+R18 = ROOT / "results" / "stage18_v15_revision"
 PAPER = ROOT / "paper"
 
 PREPRINT_RE = re.compile(
@@ -582,25 +583,27 @@ def verify_structured_latex() -> None:
         "stage12b\\_frozen", "stage12b_frozen", "API-fix restored",
         "1,749 DOID", "1,749-DOID", "1749 DOID", "Stage 14 Strengthening",
         "Zero-Confound", "zero-confound", "0% Leak", "Pure Mech",
-        "339 p.", "0.9081", "0.8909", "v1.3-jbhi",
+        "339 p.", "0.9081", "0.8909", "v1.3-jbhi", "v1.4-jbhi",
     ]
     for bad in banned:
         if bad in main_tex or bad in supp_tex:
             fail(f"Forbidden stale/hallucinated string found in LaTeX: {bad!r}")
     if any(ord(c) > 127 for c in main_tex) or any(ord(c) > 127 for c in supp_tex):
         fail("Non-ASCII character found in main_jbhi.tex or supplementary_jbhi.tex!")
-    if "stage17_m1_m5_verified_texts.jsonl" not in supp_tex:
-        fail("Supplementary missing stage17_m1_m5_verified_texts.jsonl reference!")
+    if "stage17_m1_m5_verified_texts.jsonl" not in supp_tex or "PROMPTS_AND_PROTOCOLS.md" not in supp_tex:
+        fail("Supplementary missing stage17_m1_m5_verified_texts.jsonl or PROMPTS_AND_PROTOCOLS.md reference!")
+    if not (ROOT / "PROMPTS_AND_PROTOCOLS.md").exists():
+        fail("Missing PROMPTS_AND_PROTOCOLS.md in release package!")
     bib_txt = (PAPER / "references.bib").read_text(encoding="utf-8")
     bib_keys = set(re.findall(r"@\w+\{([^,\s]+),", bib_txt))
     cited_keys = {k.strip() for m in re.finditer(r"\\cite[a-z]*\{([^}]+)\}", main_tex) for k in m.group(1).split(",")}
-    if bib_keys != cited_keys or len(bib_keys) != 34:
+    if bib_keys != cited_keys or len(bib_keys) != 36:
         fail(f"BibTeX mismatch: bib={len(bib_keys)}, cited={len(cited_keys)}, diff={bib_keys ^ cited_keys}")
 
-    # 2. Structured row-level assertions on Main Table I & Table II (v1.4 Tie-Aware Cross-Architecture Matrix + Strict M3/M5)
+    # 2. Structured row-level assertions on Main Table I & Table II (v1.5 Tie-Aware Cross-Architecture Matrix + Strict M3/M5)
     m_t1 = re.search(r"\\label\{tab:dataset\}.*?\\end\{tabular\}", main_tex, re.S)
-    if not m_t1 or "408 p." not in m_t1.group(0):
-        fail("Main Table I Cold-Disease exact 408-pair check failed!")
+    if not m_t1 or "408 p." not in m_t1.group(0) or "3,662 links" not in m_t1.group(0):
+        fail("Main Table I Cold-Disease 408-pair / 3,662 full-source link check failed!")
 
     m_t2 = re.search(r"\\label\{tab:unified_summary\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t2:
@@ -985,6 +988,134 @@ def verify_structured_latex() -> None:
         "Uncapped 1,911 5F Ridge 0.3580 vs 0.3012 & HGT 0.2625 vs 0.2237)"
     )
 
+    # 2f. Verify Stage 18 (v1.5): Direct Raw-Score Tie-Aware Ridge, Cross-Split Strict-58, Cold-D 1L-Linear HGT,
+    #     297-Formula Recognition, Extra-23 CS-466, & Gen-3 Disjoint Stratified 4-Arm External Audit!
+    z18_f32 = np.load(R18 / "stage18a_ridge_raw_scores_f32.npz")
+    p_to_row18 = {int(p): i for i, p in enumerate(z18_f32["labeled_p_indices"])}
+
+    def eval_raw_ridge_exact(raw_mat: np.ndarray, sp_list: list[dict], subset_te: dict[int, set[int]] | None = None, d_subset: list[int] | None = None) -> tuple[float, float, float]:
+        nd_vals, ap_vals, auc_vals = [], [], []
+        if subset_te is not None:
+            for p_id, ds in sorted(subset_te.items()):
+                if not ds:
+                    continue
+                sc = raw_mat[p_to_row18[p_id]].astype(np.float64)
+                pos = sorted(ds)
+                auc, ap, nd = _tie_aware_metrics(sc, pos)
+                nd_vals.append(nd); ap_vals.append(ap); auc_vals.append(auc)
+        else:
+            for sp in sp_list:
+                for k, ds in sp["test"].items():
+                    if not ds:
+                        continue
+                    p_id = int(k)
+                    sc = raw_mat[p_to_row18[p_id]].astype(np.float64)
+                    if d_subset is not None:
+                        dmap = {orig: idx for idx, orig in enumerate(d_subset)}
+                        sc = sc[d_subset]
+                        pos = sorted(dmap[d] for d in ds)
+                    else:
+                        pos = sorted(ds)
+                    auc, ap, nd = _tie_aware_metrics(sc, pos)
+                    nd_vals.append(nd); ap_vals.append(ap); auc_vals.append(auc)
+        return float(np.mean(nd_vals)), float(np.mean(ap_vals)), float(np.mean(auc_vals))
+
+    # (a) Direct raw-score verification of Std5F (1749 + Pure-1168 DOID), Fam5F s101, & StrictNoGiant82!
+    r_std_nd, r_std_ap, r_std_auc = eval_raw_ridge_exact(z18_f32["raw_Std5F__B2_WholeFull"], folds)
+    _, _, r_doid_auc = eval_raw_ridge_exact(z18_f32["raw_Std5F__B2_WholeFull"], folds, d_subset=doid_idx_arr)
+    r_fam_nd, _, _ = eval_raw_ridge_exact(z18_f32["raw_Fam5F_s101__B2_WholeFull"], fam_folds)
+    ng_te = {int(k): set(ds) for f in fam_folds[1:] for k, ds in f["test"].items() if ds}
+    r_ng_b2, _, _ = eval_raw_ridge_exact(z18_f32["raw_StrictNoGiant82__B2_WholeFull"], [], subset_te=ng_te)
+    r_ng_a1u, _, _ = eval_raw_ridge_exact(z18_f32["raw_StrictNoGiant82__A1_untrunc"], [], subset_te=ng_te)
+    for nm, got, exp in [
+        ("RawStd5F_B2_NDCG", r_std_nd, 0.3512), ("RawStd5F_B2_AUROC1749", r_std_auc, 0.9051),
+        ("RawStd5F_B2_AUROC1168", r_doid_auc, 0.8988), ("RawFam5F_B2_NDCG", r_fam_nd, 0.3365),
+        ("RawNoGiant82_B2", r_ng_b2, 0.3204), ("RawNoGiant82_A1u", r_ng_a1u, 0.2742),
+    ]:
+        if abs(got - exp) > 0.0002:
+            fail(f"Stage 18A raw float32 Ridge mismatch on {nm}: got {got:.4f}, exp {exp}")
+
+    # (b) Cross-split Strict-58 (164 dual_orig_empirical pairs) direct raw-score verification across all 4 splits!
+    strict58_te = defaultdict(set)
+    for r in cs466_rows:
+        if r["dual_orig_empirical"] == "True":
+            strict58_te[int(r["p_idx"])].add(int(r["d_idx"]))
+    if len(strict58_te) != 58 or sum(len(v) for v in strict58_te.values()) != 164:
+        fail("Strict-58 set reconstruction failed!")
+    for sp_tag, exp_b2, exp_a1u in [
+        ("CS", 0.3352, 0.3372), ("Std5F", 0.3502, 0.3138),
+        ("SourceDisj5F", 0.3600, 0.3306), ("Uncapped1911_5F", 0.3483, 0.3108),
+    ]:
+        g_b2, _, _ = eval_raw_ridge_exact(z18_f32[f"raw_{sp_tag}__B2_WholeFull"], [], subset_te=strict58_te)
+        g_a1, _, _ = eval_raw_ridge_exact(z18_f32[f"raw_{sp_tag}__A1_untrunc"], [], subset_te=strict58_te)
+        if abs(g_b2 - exp_b2) > 0.0002 or abs(g_a1 - exp_a1u) > 0.0002:
+            fail(f"Stage 18A Strict-58 raw mismatch on {sp_tag}: B2={g_b2:.4f}/{exp_b2}, A1u={g_a1:.4f}/{exp_a1u}")
+
+    # (c) Cold-Disease newly evaluated 3-seed 1L-Linear HGT (44 unseen DOIDs, 184P, 408p) direct verification (both unmasked 1,749 & train/val-masked)!
+    z18_cd = np.load(R18 / "stage18a_cold_d_1l_linear_ranks_int16.npz")
+    p_to_cd18 = {int(p): i for i, p in enumerate(z18_cd["labeled_p_indices"])}
+    for cd_key, exp_unmask, exp_masked in [
+        ("cold_d_1l_linear__B2_WholeFull", 0.8975, 0.9001),
+        ("cold_d_1l_linear__A1_untrunc", 0.8976, 0.9002),
+    ]:
+        rk_cd = z18_cd[cd_key]
+        u_aucs, m_aucs, cd_r10s = [], [], []
+        for pi, pos_ds in sorted(cd_by_p.items()):
+            pos_list = sorted(pos_ds)
+            mask_trva = sorted(all_by_p[pi] - pos_ds)
+            r_p = rk_cd[:, p_to_cd18[pi], :]
+            kept_m = np.delete(r_p, mask_trva, axis=1) if mask_trva else r_p
+            m_pos = len(pos_list)
+            su, sm, sr10 = [], [], []
+            for s in range(rk_cd.shape[0]):
+                pr_u = np.sort(r_p[s, pos_list])
+                su.append(float(1.0 - np.mean(pr_u - np.arange(m_pos)) / (r_p.shape[1] - m_pos)))
+                pr_m = np.sort([int(np.sum(kept_m[s] < r_p[s, d])) for d in pos_list])
+                sm.append(float(1.0 - np.mean(pr_m - np.arange(m_pos)) / (kept_m.shape[1] - m_pos)))
+                sr10.append(float(np.mean(pr_m < 10)))
+            u_aucs.append(float(np.mean(su))); m_aucs.append(float(np.mean(sm))); cd_r10s.append(float(np.mean(sr10)))
+        if abs(float(np.mean(u_aucs)) - exp_unmask) > 0.0003 or abs(float(np.mean(m_aucs)) - exp_masked) > 0.0003 or float(np.mean(cd_r10s)) != 0.0:
+            fail(f"Stage 18A Cold-D 1L-Linear HGT mismatch on {cd_key}: unmask={np.mean(u_aucs):.4f}/{exp_unmask}, mask={np.mean(m_aucs):.4f}/{exp_masked}, r10={np.mean(cd_r10s)}")
+
+    # (d) 297-Formula Top-1/Top-5 Recognition + Extra-23 Audit + Gen-3 Disjoint Stratified 4-Arm Audit!
+    rec_rows = [json.loads(l) for l in (R18 / "stage18b_recog297_qwen4max.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    n_t1_rec = sum(1 for r in rec_rows if r["top1"])
+    n_t5_rec = sum(1 for r in rec_rows if r["top5"])
+    if (len(rec_rows), n_t1_rec, len(rec_rows) - n_t1_rec, n_t5_rec) != (297, 204, 93, 233):
+        fail(f"Stage 18B 297-formula recognition mismatch: {(len(rec_rows), n_t1_rec, n_t5_rec)}")
+    s18b = json.loads((R18 / "stage18b_results.json").read_text(encoding="utf-8"))
+    if s18b["extra_23_cs466_audit"]["n_upgraded_dual_orig_empirical"] != 2:
+        fail("Stage 18B Extra-23 upgrade count mismatch!")
+
+    g3_nom = json.loads((R18 / "stage18c_gen3_frozen_4arm_nominations.json").read_text(encoding="utf-8"))
+    g3_led = load_tsv(R18 / "stage18c_gen3_study_ledger.tsv")
+    g3_res = json.loads((R18 / "stage18c_results.json").read_text(encoding="utf-8"))
+    dev30_ps = set(json.loads((R12 / "frozen_4arm_top10_and_243_status.json").read_text(encoding="utf-8"))["cohort_p_idx"])
+    g3_ps = set(g3_nom["cohort_p_idx"])
+    if len(g3_ps) != 30 or len(g3_ps & dev30_ps) != 0 or len(g3_nom["cohort_unrec_p_idx"]) != 15 or len(g3_nom["cohort_rec_p_idx"]) != 15:
+        fail("Gen-3 disjoint cohort check failed!")
+    # Verify 0 direct <=2022 violations under updated 1,911-pair DB!
+    le2022_1911 = {(pid2idx[r["prescription_id"]], int(r["disease_idx"])) for r in unc_rows if int(r["first_year"]) <= 2022}
+    g3_orig_pairs = {(int(r["p_idx"]), int(r["d_idx"])) for r in g3_led if r["dual_orig"] == "True"}
+    g3_all_pairs = {(int(r["p_idx"]), int(r["d_idx"])) for r in g3_led}
+    if any(PREPRINT_RE.search(r["study_id"]) for r in g3_led):
+        fail("Preprint leaked into Gen-3 qualifying ledger!")
+    for arm_k, exp_orig, exp_all in [("HGT_B2", 28, 32), ("Ridge_B2", 26, 31), ("Herb_kNN", 23, 26), ("Ridge_A1u", 21, 25)]:
+        arm_set = {(int(p), int(d)) for p, ds in g3_nom["arms_top10"][arm_k].items() for d in ds}
+        if len(arm_set) != 300 or len(arm_set & le2022_1911) != 0:
+            fail(f"Gen-3 arm {arm_k} slot count or <=2022 masking violation!")
+        if (len(arm_set & g3_orig_pairs), len(arm_set & g3_all_pairs)) != (exp_orig, exp_all):
+            fail(f"Gen-3 arm {arm_k} hit mismatch: got {(len(arm_set & g3_orig_pairs), len(arm_set & g3_all_pairs))}, exp {(exp_orig, exp_all)}")
+    if g3_res["s8_rebuilt_833_random30"]["counts"].get("prior_orig_empirical_pre2023", 0) != 1:
+        fail(f"Rebuilt-833 S8 provenance audit count mismatch: {g3_res['s8_rebuilt_833_random30']['counts']}")
+
+    ok(
+        "Tier 2f: Stage 18 (v1.5) direct raw-score & audit verification PASSED "
+        "(Raw f32 Ridge Std5F 0.3512/0.8988, Fam5F 0.3365, NoGiant82 0.3204 vs 0.2742, "
+        "Strict-58 4-split exact; Cold-D 1L-Lin HGT 0.8975/0.8976 R@10=0; "
+        "Recog297 204/93; Extra-23 2/23; Gen-3 Disjoint 4-Arm 0-overlap/0-viol. 28/26/23/21 orig; S8-833 1/30)"
+    )
+
     # 3. Structured row-level assertions on Table S8 (tab:S8_retro) — ALL 10 real random-30 + 5 showcase PMIDs!
     m_s8 = re.search(r"\\label\{tab:S8_retro\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s8:
@@ -999,16 +1130,16 @@ def verify_structured_latex() -> None:
         if pmid not in s8_tbl:
             fail(f"Missing live-verified real PMID {pmid} in Table S8!")
 
-    # 4. Structured assertions on Table S4 (Cold-D 408p, Full .0104/.0104, NoBias 0.8954, tie-aware Ridge 0.4859 / kNN 0.4575) & Table S5
+    # 4. Structured assertions on Table S4 (Cold-D 408p, 1L-Linear HGT .8975/.8976, Full .0104/.0104, NoBias 0.8954, tie-aware Ridge 0.4859 / kNN 0.4575) & Table S5
     m_s4 = re.search(r"\\label\{tab:S4_tiers_coldd\}.*?\\end\{tabular\}", supp_tex, re.S)
-    if not m_s4 or "408p" not in m_s4.group(0) or ".0104/.0104" not in m_s4.group(0) or "0.4859" not in m_s4.group(0) or "0.4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0):
-        fail("Supplementary Table S4 Cold-Disease 408p / .0104/.0104 / tie-aware check failed!")
+    if not m_s4 or "408p" not in m_s4.group(0) or ".0104/.0104" not in m_s4.group(0) or ".8975" not in m_s4.group(0) or "0.4859" not in m_s4.group(0) or "0.4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0):
+        fail("Supplementary Table S4 Cold-Disease 408p / 1L-Linear .8975 / .0104/.0104 / tie-aware check failed!")
 
     m_s5 = re.search(r"\\label\{tab:S5_stage9\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s5:
         fail("Could not parse Supplementary Table S5")
     s5_tbl = m_s5.group(0)
-    for tok in ["686 pairs, 13 NCT", "55/158", "36 vs 20", "0.0231", "28 / 20", "12 vs 7", "38 vs 21", "31 vs 17", "46v25 / 4v2", "8 vs 7", "8 vs 4", "17 vs 16"]:
+    for tok in ["686 pairs, 13 NCT", "55/158", "36 vs 20", "0.0231", "28 / 20", "12 vs 7", "38 vs 21", "31 vs 17", "46v25 / 4v2", "8 vs 7", "8 vs 4", "17 vs 16", "28/300", "26/300", "23/300", "21/300"]:
         if tok not in s5_tbl:
             fail(f"Missing reconciled token {tok!r} in Table S5!")
 
@@ -1020,7 +1151,7 @@ def verify_structured_latex() -> None:
     if "__pycache__" in chk_txt or ".pyc" in chk_txt:
         fail("CHECKSUMS.sha256 contains unversioned .pyc / __pycache__ artifacts!")
 
-    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables I/II/III/S4/S5/S8 exact; 34/34 BibTeX; 0 stale strings; 0 .pyc)")
+    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables I/II/III/S4/S5/S8 exact; 36/36 BibTeX; 0 stale strings; 0 .pyc)")
 
 
 def main() -> None:
