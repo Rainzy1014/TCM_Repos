@@ -55,9 +55,12 @@ from stage8c_run_holistic_experiments import (
     paired_cluster_contrast,
 )
 
-ROOT = Path(__file__).resolve().parent.parent
+import os
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parent.parent)))
 PROC_DIR = ROOT / "data/processed"
 RELEASE_DIR = ROOT / "submission_package/09_Code_Release_Clean"
+if not (RELEASE_DIR / "results/stage12_round2_revision").exists():
+    RELEASE_DIR = ROOT
 OUT_DIR = ROOT / "results/stage13_round3_revision"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 B2_UNTRUNC_PT = PROC_DIR / "stage13_b2_untrunc_qwen4_max.pt"

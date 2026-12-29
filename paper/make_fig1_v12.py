@@ -14,6 +14,7 @@ Clean, wide-format, publication-grade 4-panel workflow matching Section II.B:
 Designed for 0.98\\textwidth in IEEE JBHI (8.5-10 pt effective print size, zero docking clutter).
 """
 
+import os
 from pathlib import Path
 import numpy as np
 import matplotlib
@@ -21,7 +22,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle, RegularPolygon, Rectangle
 
-FIG_DIR = Path("/Users/rainzy/tcm-comm-hgt/paper/figures")
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1])))
+FIG_DIR = ROOT / "paper/figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({
@@ -88,7 +90,7 @@ def build_fig1():
     header(ax, 3.54, 4.74, 3.68, "b", "Controlled Text Inputs", C_PURPLE)
 
     rbox(ax, 7.44, 0.10, 4.54, 4.90, fc="#FFFDF7", ec="#F59E0B", lw=1.25, r=0.16, zorder=1)
-    header(ax, 7.44, 4.74, 4.54, "c", "Primary 1L-Linear HGT + Ext.", C_AMBER)
+    header(ax, 7.44, 4.74, 4.54, "c", "Cross-Architecture Predictors", C_AMBER)
 
     rbox(ax, 12.20, 0.10, 3.10, 4.90, fc="#F4FBF7", ec="#86EFAC", lw=1.15, r=0.16, zorder=1)
     header(ax, 12.20, 4.74, 3.10, "d", "Evaluation & Audits", C_GREEN)
@@ -159,55 +161,46 @@ def build_fig1():
 
     # Mechanism & Frozen Embedder Strip
     rbox(ax, 3.70, 0.22, 3.36, 0.74, fc="#F5F3FF", ec="#7C3AED", lw=1.0, r=0.10, zorder=3)
-    ax.text(5.38, 0.74, "Mechanism: B1 (Mech) | B2-RolePerm", fontsize=7.4, fontweight="bold", color="#5B21B6", ha="center", va="center", zorder=5)
+    ax.text(5.38, 0.74, "Zero-Confound Controls: M1-M5 (0% Leak)", fontsize=7.2, fontweight="bold", color="#5B21B6", ha="center", va="center", zorder=5)
     ax.text(5.38, 0.42, "Frozen text-embedding-v4 -> 1024-d e_p, e_d", fontsize=7.1, fontweight="bold", color="#1E293B", ha="center", va="center", zorder=5)
 
     arr(ax, 5.38, 3.60, 5.38, 3.38, color=C_PURPLE, lw=1.3)
     arr(ax, 3.34, 3.98, 3.68, 3.98, color=C_NAVY, lw=1.5)
 
-    # ── PANEL c: Primary 1L-Linear HGT + Secondary CommTCM-LLM Extension ──
-    # Primary box (Top 65% of Panel c!)
-    rbox(ax, 7.60, 1.66, 4.22, 2.74, fc="white", ec="#D97706", lw=1.5, r=0.12, zorder=3)
-    ax.text(9.71, 4.18, "Primary Model: 1L-Linear HGT + LLM", fontsize=8.8, fontweight="bold", color="#92400E", ha="center", va="center", zorder=5)
+    # ── PANEL c: Cross-Architecture Predictors (Ridge, Matched ZeroMP, 1L-Linear HGT, Secondary Ext.) ──
+    # Top block: Linear Predictor (Closed-Form Multi-Output Ridge)
+    rbox(ax, 7.60, 3.24, 4.22, 1.16, fc="#ECFDF5", ec="#059669", lw=1.45, r=0.12, zorder=3)
+    ax.text(9.71, 4.18, "Linear Predictor: Multi-Output Ridge (No Graph)", fontsize=8.0, fontweight="bold", color="#065F46", ha="center", va="center", zorder=5)
+    ax.text(9.71, 3.84, r"Fixed $\lambda=1.0$, L2-norm $e_p$ (solve=SVD verified)", fontsize=7.3, color="#1E293B", ha="center", va="center", zorder=5)
+    ax.text(9.71, 3.50, "Top small-N Cold-Start / Temporal NDCG@10 (0 unseen-D)", fontsize=7.1, fontweight="bold", color="#047857", ha="center", va="center", zorder=5)
 
-    # Sub-block 1: Input fusion
-    rbox(ax, 7.74, 3.28, 3.94, 0.70, fc="#FFFBEB", ec="#F59E0B", lw=0.95, r=0.08, zorder=4)
-    ax.text(9.71, 3.76, "Node Init (p_drop = 0; 1-Layer Text Adapter)", fontsize=7.8, fontweight="bold", color="#78350F", ha="center", va="center", zorder=5)
-    ax.text(9.71, 3.46, r"$x_p^{(0)} = u_p + 0.35\,\tilde{b}_p + 0.35\,\mathrm{GELU}(\mathrm{LN}(W_p\,\mathrm{Drop}(e_p)))$",
-            fontsize=7.6, color="#1E293B", ha="center", va="center", zorder=5)
+    # Middle block: Graph Predictor (1L-Linear HGT + Matched ZeroMP Control)
+    rbox(ax, 7.60, 1.44, 4.22, 1.66, fc="white", ec="#D97706", lw=1.45, r=0.12, zorder=3)
+    ax.text(9.71, 2.90, "Graph Predictor: 1L-Linear HGT + ZeroMP Ctrl", fontsize=8.1, fontweight="bold", color="#92400E", ha="center", va="center", zorder=5)
+    rbox(ax, 7.74, 2.18, 3.94, 0.56, fc="#FFFBEB", ec="#F59E0B", lw=0.90, r=0.08, zorder=4)
+    ax.text(9.71, 2.46, r"$x_p^{(0)}=u_p+0.35\tilde{b}_p+0.35\phi_p(e_p)$ | 2-L 4-H HGT (vs ZeroMP)", fontsize=7.1, color="#1E293B", ha="center", va="center", zorder=5)
+    rbox(ax, 7.74, 1.54, 3.94, 0.54, fc="#EFF6FF", ec="#3B82F6", lw=0.90, r=0.08, zorder=4)
+    ax.text(9.71, 1.81, "0.6 BPR + 0.4 BCE | Leads Warm & pure-DOID AUROC", fontsize=7.2, fontweight="bold", color="#1E3A8A", ha="center", va="center", zorder=5)
 
-    # Sub-block 2: 2-layer 4-head HGT
-    rbox(ax, 7.74, 2.48, 3.94, 0.64, fc="#EFF6FF", ec="#3B82F6", lw=0.95, r=0.08, zorder=4)
-    ax.text(9.71, 2.94, "2-Layer, 4-Head HGT (dim = 64; Herb-IDF Prior)", fontsize=7.8, fontweight="bold", color="#1E3A8A", ha="center", va="center", zorder=5)
-    ax.text(9.71, 2.66, "Explicit LLM role bias OFF; Herb->Formula 0.5*idf_h", fontsize=7.4, color="#334155", ha="center", va="center", zorder=5)
-
-    # Sub-block 3: Final-layer scorer & loss
-    rbox(ax, 7.74, 1.78, 3.94, 0.56, fc="#ECFDF5", ec="#10B981", lw=0.95, r=0.08, zorder=4)
-    ax.text(9.71, 2.16, r"Score: $s(p,d) = (x_p^{(2)\top} x_d^{(2)})/\sqrt{64} + b_d$", fontsize=7.8, fontweight="bold", color="#065F46", ha="center", va="center", zorder=5)
-    ax.text(9.71, 1.91, "Loss: 0.6 BPR + 0.4 BCE (8 neg/pos; 15-ep val sel.)", fontsize=7.4, color="#334155", ha="center", va="center", zorder=5)
-
-    arr(ax, 9.71, 3.26, 9.71, 3.14, color="#334155", lw=1.2)
-    arr(ax, 9.71, 2.46, 9.71, 2.36, color="#334155", lw=1.2)
-
-    # Secondary Extension Box (Clearly separated dashed box below)
-    rbox(ax, 7.60, 0.22, 4.22, 1.24, fc="#F8FAFC", ec="#64748B", lw=1.1, ls="--", r=0.12, zorder=3)
-    ax.text(9.71, 1.24, "Secondary Extension: Multi-Scale CommTCM-LLM", fontsize=8.1, fontweight="bold", color="#334155", ha="center", va="center", zorder=5)
-    ax.text(9.71, 0.90, "+ 3-scale community anchors (H/I/T) + JK-Net concat", fontsize=7.5, color="#475569", ha="center", va="center", zorder=5)
-    ax.text(9.71, 0.64, "+ Explicit LLM edge role bias + ID-Drop (0.35) + InfoNCE", fontsize=7.5, color="#475569", ha="center", va="center", zorder=5)
-    ax.text(9.71, 0.38, "Role: PU AUROC sensitivity (Homology / Temporal)", fontsize=7.4, fontweight="bold", color="#475569", ha="center", va="center", zorder=5)
+    # Bottom block: Secondary Extension + Herb-IDF kNN
+    rbox(ax, 7.60, 0.22, 4.22, 1.08, fc="#F8FAFC", ec="#64748B", lw=1.1, ls="--", r=0.12, zorder=3)
+    ax.text(9.71, 1.08, "Secondary: CommTCM-LLM & Herb-IDF kNN", fontsize=7.9, fontweight="bold", color="#334155", ha="center", va="center", zorder=5)
+    ax.text(9.71, 0.76, "CommTCM: 3-scale anchors + role bias + InfoNCE (Cold-D AUC)", fontsize=7.0, color="#475569", ha="center", va="center", zorder=5)
+    ax.text(9.71, 0.44, "Herb-IDF kNN: full-train cosine similarity transfer baseline", fontsize=7.0, color="#475569", ha="center", va="center", zorder=5)
 
     # Arrows from b to c
-    arr(ax, 7.08, 2.82, 7.58, 3.60, color="#DC2626", lw=1.6)
-    arr(ax, 7.08, 1.62, 7.58, 3.45, color="#2563EB", lw=1.3, ls="--")
+    arr(ax, 7.08, 2.82, 7.58, 3.82, color="#059669", lw=1.5)
+    arr(ax, 7.08, 2.74, 7.58, 2.35, color="#DC2626", lw=1.5)
+    arr(ax, 7.08, 1.62, 7.58, 2.20, color="#2563EB", lw=1.2, ls="--")
 
-    # ── PANEL d: Multi-Split & Retrospective Evidence Audit ──
+    # ── PANEL d: Multi-Split & Retrospective Evidence Audit (100% Neutral Labels) ──
     cards_d = [
         (3.40, 1.00, "#ECFDF5", "#059669", "1. 5-Fold Cold-Start CV (297 P)",
-         "All 1,749 | Pure 1,168-DOID retrain\nEvidence-Source-Disjoint retrain"),
+         "Standard | Pure 1,168-DOID\nSource-Disjoint | Family <0.50"),
         (2.30, 0.98, "#EFF6FF", "#2563EB", "2. Audited Cold-Start & Twins",
          "100% CS-466 verbatim (164 orig.)\n896 twins (T514/T316; 3 cluster units)"),
         (1.22, 0.96, "#FFFBEB", "#D97706", "3. Uncapped Temporal (833 p.)",
-         "Full pagination on 26 capped P\nBeats per-herb & Herb-IDF kNN"),
+         "Full pagination on 26 capped P\nStratified: train-seen vs. unseen"),
         (0.22, 0.88, "#FDF2F8", "#BE123C", "4. 30x10 Retrospective Audit",
          "Gen-1 bilingual (686) & Gen-2 EN (2,175)\nExploratory pre-2023 omission recall"),
     ]

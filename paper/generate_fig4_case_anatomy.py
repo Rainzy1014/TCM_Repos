@@ -6,6 +6,7 @@ Dual twin-formula case analysis on Cold-Start (1L-Linear, 0%-missing-herb contro
 Compact 11.6 x 4.45 inch canvas with crisp, zero-overlap typography.
 """
 
+import os
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
@@ -13,7 +14,7 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 import numpy as np
 
-ROOT = Path("/Users/rainzy/tcm-comm-hgt")
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1])))
 FIG_DIR = ROOT / "paper/figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -123,9 +124,9 @@ def plot_fig4_case_anatomy():
         col_line = "#059669" if good else "#DC2626"
         ax_a2.plot([rt, r2], [i, i], color=col_line, lw=2.0, alpha=0.9, zorder=2)
         ax_a2.scatter(rt, i, color="#059669", edgecolor="black", s=48, zorder=4,
-                      label="Shenqi (True CKD)" if i == 0 else "")
+                      label="Shenqi (Recorded CKD, model)" if i == 0 else "")
         ax_a2.scatter(r2, i, color="#F59E0B", marker="s", edgecolor="black", s=42, zorder=4,
-                      label="Qiju (Twin)" if i == 0 else "")
+                      label="Qiju (Unrecorded Twin)" if i == 0 else "")
         if rt <= r2:
             ax_a2.text(rt - 0.9, i, f"#{rt}", ha="right", va="center",
                        fontsize=7.9, fontweight="bold", color="#065F46")
@@ -143,11 +144,11 @@ def plot_fig4_case_anatomy():
                fontsize=7.8, fontweight="bold", color="#15803D")
     ax_a2.set_yticks(y_a)
     ax_a2.set_yticklabels([r[0] for r in ckd_ranks], fontsize=8.1)
-    ax_a2.set_ylim(len(ckd_ranks) - 0.35, -1.05)
-    ax_a2.set_xlim(0, 44)
+    ax_a2.set_ylim(len(ckd_ranks) + 0.55, -1.05)
+    ax_a2.set_xlim(0, 46)
     ax_a2.set_xlabel("CKD Rank (of 1,749 disease nodes; lower = better)", fontsize=8.4)
     ax_a2.grid(axis="x", ls="--", alpha=0.3)
-    ax_a2.legend(loc="lower right", fontsize=7.3, frameon=True, facecolor="white", framealpha=0.96)
+    ax_a2.legend(loc="lower right", fontsize=6.8, frameon=True, facecolor="white", framealpha=0.96, handletextpad=0.4)
 
     # ── Panel B Top Card ──
     ax_b1 = fig.add_subplot(gs[0, 1])

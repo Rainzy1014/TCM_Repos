@@ -19,19 +19,19 @@
 
 \begin{document}
 
-\title{Supplementary Material for ``Whole-Formula Versus Per-Herb Representations for Multi-Herb Prescription Repositioning: A Controlled Comparison and Retrospective Evidence Audit''}
+\title{Supplementary Material for ``Whole-Formula Versus Per-Herb Representations for Multi-Herb Prescription Repositioning: Cross-Architecture Comparison and Retrospective Evidence Audit''}
 
-\author{Run Zhu (Corresponding author; e-mail: rainzy1617234498@outlook.com)\\Beijing University of Agriculture, Beijing 102206, China\\Public Release: \url{https://github.com/Rainzy1014/TCM_Repos} (tag \texttt{v1.2-jbhi-submission})}
+\author{Run Zhu (Corresponding author; e-mail: rainzy1617234498@outlook.com)\\Beijing University of Agriculture, Beijing 102206, China\\Public Release: \url{https://github.com/Rainzy1014/TCM_Repos} (tag \texttt{v1.3-jbhi-submission})}
 
 \maketitle
 
 \section{Disease Namespaces, Evidence Recovery, \& Split Audits}
 All source databases, disease-namespace audits, uncapped evidence recovery, and split protocols are summarized below:
 \begin{itemize}
-    \item \textbf{Graph \& Disease Namespace Breakdown:} GB/T 31773-2015 (1,058) + ZhongyiGraph (236) = 1,294 prescriptions; 97.8\% herb alignment to 494 canonical herbs (384 SymMap v2.0 IDs; 380 bio-vectors); 1,756 ingredients; 16,186 targets; 184,092 STRING v12 human PPIs ($\ge 700$, Dec 2026); 30,607 Jensen DISEASES 2.0 edges (6,347 curated). Auditing \texttt{diseases.tsv} (1,749 nodes) confirms \textbf{1,168 DOID, 566 ICD10, 14 AmyCo, and 1 OMIM} entries; all 581 non-DOID entries plus 3 DOIDs (\texttt{DOID:0050747}, \texttt{0060963}, \texttt{12252}) store \texttt{disease\_name} $=$ identifier (584 rows). All 1,744 positive labels map to 219 named DOIDs. External 30-formula audits restrict candidates to \textbf{1,162 eligible DOIDs} (requiring \texttt{doid.obo} depth $\ge 2$ and excluding 6 generic umbrella roots), plus per-formula masking of $\le 2022$ uses and DOID relatives. Zero $P$--$D$ edges exist in graph topology.
+    \item \textbf{Graph \& Disease Namespace Breakdown:} GB/T 31773-2015 (1,058) + ZhongyiGraph (236) = 1,294 prescriptions; 97.8\% herb alignment to 494 canonical herbs (384 SymMap v2.0 IDs; 380 bio-vectors); 1,756 ingredients; 16,186 targets; 184,092 STRING v12 human PPIs ($\ge 700$, Dec 2026); 30,607 Jensen DISEASES 2.0 edges (6,347 curated). Auditing \texttt{diseases.tsv} (1,749 nodes) confirms \textbf{1,168 DOID, 566 ICD10, 14 AmyCo, and 1 OMIM} entries; all 581 non-DOID entries plus 3 DOIDs (\texttt{DOID:0050747}, \texttt{0060963}, \texttt{12252}) store \texttt{disease\_name} $=$ identifier (584 rows). All 1,744 positive labels map to 219 named DOIDs. DOID-restricted 5-fold retraining restricts negative sampling, validation, and ranking strictly to the 1,168 DOIDs while retaining the full molecular graph topology. External 30-formula audits restrict candidates to \textbf{1,162 eligible DOIDs} (\texttt{doid.obo} depth $\ge 2$, excluding 6 generic roots), plus per-formula masking of $\le 2022$ uses and DOID relatives. Zero $P$--$D$ edges exist in graph topology.
     \item \textbf{GB/T 31773 Schema Audit:} \texttt{SQL\_Source\_Code\_20190830.sql} records 0/8,478 non-NULL \texttt{Dosage} entries, while 41/1,085 GB/T formulas (33/1,058 in-graph; 9/288 labeled, incl.\ \textit{Xiao/Da/Huangqi Jianzhong Tang} [\textit{Yi Tang}]) place non-botanical ingredients in \texttt{Other\_Ingredients}.
-    \item \textbf{Complete Uncapped Evidence Recovery \& Source-Disjoint 5-Fold Splits:} Original harvesting stored $\le 5$ PMIDs and $\le 5$ NCTs per pair (omitting 360 pair--PMID links across 75/1,744 pairs; 80 across 17/466 CS pairs) and used \texttt{retmax=80} on PubMed (capping 26 prolific formulas: 505/1,744 pairs, 103/466 CS, 334/907 Temporal, 10/30 external; removing the non-\textit{in-silico} fallback loses 0/1,744 pairs). Full uncapped pagination across all 26 formulas (1986--2027) expands the corpus to 1,911 pairs ($+167$: 157 $\le 2022$) and shifts 86/907 Temporal pairs to $\le 2022$ (91/907 by earliest Electronic/PubDate), yielding rebuilt Temporal splits (PubDate: 949/129/833, 228$P$; Earliest: 952/131/828). Recovering all study IDs from both raw caches expands 2,908 listed links (2,065 studies) to \textbf{3,662 pair--study links across 2,576 unique studies} ($+360$ beyond 5-ID cap; $+394$ beyond 80-cap). Under complete IDs, original 5-fold overlap is 546/1,744 pairs (151/297$P$; listed overlap 491/1,744, 149$P$; connected components have a 139-formula giant component). Keeping the 5 test folds fixed and stripping all test study IDs from train/val (93--176 studies stripped/fold; 101--140 train pairs dropped/fold) retains \textbf{1,038 / 1,033 / 1,037 / 1,060 / 1,030} train pairs and 198--239 val pairs per fold with strictly zero shared study IDs.
-    \item \textbf{Twin Audit, CS-466 Audit, \& Cross-Audit Concordance:} Auditing 896 twin records (885 dual-judged; 11 \texttt{deepseek} \texttt{MISSING}; $\kappa=0.862$) yields 514 text-verified, 403 dual-empirical, and 316 strict original empirical (218 single-PMID; CS 114, Warm 89, Temp 241). Across 60 stratified pairs, Horvitz--Thompson validity is 64.9\% (95\% CI 48.7\%--79.9\%). Auditing all 466 CS pairs verbatim (606 PMIDs, 11 NCTs, 1,800-char abstract window, 0 API errors; $\kappa_{\text{emp}}=0.816$, $\kappa_{\text{orig}}=0.842$) yields 378 drop-88-wrong (70$P$), 214 dual-empirical (62$P$), and 164 strict original (58$P$: 141 both-animal, 17 both-human [14$P$], 6 level-discrepant; 149 same-supporting-ID [54$P$]). Across the 354 shared CS pairs (Table~S4 note), strict original counts are 114 (Stage 8) vs.\ 123 (Stage 14C) with 100 shared and 37 discordant (0 wrong$\leftrightarrow$strict flips); dual-wrong counts are 102 (Drop-102) vs.\ 69 (subset of Drop-88) with 62 shared.
+    \item \textbf{Complete Uncapped Evidence Recovery, Source-Disjoint 5F, \& Fresh Family-Grouped 5F:} Original harvesting stored $\le 5$ PMIDs and $\le 5$ NCTs/pair (omitting 360 links across 75/1,744 pairs) and used \texttt{retmax=80} on PubMed (capping 26 prolific formulas: 505/1,744 pairs, 334/907 Temporal, 10/30 external; removing the non-\textit{in-silico} fallback loses 0/1,744 pairs). Full uncapped pagination (1986--2027) expands the corpus to 1,911 pairs ($+167$: 157 $\le 2022$), shifts 86/907 Temporal pairs to $\le 2022$ (91/907 by earliest date), and yields rebuilt Temporal splits (PubDate: 949/129/833, 228$P$ = 156 train-seen [715p], 72 train-unseen [118p], 64 neither train- nor val-seen [103p]; Earliest: 952/131/828). Recovering all study IDs expands 2,908 listed links to \textbf{3,662 pair--study links across 2,576 studies}. Standard 5-fold CV has 193 train, 44--45 val, and 59--60 test formulas/fold (pairwise train-set overlap \textbf{58.5\%--63.2\%} [113--122/193]; train+val pool overlap 74.7\%--75.2\%); complete study IDs overlap across 546/1,744 pairs (151/297$P$; listed 491/1,744). Stripping all test study IDs from train/val per fold retains \textbf{1,038/1,033/1,037/1,060/1,030} train pairs with zero shared study IDs. Fresh \textbf{Family-Grouped 5-Fold splits} cluster all 297 labeled formulas at Herb Jaccard $\ge 0.50$ into 186 components (largest $=82$, isolated in fold 0; fold sizes 82/54/54/54/53; max cross-fold Jaccard $0.4737 < 0.50$; 3 random seeds [101, 202, 303] for Ridge and seed 101 for GPU HGT/ZeroMP).
+    \item \textbf{Twin Audit, CS-466 Audit, \& Cross-Audit Concordance:} Auditing 896 twin records (885 dual-judged; 11 \texttt{deepseek} \texttt{MISSING}; $\kappa{=}0.862$) yields 514 text-verified, 403 dual-empirical, and 316 strict original empirical (CS 114, Warm 89, Temp 241; 60-pair Horvitz--Thompson validity 64.9\%, CI 48.7\%--79.9\%). Auditing all 466 CS pairs verbatim (606 PMIDs, 11 NCTs, 1,800-char abstract window, 0 API errors; $\kappa_{\text{orig}}{=}0.842$) yields 378 drop-88-wrong (70$P$), 214 dual-empirical (62$P$), and 164 strict original (58$P$: 141 both-animal, 17 both-human [14$P$], 6 discrepant; 149 same-ID [54$P$]). Across 354 shared CS pairs (Table~S4 note), strict original counts are 114 (Stage 8) vs.\ 123 (Stage 14C) with 100 shared, 37 discordant, and 0 wrong$\leftrightarrow$strict flips.
 \end{itemize}
 
 \begin{figure*}[t]
@@ -41,24 +41,24 @@ All source databases, disease-namespace audits, uncapped evidence recovery, and 
     \label{fig:S1_dataset}
 \end{figure*}
 
-\section{Controls, Baselines, Adjudication, \& Offline Reproducibility}
-Masked-name LLM extraction ($T=0.1$) strips formula names, source books, and diseases; role scores $r_{h,p}=0.55\,b_{\text{role}}+0.45\,w_{h,p}$ (96.5\%--96.7\% edge coverage) weight only $\mathbf{M}_{PH}$ in secondary \texttt{CommTCM-LLM} and are turned off ($\alpha_{\text{role}}=0$) in primary \texttt{1L-Linear WholeFull B2}.
+\section{Controls, Predictors, \& Portable Offline Verification}
+Masked-name LLM extraction ($T{=}0.1$) strips formula names, source books, and diseases; role scores $r_{h,p}=0.55\,b_{\text{role}}+0.45\,w_{h,p}$ (96.5\%--96.7\% coverage) weight only $\mathbf{M}_{PH}$ in secondary \texttt{CommTCM-LLM} and are off ($\alpha_{\text{role}}{=}0$) in \texttt{1L-Linear HGT}.
 
-\textbf{Zero-Drop Per-Herb \& Mechanism Controls:} Budgeting every canonical herb name and core efficacy clause verifies \textbf{0/1,294 missing canonical herbs} across 5,176 per-herb texts (\texttt{A1-cov-mech} 106.2c, \texttt{A1-cov-full} 153.2c, \texttt{A1-cov-rand} 153.5c, \texttt{A1-untrunc} 219.5c) and \texttt{B2-untrunc} (202.3c). For set aggregation over isolated herb embeddings, we test \texttt{A2-MeanPool}, \texttt{A2-AttnPool}, and 2-layer 4-head \texttt{A2-SetTransformer}. Mechanism controls add \texttt{B1-PureMech} (124.4c, macro mechanism only), \texttt{B2-RolePerm} (192.62c vs.\ \texttt{B2} 192.60c; deranged within-formula roles across 1,282 formulas and random in-formula synergy pairs across 1,154 formulas), and \texttt{B2-untrunc-UnknownRole} (replacing default \textit{Zuo} on 12 formulas / 336 edges [2 labeled] with ``unknown role'').
+\textbf{Zero-Drop Per-Herb \& Five Zero-Confound Mechanism Controls (\texttt{M1}--\texttt{M5}):} Budgeting every canonical herb name and core clause verifies \textbf{0/1,294 missing canonical herbs} across 5,176 per-herb texts (\texttt{A1-cov-mech} 106.2c, \texttt{A1-cov-full} 153.2c, \texttt{A1-cov-rand} 153.5c, \texttt{A1-untrunc} 219.5c) and \texttt{B2-untrunc} (202.3c; replacing default \textit{Zuo} on 12 missing-role formulas [2 labeled] with ``unknown role'' yields 5F $0.2588$ vs.\ $0.2584$). Auditing legacy \texttt{B1} exposed canonical herb names in 723/1,294 formulas (175/297 labeled) and role terms in 95/1,294, while legacy pair permutation altered explicit herb sets in 396/1,294 (68/297 labeled). Stage 16C constructs five programmatically verified controls embedded via \texttt{text-embedding-v4}: \texttt{M1} (rewriting 783 summaries to \textbf{0/1,294 canonical herb names and 0/1,294 role terms}, 121.65c), \texttt{M2} (pure within-top-8 role derangement across 1,282 formulas; 0 herb-set changes, 0 length diff), \texttt{M3} (pure within-top-8 pair permutation across 1,154 formulas; 0 outside herbs), \texttt{M4} (deleting macro mechanism; 68.18c), and \texttt{M5} (swapping a length-matched donor mechanism with mean Jaccard $0.0052$, mean length diff $2.15$c, 193.45c).
 
-\textbf{Baselines \& Adjudication:} \texttt{Herb-IDF kNN} sums IDF cosine weights over all training formulas without fixed-$k$ truncation ($+10^{-6}\bar{y}_d$). \texttt{TCMM}-Inspired propagates 5-layer IDF paths ($P\!\to\!H\!\to\!I\!\to\!T$, 1/2-hop PPI) with 64-d SVD + $0.35\times$ residual IDs under identical 0.6 BPR + 0.4 BCE loss (50\% training-active semi-hard + 50\% uniform negatives). Under blinded adjudication ($T=0.0$), both \texttt{qwen4-max} and \texttt{deepseek-v3} must agree \texttt{qualifying=True}; preprints are excluded deterministically and API errors hard-blocked (\texttt{assert=0}).
+\textbf{Cross-Architecture Predictors \& Exact Implementation Details:} (1) \textbf{Multi-Output Ridge} uses fixed $\lambda{=}1.0$ on L2-normalized inputs, verified to $<10^{-8}$ between dual linear solve and SVD across all splits (unseen Cold-Disease columns receive exact score $0.0$, giving AUROC $0.5000$ and Recall@10 $0.0$). (2) \textbf{\texttt{1L-Linear HGT}} uses zero-centered standardized $\tilde{\text{idf}}_h$ from $\log((1+|\mathcal{V}_P|)/(1+\deg_P(h)))$ with per-head relation scaling, 8 negatives/positive (50\% uniform over training-active diseases + 50\% uniform over the active candidate universe, excluding known positives of $p$); 3-seed SD reflects downstream training variance only. Matched \textbf{\texttt{ZeroMP-1L}} sets $L{=}0$ HGT layers while keeping every other tensor, parameter, loss, and sampler identical; \textbf{\texttt{NoID}} zeroes $\mathbf{u}_p$. (3) \textbf{\texttt{Herb-IDF kNN}} uses $1+\log((1+|\mathcal{V}_P|)/(1+\deg_P(h)))$ cosine weights over all training formulas ($+10^{-6}\bar{y}_d$). (4) Secondary \textbf{\texttt{CommTCM-LLM}} adds 3-scale community anchors, JK-Net concat, explicit role bias, ID-drop $0.35$, and InfoNCE.
 
-\textbf{Offline Verification, Public Templates, \& Upstream Inputs:} Release \texttt{TCM\_Repos} (tag \texttt{v1.2-jbhi-submission}) archives frozen three-seed rankings (including Stage 14B 5-fold/uncapped-Temporal and Stage 15 pure-1,168-DOID, source-disjoint, mechanism-control, and Warm \texttt{1L-Linear B2} rank packs), candidate lists, evidence ledgers, copyright-safe blinded human-audit templates (\path{BLIND_HUMAN_AUDIT_WORKBOOK_CS100_PUBLIC.tsv} and \path{BLIND_HUMAN_AUDIT_PRIORITY_114_PUBLIC.tsv} [37 discordant + 77 external original hits], omitting copyrighted publisher abstracts and keeping private keys outside the public repo), and \path{verify_all_tables_offline.py} (Python 3 + NumPy; zero GPU/network/API keys). Full upstream retraining from scratch additionally requires locally regenerated Stage-8 (\path{stage8_holistic_controls_qwen4_max.pt}), Stage-13 (\path{stage13_b2_untrunc_qwen4_max.pt}), Stage-15C (\path{stage15c_mechanism_controls_qwen4_max.pt}) embedding tensors and raw PubMed/ClinicalTrials JSON caches via the included \path{pipeline/01--04} and \path{src/stage2--15} reference scripts.
+\textbf{Portable Release \& Offline Verification:} Release \texttt{TCM\_Repos} (tag \texttt{v1.3-jbhi-submission}) removes all hardcoded host paths across all included \texttt{src/}, \texttt{pipeline/}, and \texttt{paper/} scripts (including \path{stage8a_herb_additive_text.py} and \path{stage16*.py}), archives all frozen rank packs (Stages 12--16, including Ridge, \texttt{ZeroMP-1L}/\texttt{NoID}, source-disjoint \texttt{SetTransformer}, family-grouped $<0.50$, and \texttt{M1}--\texttt{M5}), copyright-safe blinded audit templates (\path{CS100_PUBLIC}, \path{PRIORITY_114_PUBLIC}; private keys excluded), and \path{verify_all_tables_offline.py} (Python 3 + NumPy; zero GPU/network/API keys). Full upstream retraining from scratch requires regenerating local embedding tensors (\path{stage8}, \path{stage13}, \path{stage16c}) and raw PubMed/ClinicalTrials JSON caches via the included reference scripts.
 
-\section{Multi-Split Benchmarks, Pure-DOID / Source-Disjoint CV, \& Ledgers}
-Tables~\ref{tab:S1_full}--\ref{tab:S6_112audit} and Fig.~\ref{fig:S2_bench} report complete benchmarks, pure 1,168-DOID and source-disjoint 5-fold retraining, mechanism controls, multi-unit Holm tables, cross-audit concordance, and external ledgers.
+\section{Complete Cross-Architecture Benchmarks \& Ledgers}
+Tables~\ref{tab:S1_full}--\ref{tab:S6_112audit} and Fig.~\ref{fig:S2_bench} report complete multi-split benchmarks, Ridge/ZeroMP/HGT 5-fold and stratified Temporal tables, zero-confound mechanism contrasts, multi-unit Holm tables, cross-audit concordance, and external ledgers.
 
 \begin{table*}[t]
 \centering
-\caption{Complete Unified Single-Source Open-World Benchmark (1,749 Disease Nodes) Across Four Splits (3-Seed Exact Metrics From Saved Rank Packs)}
+\caption{Complete Unified Open-World Benchmark (1,749 Disease Nodes; Deterministic Ridge $\lambda{=}1.0$ \& 3-Seed Neural Metrics From Saved Rank Packs)}
 \label{tab:S1_full}
 \scriptsize
-\setlength{\tabcolsep}{2.8pt}
+\setlength{\tabcolsep}{2.7pt}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lcccccccc@{}}
 \toprule
@@ -67,38 +67,30 @@ Tables~\ref{tab:S1_full}--\ref{tab:S6_112audit} and Fig.~\ref{fig:S2_bench} repo
 \multicolumn{9}{@{}l}{\textbf{Warm Split (184 $P$, 426 pairs)}} \\
 Herb-Jacc.\ / Herb-IDF kNN & 0.2609 / 0.2830 & 0.4442 / 0.4546 & 0.1692 / 0.1934 & 0.2297 / 0.2564 & 0.1410 / 0.1661 & 0.9621 / 0.9627 & 0.6790 / 0.6951 & 0.1413 / 0.1664 \\
 Direct LLM / Two-Tower \texttt{B2} (No Graph) & 0.1751 / 0.2135 & --- / 0.3786 & 0.1353 / 0.1186 & 0.1704 / 0.1496 & --- / 0.0983 & --- / 0.9525 & --- / --- & --- / --- \\
+Multi-Output Ridge (\texttt{B2} / \texttt{A1-cov} / \texttt{IDF}) & .381/.323/.261 & --- & .2732/.2200/.1753 & --- & .2239/.1800/.1397 & .8708/.8238/.7325 & --- & --- \\
 Bag-of-Herbs / Vanilla HGT & 0.1854 / 0.2367 & 0.3838 / 0.3912 & 0.1149 / 0.1400 & 0.1595 / 0.1841 & 0.1057 / 0.1175 & 0.8349 / 0.9560 & 0.5928 / 0.6508 & 0.1083 / 0.1180 \\
 TCMM-Insp.\ / GHF-ACL-Adapted (No LLM) & 0.2576 / 0.2656 & 0.4310 / 0.4473 & 0.1738 / 0.1634 & 0.2208 / 0.1991 & 0.1450 / 0.1384 & 0.9453 / 0.9703 & --- / --- & --- / --- \\
-Stage 1 CommHGT (No LLM) & 0.2738 & 0.4482 & 0.1749 & 0.2167 & 0.1477 & 0.9680 & 0.6872 & 0.1480 \\
-\textbf{1L-Linear (WholeFull \texttt{B2} / +RoleBias)} & 0.4030 / \textbf{0.4061} & 0.5556 / \textbf{0.5572} & \textbf{0.2925} / 0.2884 & \textbf{0.3470} / 0.3425 & \textbf{0.2467} / 0.2405 & 0.9668 / 0.9644 & --- / \textbf{0.7418} & --- / \textbf{0.2411} \\
+Stage 1 CommHGT / \texttt{ZeroMP-1L B2} & 0.2738 / 0.2316 & 0.4482 / 0.3945 & 0.1749 / 0.1309 & 0.2167 / 0.1612 & 0.1477 / 0.1086 & 0.9680 / 0.9205 & 0.6872 / --- & 0.1480 / --- \\
+\textbf{1L-Linear HGT (WholeFull \texttt{B2} / +RoleBias)} & 0.4030 / \textbf{0.4061} & 0.5556 / \textbf{0.5572} & \textbf{0.2925} / 0.2884 & \textbf{0.3470} / 0.3425 & \textbf{0.2467} / 0.2405 & 0.9668 / 0.9644 & --- / \textbf{0.7418} & --- / \textbf{0.2411} \\
 Ctrl MLP (NoComm, Drop 0.35 / 0.0) & 0.3532 / 0.3680 & 0.4982 / 0.5183 & 0.2210 / 0.2350 & 0.2574 / 0.2750 & 0.1767 / 0.1885 & \textbf{0.9753} / 0.9749 & 0.7099 / 0.7159 & 0.1769 / 0.1887 \\
 CommTCM (\texttt{qwen3.8f} / \texttt{deepseek} / \texttt{qwen4}) & .3675/.3629/.3678 & .5219/.5293/.5390 & .2404/.2451/.2465 & .2841/.2983/.3006 & .1949/.2013/.2024 & .9722/.9733/.9689 & .7225/.7217/.7251 & .1952/.2016/.2029 \\
-\quad ID-Zeroed ($u_p=\mathbf{0}$) / Curated $D$--$T$ & 0.3516 / 0.2695 & 0.5369 / 0.4365 & 0.2386 / 0.1812 & 0.2971 / 0.2385 & 0.1993 / 0.1527 & 0.9696 / 0.9663 & --- / 0.6826 & --- / 0.1530 \\
 \midrule
 \multicolumn{9}{@{}l}{\textbf{Cold-Start Split (74 $P$, 466 pairs)}} \\
-Direct LLM / Herb-IDF kNN & 0.2224 / 0.2943 & --- / 0.4581 & 0.2371 / 0.2888 & 0.3809 / 0.4286 & --- / \textbf{0.2435} & --- / 0.9397 & --- / 0.6191 & --- / \textbf{0.2449} \\
-Two-Tower \texttt{B2} / \texttt{A1-cov} (No Graph) & 0.2136 / 0.2138 & 0.3621 / 0.3438 & 0.1826 / 0.1850 & 0.2978 / 0.2962 & 0.1492 / 0.1514 & 0.9518 / 0.9521 & --- / --- & --- / --- \\
-Bag-of-Herbs / Vanilla HGT & 0.1719 / 0.2032 & 0.3700 / 0.3596 & 0.1409 / 0.1728 & 0.2189 / 0.2748 & 0.1323 / 0.1481 & 0.8135 / 0.9312 & 0.5228 / 0.5521 & 0.1390 / 0.1497 \\
-TCMM-Insp.\ / GHF-ACL-Adapted (No LLM) & 0.2239 / 0.2395 & 0.3802 / 0.4141 & 0.1793 / 0.1944 & 0.2720 / 0.2852 & 0.1426 / 0.1696 & 0.9214 / 0.9611 & --- / --- & --- / --- \\
-Stage 1 CommHGT (No LLM) & 0.2859 & 0.4527 & 0.2485 & 0.3747 & 0.2068 & 0.9338 & 0.6075 & 0.2087 \\
-\textbf{1L-Linear (WholeFull \texttt{B2} / +RoleBias)} & \textbf{0.3465} / 0.3149 & 0.4754 / 0.4739 & \textbf{0.3023} / 0.2742 & \textbf{0.4393} / 0.4122 & 0.2398 / 0.2221 & 0.9337 / 0.9454 & --- / \textbf{0.6222} & --- / 0.2235 \\
-Ctrl MLP (NoComm, Drop 0.35 / 0.0) & 0.2869 / 0.2892 & 0.4560 / 0.4748 & 0.2434 / 0.2581 & 0.3492 / 0.3702 & 0.2016 / 0.2175 & \textbf{0.9653} / 0.9652 & 0.5994 / 0.6132 & 0.2024 / 0.2183 \\
-CommTCM (\texttt{qwen3.8f} / \texttt{deepseek} / \texttt{qwen4}) & .3242/.2828/.2985 & .4606/.4408/.4722 & .2535/.2411/.2531 & .3428/.3524/.3637 & .2009/.2005/.2092 & .9640/.9475/.9628 & .6140/.6004/.6170 & .2018/.2026/.2103 \\
-\quad ID-Zeroed ($u_p=\mathbf{0}$) / Curated $D$--$T$ & 0.3041 / 0.2572 & \textbf{0.4780} / 0.4294 & 0.2541 / 0.2145 & 0.3612 / 0.3050 & 0.2093 / 0.1842 & 0.9630 / 0.9538 & --- / 0.5947 & --- / 0.1854 \\
+Direct LLM / Herb-IDF kNN & 0.2224 / 0.2943 & --- / 0.4581 & 0.2371 / 0.2888 & 0.3809 / 0.4286 & --- / 0.2435 & --- / 0.9397 & --- / 0.6191 & --- / \textbf{0.2449} \\
+\textbf{Multi-Output Ridge (\texttt{B2} / \texttt{B2u} / \texttt{A1c} / \texttt{M1})} & \textbf{.355}/.357/.333/.354 & --- & \textbf{.3520}/\textbf{.3569}/.3212/.3400 & --- & \textbf{.2893}/\textbf{.2952}/.2557/.2794 & .8951/.8883/.8664/.8976 & --- & --- \\
+Two-Tower \texttt{B2} / Vanilla / TCMM / GHF & .214/.203/.224/.240 & .362/.360/.380/.414 & .183/.173/.179/.194 & .298/.275/.272/.285 & .149/.148/.143/.170 & .952/.931/.921/.961 & ---/.552/---/--- & ---/.150/---/--- \\
+Stage 1 / 1L-Linear (\texttt{B2} / +RoleBias) & .286/.347/.315 & .453/.475/.474 & .249/.3023/.2742 & .375/\textbf{.4393}/.4122 & .207/.2398/.2221 & .934/.9337/.9454 & .608/---/\textbf{.6222} & .209/---/.2235 \\
+Ctrl MLP (0.35) / CommTCM (\texttt{ds} / \texttt{q4}) & .287/.283/.299 & .456/.441/.472 & .243/.241/.253 & .349/.352/.364 & .202/.201/.209 & \textbf{.9653}/.948/.963 & .599/.600/.617 & .202/.203/.210 \\
 \midrule
 \multicolumn{9}{@{}l}{\textbf{Homology $<0.35$ Split (59 test cl., 431 pairs)}} \\
-Herb-Jacc.\ / Herb-IDF kNN & 0.2327 / 0.2386 & 0.3672 / 0.4034 & 0.2208 / 0.2368 & 0.3410 / 0.3789 & 0.1938 / \textbf{0.2102} & 0.9479 / 0.9486 & 0.6001 / \textbf{0.6074} & 0.1949 / \textbf{0.2115} \\
-Direct LLM / Two-Tower \texttt{B2} (No Graph) & 0.2410 / 0.2029 & --- / 0.3452 & \textbf{0.2413} / 0.1769 & \textbf{0.3955} / 0.2738 & --- / 0.1299 & --- / 0.9487 & --- / --- & --- / --- \\
-TCMM-Insp.\ / GHF-ACL / Vanilla / Stage 1 & .200/.181/.183/.239 & .332/.396/.340/.377 & .150/.162/.149/.196 & .234/.276/.234/.317 & .124/.145/.131/.164 & .923/.954/.945/.956 & ---/---/.568/.604 & ---/---/.133/.165 \\
-\textbf{1L-Linear (WholeFull \texttt{B2} / +RoleBias)} & 0.2415 / 0.2398 & 0.4082 / \textbf{0.4115} & 0.2095 / 0.2153 & 0.3479 / 0.3587 & 0.1760 / 0.1823 & 0.9404 / 0.9412 & --- / 0.5980 & --- / 0.1835 \\
-Ctrl MLP (0.35) / CommTCM (\texttt{ds} / \texttt{q4}) & .237/.247/.261 & .380/.397/.386 & .194/.197/.210 & .302/.297/.322 & .165/.173/.178 & .960/\textbf{.967}/.965 & .587/.589/.588 & .166/.174/.178 \\
+Herb-IDF kNN / Direct LLM / Two-Tower \texttt{B2} & .239/.241/.203 & .403/---/.345 & .2368/.2413/.1769 & .379/\textbf{.3955}/.274 & .2102/---/.130 & .9486/---/.9487 & \textbf{.6074}/---/--- & \textbf{.2115}/---/--- \\
+\textbf{Multi-Output Ridge (\texttt{B2} / \texttt{M1} / \texttt{A1c} / \texttt{IDF})} & .340/\textbf{.370}/.275/.236 & --- & \textbf{.3098}/\textbf{.3224}/.2517/.2034 & --- & \textbf{.2549}/.2509/.2228/.159 & .8728/.8724/.8957/.654 & --- & --- \\
+1L-Linear (\texttt{B2} / +Role) / CommTCM (\texttt{ds}/\texttt{q4}) & .242/.240/.247/.261 & .408/\textbf{.412}/.397/.386 & .210/.215/.197/.210 & .348/.359/.297/.322 & .176/.182/.173/.178 & .940/.941/\textbf{.967}/.965 & ---/.598/.589/.588 & ---/.184/.174/.178 \\
 \midrule
 \multicolumn{9}{@{}l}{\textbf{Temporal Split ($\ge 2023$, 229 $P$, 907 pairs)}} \\
-Herb-Jacc.\ / Herb-IDF kNN & 0.2189 / 0.2270 & 0.3655 / 0.3723 & 0.1565 / 0.1665 & 0.2181 / 0.2339 & 0.1334 / 0.1393 & 0.9113 / 0.9111 & 0.6224 / 0.6271 & 0.1352 / 0.1412 \\
-Direct LLM / Two-Tower \texttt{B2} (No Graph) & 0.1882 / 0.2135 & --- / 0.3367 & 0.1567 / 0.1450 & 0.2301 / 0.2058 & --- / 0.1183 & --- / 0.9443 & --- / --- & --- / --- \\
-TCMM-Insp.\ / GHF-ACL / Vanilla / Stage 1 & .201/.195/.188/.232 & .344/.352/.313/.343 & .156/.138/.136/.169 & .215/.195/.203/.231 & .129/.120/.119/.141 & .884/.935/.907/.901 & ---/---/.588/.598 & ---/---/.121/.144 \\
-\textbf{1L-Linear (WholeFull \texttt{B2} / +RoleBias)} & \textbf{0.2817} / 0.2722 & 0.4115 / \textbf{0.4129} & \textbf{0.2049} / 0.2037 & 0.2789 / \textbf{0.2836} & 0.1644 / \textbf{0.1675} & 0.9066 / 0.9107 & --- / 0.6283 & --- / \textbf{0.1698} \\
-Ctrl MLP (0.35) / CommTCM (\texttt{ds} / \texttt{q4}) & .258/.253/.244 & .384/.386/.383 & .188/.180/.176 & .257/.239/.246 & .153/.149/.143 & .934/\textbf{.945}/.935 & \textbf{.630}/.620/.624 & .155/.150/.145 \\
+Herb-IDF kNN / Direct LLM / Two-Tower \texttt{B2} & .227/.188/.214 & .372/---/.337 & .1665/.1567/.1450 & .234/.230/.206 & .1393/---/.1183 & .9111/---/.9443 & .6271/---/--- & .1412/---/--- \\
+\textbf{Multi-Output Ridge (\texttt{B2} / \texttt{B2u} / \texttt{A1c} / \texttt{M1})} & \textbf{.287}/\textbf{.295}/.270/.289 & --- & \textbf{.2285}/\textbf{.2325}/.2012/\textbf{.2319} & --- & \textbf{.1819}/.1839/.1562/\textbf{.188} & .7946/.7955/.7923/.797 & --- & --- \\
+1L-Linear (\texttt{B2} / +Role) / CommTCM (\texttt{ds}/\texttt{q4}) & .282/.272/.253/.244 & .412/\textbf{.413}/.386/.383 & .2049/.2037/.180/.176 & .279/\textbf{.2836}/.239/.246 & .1644/.1675/.149/.143 & .907/.911/\textbf{.945}/.935 & ---/.628/.620/.624 & ---/\textbf{.1698}/.150/.145 \\
 \quad No-PPI-Clean / No-Reactome / Curated $D$--$T$ & .247/.235/.239 & .375/.376/.378 & .170/.170/.176 & .232/.240/.250 & .139/.142/.146 & .937/.935/.916 & ---/---/.613 & ---/---/.149 \\
 \bottomrule
 \end{tabular}%
@@ -106,48 +98,51 @@ Ctrl MLP (0.35) / CommTCM (\texttt{ds} / \texttt{q4}) & .258/.253/.244 & .384/.3
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}\raggedright\scriptsize
-Additional baselines (Warm/CS/Temp NDCG@10): NetProx-PPI (0.0104/0.0149/0.0072), LLM-Emb-ZS (0.0565/0.0776/0.0437), FM (0.1635/0.1329/0.1389), LightGCN (0.1282/0.1928/0.1490), HAN (0.1395/0.1896/0.1383), KGAT (0.1839/0.1689/0.1418). Temporal 2023 e-date check (excl.\ 24/167 pairs w/ e-date $\le 2022$, 883 p.): \texttt{B2} 0.2003, \texttt{A1-unt} 0.1924, \texttt{A2-Attn} 0.1897.
+Additional baselines (Warm/CS/Temp NDCG@10): NetProx-PPI (0.0104/0.0149/0.0072), LLM-Emb-ZS (0.0565/0.0776/0.0437), FM (0.1635/0.1329/0.1389), LightGCN (0.1282/0.1928/0.1490), HAN (0.1395/0.1896/0.1383), KGAT (0.1839/0.1689/0.1418). Warm ID-Zeroed ($u_p{=}\mathbf{0}$): 0.2386 (96.8\% retention).
 \end{minipage}
 \end{table*}
 
 \begin{table*}[t]
 \centering
-\caption{5-Fold Cold-Start CV (Standard 1,749, Pure 1,168-DOID Retraining, \& Evidence-Source-Disjoint Retraining), Mechanism Controls, Uncapped Temporal Retraining (833 Pairs), \& Homology $<0.45$}
+\caption{Complete Cross-Architecture 5-Fold CV (Standard, Pure 1,168-DOID, Source-Disjoint, Fresh Family $<0.50$), Zero-Confound Controls (\texttt{M1}--\texttt{M5}), \& Stratified Uncapped Temporal (228$P$: 156 Train-Seen / 72 Train-Unseen / 64 Neither)}
 \label{tab:S2_recon}
 \footnotesize
-\setlength{\tabcolsep}{2.4pt}
+\setlength{\tabcolsep}{2.2pt}
 \resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}l|cccc|ccc|ccc|cc@{}}
+\begin{tabular}{@{}l|cc|cc|cc|c|cccc@{}}
 \toprule
-\multirow{2}{*}{\textbf{Model (\texttt{1L-Linear} unless noted)}} & \multicolumn{4}{c|}{\textbf{Standard 5F CV (All 1,749, 297$P$)}} & \multicolumn{3}{c|}{\textbf{Pure 1,168-DOID 5F Retrain}} & \multicolumn{3}{c|}{\textbf{Source-Disjoint 5F Retrain}} & \multicolumn{2}{c}{\textbf{Uncapped Temporal}} \\
-\cmidrule(lr){2-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
- & 5F Mean$\pm$SD & OOF 297 & Uncap.\ 271 & LowH 105 & OOF NDCG & R@10 & AUROC & OOF NDCG & 5F Mean & DOID AUC & PubYr 833 & Earl.\ 828 \\
+\multirow{2}{*}{\textbf{Predictor + Representation}} & \multicolumn{2}{c|}{\textbf{Std.\ 5F (297$P$)}} & \multicolumn{2}{c|}{\textbf{Pure 1,168-DOID}} & \multicolumn{2}{c|}{\textbf{Src-Disj.\ 5F}} & \textbf{Fam.\ $<0.50$} & \multicolumn{4}{c}{\textbf{Stratified Uncapped Temporal (228$P$, 833 p.)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){9-12}
+ & OOF NDCG & AUPRC & NDCG & AUROC & OOF NDCG & AUROC & s101 / 3-rep & All 228 & Seen 156 & Unseen 72 & Neither 64 \\
 \midrule
-\textbf{\texttt{B2} Whole-Formula (Primary)} & 0.2548$\pm$.024 & 0.2548 & 0.2314 & 0.2341 & \textbf{0.2620} & \textbf{0.3076} & 0.9385 & \textbf{0.2535} & \textbf{0.2534} & 0.9255 & \textbf{0.1952} & \textbf{0.1946} \\
-\texttt{B2-untrunc} (0\% Drop, 202c) & \textbf{0.2584}$\pm$.024 & \textbf{0.2584} & \textbf{0.2355} & 0.2380 & 0.2604 & 0.3065 & 0.9384 & 0.2524 & 0.2523 & 0.9253 & \textbf{0.1952} & 0.1944 \\
-\texttt{B2-untrunc-UnknownRole} (12$P$) & --- & 0.2588 & --- & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
-\texttt{B1-PureMech} (Macro Only) & --- & 0.2535 & --- & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
-\texttt{B2-RolePerm} (Perm.\ Roles/Pairs) & --- & 0.2563 & --- & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+\textbf{Ridge + \texttt{B2} Whole-Formula} & \textbf{0.3512} & \textbf{0.2842} & \textbf{0.3512} & 0.8909 & 0.3423 & 0.8822 & \textbf{.3362} / .3336 & 0.2272 & 0.2485 & \textbf{0.1810} & \textbf{0.1807} \\
+Ridge + \texttt{B2-untrunc} (0\% Drop) & 0.3484 & 0.2825 & 0.3484 & 0.8897 & \textbf{0.3437} & 0.8810 & --- / \textbf{.3356} & \textbf{0.2297} & --- & --- & --- \\
+Ridge + \texttt{A1-cov} / \texttt{A1-untrunc} & .2967/.2934 & .238/.237 & .2967/.2934 & .879/.885 & .2954/.2918 & .874/.879 & .2872 / .283/.287 & .1869/.1852 & 0.2155 & 0.1249 & 0.1306 \\
+Ridge + \texttt{A2-Mean} / \texttt{IDF} / \texttt{Graph\_PT} & .294/.268/.238 & .234/.214/.192 & .294/.268/.238 & .896/.783/.868 & .286/.247/.225 & .896/.770/.863 & ---/.269/.242/.215 & .176/.148/.144 & --- & --- & --- \\
+Ridge + \texttt{M1} / \texttt{M2} / \texttt{M3} (Zero-Conf.) & .352/.352/.356 & .282/.284/.288 & .352/.352/.356 & .867/.888/.888 & .335/.343/.346 & .867/.880/.880 & ---/.326/.333/.335 & .223/.228/.225 & --- & --- & --- \\
+Ridge + \texttt{M4} (NoMech) / \texttt{M5} (Swap) & .3211/.1931 & .256/.158 & .3211/.1931 & .897/.841 & .3128/.1833 & .891/.847 & ---/.305/.186 & .2113/.1361 & --- & --- & --- \\
 \midrule
-\texttt{A1-cov-full} (0\% Drop) & 0.2263$\pm$.022 & 0.2263 & 0.2035 & 0.2153 & 0.2318 & 0.2715 & 0.9360 & 0.2129 & 0.2129 & 0.9220 & 0.1838 & 0.1836 \\
-\texttt{A1-untrunc} (0\% Drop) & 0.2213$\pm$.021 & 0.2214 & 0.1987 & 0.1990 & 0.2251 & 0.2623 & 0.9374 & 0.2118 & 0.2118 & 0.9226 & 0.1824 & 0.1821 \\
-\texttt{A2-AttnPool} (0\% Drop) & 0.2199$\pm$.020 & 0.2199 & 0.1993 & 0.2110 & 0.2099 & 0.2464 & 0.9386 & 0.2069 & 0.2068 & 0.9236 & 0.1734 & 0.1729 \\
-\texttt{A2-SetTransformer} (0\% Drop) & 0.1716$\pm$.020 & 0.1716 & 0.1542 & 0.1813 & 0.1701 & 0.2083 & \textbf{0.9494} & --- & --- & --- & 0.1450 & 0.1445 \\
-\texttt{Two-Tower B2} (No Graph) & 0.1640$\pm$.019 & 0.1640 & 0.1462 & 0.1687 & 0.1640 & 0.2001 & 0.9388 & 0.1527 & 0.1526 & \textbf{0.9297} & 0.1340 & 0.1339 \\
-\texttt{Herb-IDF kNN} (Full-Train) & 0.2652$\pm$.050 & 0.2654 & 0.2413 & \textbf{0.2616} & 0.2654 & 0.3044 & 0.9339 & 0.2527 & 0.2524 & 0.9187 & 0.1622 & 0.1620 \\
+\textbf{HGT + \texttt{B2}} / \texttt{B2-untrunc} & .2548 / .2584 & .209 / .212 & \textbf{.2620} / .2604 & .9385 / .9384 & \textbf{.2535} / .2524 & .9303 / .9302 & 0.2396 / --- & .1952 / .1952 & 0.2312 & 0.1173 & 0.1240 \\
+HGT + \texttt{A1-cov} / \texttt{A1-untrunc} & .2263 / .2214 & .189 / .185 & .2318 / .2251 & .9360 / .9374 & .2129 / .2118 & .9273 / .9289 & 0.1971 / --- & .1838 / .1824 & --- & --- & --- \\
+HGT + \texttt{A2-Attn} / \texttt{SetTransformer} & .2199 / .1716 & .185 / .152 & .2099 / .1701 & .9386 / \textbf{.9494} & .2069 / 0.1718 & .9328 / \textbf{.9588} & --- & .1734 / .1450 & --- & --- & --- \\
+HGT + \texttt{M1} / \texttt{M2} / \texttt{M3} (Zero-Conf.) & .247/.255/.258 & .205/.210/.212 & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+HGT + \texttt{M4} (NoMech) / \texttt{M5} (Swap) & .2293 / .2074 & .191 / .179 & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
+\texttt{ZeroMP-1L} (\texttt{B2}/\texttt{A1c}/\texttt{NoID}) & .161/.158/.157 & .139/.139/.136 & --- & --- & --- & --- & 0.1650 / --- & --- & --- & --- & --- \\
+\texttt{HGT-NoID B2} / \texttt{Two-Tower B2} & .2550 / .1640 & .214 / .137 & --- / .1640 & --- / .9388 & --- / .1527 & --- / .9528 & --- & --- / .1340 & --- & --- & --- \\
+\texttt{Herb-IDF kNN} (Full-Train) & 0.2654 & 0.2179 & 0.2654 & 0.9339 & 0.2527 & 0.9452 & 0.2597 / --- & 0.1622 & 0.1767 & 0.1306 & 0.1423 \\
 \bottomrule
 \end{tabular}%
 }
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}\raggedright\scriptsize
-\textbf{5F Mean vs.\ OOF 297:} 5F Mean averages the 5 fold means (59--60$P$/fold); OOF 297 pools out-of-fold predictions across all 297 formulas (explaining kNN 0.2652 vs.\ 0.2654). Per-fold \texttt{B2} NDCG@10: Std.\ 0.2350/0.2429/0.2727/0.2878/0.2357; Pure 1,168-DOID 0.2534/0.2573/0.2712/0.2941/0.2339 (wins 4/5 vs.\ kNN 0.2447/0.2516/0.2426/0.3540/0.2333); Source-Disjoint 0.2319/0.2543/0.2488/0.2931/0.2392 (wins 4/5 vs.\ kNN 0.2195/0.2351/0.2335/0.3383/0.2358). Fixed-rank 1,749/1,168/219 diagnostic AUROC for \texttt{B2}: 0.9452/0.9387/0.8044 (NDCG@10 0.2548 across all three; 0/8,910 Top-10 slots non-DOID or unseen-$D$). \textbf{Homology $<0.45$ (63 cl., 335 p.; R@10/NDCG/AUROC):} kNN 0.2650/\textbf{0.2508}/0.9395; Stage 1 0.2412/0.1898/0.9536; 1L-Linear \textbf{0.2653}/0.2220/0.9363; Ctrl MLP 0.2355/0.1885/\textbf{0.9660}; CommTCM (\texttt{qwen4}) 0.2398/0.1924/0.9653 (beats kNN AUROC $p=0.0494$, not Ctrl MLP). \textbf{SetTransformer CS Subsets (Fixed Assertions):} All 0.1652, Drop-102 0.1477, T316 0.1156, CS466-Emp 0.1265, CS466-Orig 0.1278.
+\textbf{Ridge vs.\ HGT / kNN Contrasts:} Std.\ 5F Ridge \texttt{B2} vs.\ HGT $+0.0964$ [$+.076,+.117$], $p{=}3.5{\times}10^{-16}$; vs.\ kNN $+0.0858$, $p{=}4.4{\times}10^{-12}$. Src-Disj.\ 5F: vs.\ HGT $+0.0888$, $p{=}3.6{\times}10^{-15}$; vs.\ kNN $+0.0896$, $p{=}4.6{\times}10^{-13}$. Family $<0.50$ (s101): Ridge \texttt{B2} vs.\ \texttt{A1-cov} $+0.0490$, $p{=}8.5{\times}10^{-7}$; vs.\ kNN $+0.0765$, $p{=}7.3{\times}10^{-8}$; HGT \texttt{B2} vs.\ \texttt{A1-cov} $+0.0425$, $p{=}2.7{\times}10^{-10}$; vs.\ \texttt{ZeroMP} $+0.0746$, $p{=}1.5{\times}10^{-11}$. \textbf{Stratified Temporal (72 Train-Unseen):} HGT \texttt{B2} vs.\ kNN $-0.0133$ $[-.061,+.033]$, $p{=}0.491$; Ridge \texttt{B2} vs.\ HGT $+0.0637$ [$+.013,+.118$], $p{=}0.044$; vs.\ Ridge \texttt{A1-cov} $+0.0561$ [$+.006,+.110$], $p{=}0.051$; vs.\ kNN $+0.0504$ $[-.014,+.117]$, $p{=}0.192$. \textbf{Homology $<0.45$ (63 cl., 335 p.):} kNN 0.2508/0.9395, 1L-Linear 0.2220/0.9363, Ctrl MLP 0.1885/\textbf{0.9660}, CommTCM 0.1924/0.9653 (beats kNN AUROC $p{=}0.049$, not Ctrl MLP). \textbf{SetTF CS Subsets:} All 0.1652, Drop-102 0.1477, T316 0.1156, CS466-Emp 0.1265, CS466-Orig 0.1278.
 \end{minipage}
 \end{table*}
 
 \begin{table*}[t]
 \centering
-\caption{Side-by-Side T514 \& T316 Multi-Unit Twin Comparisons (8-Test Holm/BH Families), Clean-Test Sensitivity, Formula-Size Stratification ($\le 8$ vs.\ $>8$ Herbs), \& Architecture$\times$Text DiD}
+\caption{Side-by-Side T514 \& T316 Multi-Unit Twin Comparisons (8-Test Holm/BH Families), Clean-Test Sensitivity (HGT \& Ridge), Size Strata, \& DiD}
 \label{tab:S3_stage8}
 \scriptsize
 \setlength{\tabcolsep}{1.85pt}
@@ -172,16 +167,16 @@ Warm-Comm \texttt{B2} vs.\ \texttt{A1-untrunc} & \textbf{+3.29} & 0.00006 & \tex
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}\raggedright\scriptsize
-\dag Undirected formula-comparison graph (48 triangles) giant component holds 193/211 (91.5\%) T514 and 185/198 (93.4\%) T316 CS pairs ($n=9$ components). \textbf{Clean-Test CS NDCG@10 (\texttt{B2}/\texttt{B2-unt}/\texttt{A1-cov}/\texttt{A1-unt}/\texttt{A2-Attn}/kNN):} All (74/466) 0.3023/0.3012/0.2309/0.2389/0.2417/0.2888; Drop-102 (68/364) \textbf{0.2903}/0.2894/0.2219/0.2295/0.2364/0.2732; Strict T316 (37/114) 0.1959/\textbf{0.1982}/0.1334/0.1495/0.1564/0.1584; CS466 Same-ID (54/149) \textbf{0.2302}/0.2328/0.1586/---/0.1879; CS466 Both-Human (14/17, descriptive) 0.0910/0.0919/0.0846/---/0.0949; Single-PMID (34/68) 0.1366 vs.\ 0.0895--0.1059; No-Sim Jacc $<0.35$ (26/124) 0.2544 vs.\ kNN \textbf{0.2799}; Train-Unseen $D$ (24/32) \textbf{0/32} all models. \textbf{Size Strata (\texttt{B2-unt}):} $\le 8$ herbs ($n=49$): 0.3070 vs.\ \texttt{A1-unt} 0.2577 ($p=0.0022$); $>8$ ($n=25$): \textbf{0.2900} vs.\ 0.2021 ($p=0.0012$); between-stratum contrast $+0.0386$ $[-0.0197,+0.0990]$. \textbf{DiD \& Clean-Train:} CS DiD $+0.0737$/$+0.0620$ ($p\le 2.5{\times}10^{-5}$); Clean-Train $+0.0374$; CS Src-Disj $0.2761$ vs.\ $0.2187$.
+\dag Undirected comparison graph (48 triangles) giant component holds 193/211 T514 and 185/198 (93.4\%) T316 CS pairs ($n{=}9$). \textbf{Clean-Test CS NDCG@10 (HGT \texttt{B2}/\texttt{B2u}/\texttt{A1c}/\texttt{A1u}/\texttt{A2-Attn}/kNN):} All (74/466) 0.3023/0.3012/0.2309/0.2389/0.2417/0.2888; Drop-102 (68/364) 0.2903/0.2894/0.2219/0.2295/0.2364/0.2732; Strict T316 (37/114) 0.1959/0.1982/0.1334/0.1495/0.1564/0.1584; Single-PMID (34/68) 0.1366 vs.\ 0.0895--0.1059; No-Sim $<0.35$ (26/124) 0.2544 vs.\ kNN 0.2799; Train-Unseen $D$ (24/32) \textbf{0/32} all models. \textbf{Ridge Strict CS Subsets (\texttt{B2}/\texttt{A1c}/\texttt{A1u}/\texttt{M1}/\texttt{M4}):} Strict-164 (58$P$): 0.3352/0.3191/\textbf{0.3372}/0.3235/0.3142 (\texttt{B2} vs.\ \texttt{A1u} $-0.0019$, $p{=}0.971$); Same-ID (54$P$/149): 0.2862/0.2741/0.2896/0.2734/0.2803; Both-Human (14$P$/17, descriptive): 0.1216/0.0733/0.0589/0.1417/0.0991. \textbf{Size Strata (\texttt{B2u}):} $\le 8$ ($n{=}49$) 0.3070 vs.\ 0.2577 ($p{=}0.0022$); $>8$ ($n{=}25$) 0.2900 vs.\ 0.2021 ($p{=}0.0012$). \textbf{CS DiD:} $+0.0737$/$+0.0620$ ($p{\le}2.5{\times}10^{-5}$).
 \end{minipage}
 \end{table*}
 
 \begin{table*}[t]
 \centering
-\caption{Clinical/RCT+NCT Metadata Subsets, Cold-Disease Split (44 Unseen DOIDs), Recognition Stratification, \& 354-Pair Cross-Audit Concordance}
+\caption{Clinical/RCT+NCT Metadata Subsets, Cold-Disease (44 Unseen DOIDs), Recognition Stratification (HGT \& Ridge), \& 354-Pair Cross-Audit}
 \label{tab:S4_tiers_coldd}
 \scriptsize
-\setlength{\tabcolsep}{2.4pt}
+\setlength{\tabcolsep}{2.3pt}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}l|cc|cc|cc|cc|cc||cc|c@{}}
 \toprule
@@ -189,7 +184,8 @@ Warm-Comm \texttt{B2} vs.\ \texttt{A1-untrunc} & \textbf{+3.29} & 0.00006 & \tex
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-14}
  & R@10 & NDCG & R@10 & NDCG & R@10 & NDCG & R@10 & NDCG & AUPRC & AUROC & R@10 & NDCG & NDCG \\
 \midrule
-Herb-IDF Cosine kNN & 0.3333 & 0.1987 & 0.3123 & \textbf{0.2241} & \textbf{0.2957} & \textbf{0.1810} & 0.1173 & 0.0631 & --- & --- & 0.2528 & \textbf{0.2311} & \textbf{0.3164} \\
+Herb-IDF Cosine kNN & 0.3333 & 0.1987 & 0.3123 & \textbf{0.2241} & \textbf{0.2957} & \textbf{0.1810} & 0.1173 & 0.0631 & 0.0000 & 0.5000 & 0.2528 & \textbf{0.2311} & \textbf{0.3164} \\
+Multi-Output Ridge (\texttt{B2}) & --- & --- & --- & --- & --- & --- & --- & --- & 0.0000 & 0.5000 & --- & --- & --- \\
 Vanilla HGT & 0.3013 & 0.1490 & 0.1981 & 0.1103 & 0.1832 & 0.0835 & 0.1677 & 0.0821 & 0.0036 & 0.6879 & 0.2198 & 0.1633 & 0.1773 \\
 Stage 1 CommHGT (No LLM) & 0.3173 & 0.1740 & 0.3020 & 0.2009 & 0.2561 & 0.1325 & 0.1379 & 0.0761 & 0.0060 & 0.8261 & 0.2586 & 0.2056 & 0.2691 \\
 1L-Linear (+RoleBias, NoComm) & \textbf{0.5567} & \textbf{0.3581} & 0.3075 & 0.2053 & 0.2542 & 0.1707 & \textbf{0.2442} & \textbf{0.1682} & --- & --- & --- & --- & --- \\
@@ -201,7 +197,7 @@ CommTCM-LLM (\texttt{deepseek} / \texttt{qwen4}) & .487/.487 & .279/.284 & .314/
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}\raggedright\tiny
-Metadata Clinical/RCT+NCT tiers differ from the 17-pair dual-adjudicated human subset in CS-466. \textbf{Stage-8 Twin vs.\ Stage-14C CS-466 Cross-Tab (354 shared pairs; rows=Stage 8, cols=Stage 14C):} Strict Orig.\ vs.\ Strict Orig.\ = 100, vs.\ Other/Mod = 14, vs.\ Dual-Wrong = 0; Other/Mod vs.\ Strict Orig.\ = 23, vs.\ Other/Mod = 108, vs.\ Dual-Wrong = 7; Dual-Wrong vs.\ Strict Orig.\ = 0, vs.\ Other/Mod = 40, vs.\ Dual-Wrong = 62 (37 strict discordances, 0 wrong$\leftrightarrow$strict flips; Drop-102 = Stage-8 dual-wrong, Drop-88 = full CS-466 dual-wrong). \textbf{Recognition:} CS Top-1 recognized 45/74 (60.8\%), unrec.\ 29/74 (39.2\%: \texttt{B2} 0.2686 vs.\ \texttt{A1-cov} 0.2010, $p=0.0033$); Top-5 recognized 50/74 (67.6\%), unrec.\ 24/74 (\texttt{B2} vs.\ \texttt{A1-cov} $+0.0575$, $p=0.013$). External $N=30$: 27/30 Top-1, 29/30 Top-5.
+Metadata Clinical/RCT+NCT tiers differ from the 17-pair dual-adjudicated human subset in CS-466. \textbf{354-Pair Cross-Tab (Stage 8 rows vs.\ Stage 14C cols):} Strict vs.\ Strict = 100, vs.\ Other = 14, vs.\ Wrong = 0; Other vs.\ Strict = 23, vs.\ Other = 108, vs.\ Wrong = 7; Wrong vs.\ Strict = 0, vs.\ Other = 40, vs.\ Wrong = 62 (37 strict discordances, 0 wrong$\leftrightarrow$strict flips). \textbf{Top-1 Recognition on CS-74:} Unrec.\ 29/74 (39.2\%): HGT \texttt{B2} 0.2686 vs.\ \texttt{A1-cov} 0.2010 ($p{=}0.0033$); Ridge \texttt{B2} 0.2983 / \texttt{M1} 0.3050 vs.\ \texttt{A1-cov} 0.2864 ($+0.0119$, $p{=}0.687$). Rec.\ 45/74 (60.8\%): Ridge \texttt{B2} 0.3867 / \texttt{M1} 0.3625 vs.\ \texttt{A1-cov} 0.3435 ($+0.0431$, $p{=}0.0713$). External $N{=}30$: 27/30 Top-1, 29/30 Top-5.
 \end{minipage}
 \end{table*}
 
@@ -241,7 +237,7 @@ Metadata Clinical/RCT+NCT tiers differ from the 17-pair dual-adjudicated human s
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}\raggedright\scriptsize
-Exclusive nominations cancel 142 shared slots in WF vs.\ kNN and are not absolute Precision@10. Gen-1: 686 non-preprint pairs (13 NCTs across 9 IDs; 9 preprints excluded, 0 API errors; 631 unique IDs / 627 unique titles; $\kappa_{\text{qual}}=0.8338$, $\kappa_{\text{orig}|\text{qual}}=0.9748$, 301/301 exact literal quotes). Gen-2: uniform 3-source search (0/243 channel errors, 9 zero-record pairs, 2,198 retrieved $\to$ 23 preprints excluded $\to$ 2,175 dedicated-cache records, zero Gen-1 import; $\kappa_{\text{qual}}=0.8645$, 84/84 grounded; *1 preprint-only pair). All 151 distinct dual-qualifying PMIDs + 15 Table~S8/ref.\ PMIDs = 166 live-verified via NCBI EFetch. Frozen 4-arm lists \& 243-pair statuses in \texttt{frozen\_4arm\_top10\_and\_243\_status.json}.
+Exclusive nominations cancel 142 shared slots in WF vs.\ kNN and are not absolute Precision@10. Gen-1: 686 non-preprint pairs (13 NCTs; 9 preprints excluded, 0 API errors; 631 unique IDs / 627 unique titles; $\kappa_{\text{qual}}{=}0.8338$, $\kappa_{\text{orig}|\text{qual}}{=}0.9748$, 301/301 exact literal quotes). Gen-2: uniform 3-source search (0/243 channel errors, 9 zero-record pairs, 2,198 retrieved $\to$ 23 preprints excluded $\to$ 2,175 dedicated-cache records, zero Gen-1 import; $\kappa_{\text{qual}}{=}0.8645$, 84/84 grounded; *1 preprint-only pair). All 151 distinct dual-qualifying PMIDs + 15 S8/ref.\ PMIDs = 166 live-verified via NCBI EFetch. Frozen 4-arm lists \& 243-pair statuses in \texttt{frozen\_4arm\_top10\_and\_243\_status.json}.
 \end{minipage}
 \end{table*}
 
@@ -278,16 +274,16 @@ Excluded Preprints & 4 Research Square / bioRxiv PPR records & Excl. & Preprint 
 \begin{figure*}[t]
     \centering
     \includegraphics[width=0.72\textwidth]{figS2_benchmark_robustness.pdf}
-    \caption{Unified open-world benchmark bar charts (Mean $\pm$ SD, 3 seeds, 1,749 disease nodes), separating Top-10 Screening (NDCG@10) from Full-Universe Ranking (AUPRC, AUROC). \texttt{1L-Linear (NoComm)} plots the \texttt{+RoleBias} variant; primary \texttt{WholeFull B2} reaches 0.2925 Warm and 0.3023 Cold-Start NDCG@10 (Table~S1).}
+    \caption{Unified neural open-world benchmark bar charts (Mean $\pm$ SD, 3 seeds, 1,749 disease nodes; downstream training variance only), separating Top-10 Screening (NDCG@10) from Full-Universe Ranking (AUPRC, AUROC). Multi-Output Ridge comparisons appear in Table~S1 and Main Fig.~2.}
     \label{fig:S2_bench}
 \end{figure*}
 
 \section{Temporal Provenance, Paired Dry-Lab, \& Auxiliary Docking}
-Table~\ref{tab:S7_docking} archives auxiliary single-compound docking and predicted ADMET (prioritization only; cannot validate whole-formula efficacy), while Table~\ref{tab:S8_retro} documents the Temporal ($\ge 2023$) provenance audit from the exact seed=2026 random sample ($n=30/907$ pairs, plus 5 showcase cases separately; 100\% live PubMed verified). Feature-decontaminated \texttt{No-PPI-Clean} (dropping PPI edges, diffusion, and \texttt{t\_deg\_ppi}) maintains closer STRING v12 proximity across 20 matched Top-1 vs.\ bottom-half pairs ($Z=-5.25$ vs.\ $-3.07$, $\Delta Z=-2.19$, 15/20 closer; formula-paired flip $p=0.0028$, Wilcoxon $p=0.0023$; exploratory 7-disease-clustered flip $p=0.0313/0.0469$). Matched-statistic Reactome controls over 2,840 All-Levels pathways are inconclusive ($p=0.110$ / $0.063$). Figs.~\ref{fig:S3_drylab}--\ref{fig:S4_docking} show paired dry-lab plots and $2\times 2$ docked pockets.
+Table~\ref{tab:S7_docking} archives auxiliary single-compound docking and simplified TPSA/LogP ADMET rules (prioritization only; cannot validate whole-formula efficacy), while Table~\ref{tab:S8_retro} documents the Temporal ($\ge 2023$) provenance audit from the exact seed=2026 random sample ($n{=}30/907$ pairs, plus 5 showcase cases separately; 100\% live PubMed verified). Feature-decontaminated \texttt{No-PPI-Clean} maintains closer STRING v12 proximity across 20 matched Top-1 vs.\ bottom-half pairs ($Z{=}-5.25$ vs.\ $-3.07$, $\Delta Z{=}-2.19$, 15/20 closer; formula-paired flip $p{=}0.0028$, Wilcoxon $p{=}0.0023$; 7-disease-clustered flip $p{=}0.0313/0.0469$). Matched-statistic Reactome controls over 2,840 All-Levels pathways are inconclusive ($p{=}0.110/0.063$). Figs.~\ref{fig:S3_drylab}--\ref{fig:S4_docking} show paired dry-lab plots and 2D projected contact schematics from Vina 3D poses.
 
 \begin{table*}[t]
 \centering
-\caption{Auxiliary AutoDock Vina 1.2.7 Docking Scores, Redocking/Decoy Controls, \& Predicted ADMET (Single-Compound Prioritization Only)}
+\caption{Auxiliary AutoDock Vina 1.2.7 Docking Scores, Redocking/Decoy Controls, \& Simplified TPSA/LogP ADMET (Single-Compound Prioritization Only)}
 \label{tab:S7_docking}
 \scriptsize
 \setlength{\tabcolsep}{2.4pt}
@@ -347,14 +343,14 @@ Xiexin $\to$ Ulcerative Colitis (\#5; 2013 PM) & Scutellaria / Baicalein & STAT3
 \begin{figure*}[t]
     \centering
     \includegraphics[width=0.68\textwidth]{figS3_drylab_validation.pdf}
-    \caption{De-contaminated paired dry-lab controls and auxiliary structure-based prioritization. \textbf{A:} Feature-decontaminated \texttt{No-PPI-Clean} paired $N=20$ STRING v12 proximity ($Z=-5.25$ vs.\ $-3.07$, 15/20 closer, formula-paired flip $p=0.0028$; 7 unique top diseases, disease-clustered flip $p=0.0313 / 0.0469$). \textbf{B:} Matched-statistic Reactome All-Levels control ($p=0.110$ / $0.063$; inconclusive). \textbf{C:} Auxiliary AutoDock Vina 1.2.7 scores with redocking (\texttt{5IKR} $0.78\,\text{\AA}$, \texttt{2PRG} $1.82\,\text{\AA}$) and decoy mean ($-3.80$). \textbf{D:} RDKit ADMET/BOILED-Egg space.}
+    \caption{De-contaminated paired dry-lab controls and auxiliary structure-based prioritization. \textbf{A:} Feature-decontaminated \texttt{No-PPI-Clean} paired $N{=}20$ STRING v12 proximity ($Z{=}-5.25$ vs.\ $-3.07$, 15/20 closer, formula flip $p{=}0.0028$; 7-disease-clustered $p{=}0.0313/0.0469$). \textbf{B:} Matched-statistic Reactome All-Levels control ($p{=}0.110/0.063$; inconclusive). \textbf{C:} Auxiliary AutoDock Vina 1.2.7 scores with redocking (\texttt{5IKR} $0.78\,\text{\AA}$, \texttt{2PRG} $1.82\,\text{\AA}$) and decoy mean ($-3.80$). \textbf{D:} Simplified TPSA-threshold RDKit ADMET space (vertical TPSA boundaries, not the canonical elliptical BOILED-Egg model).}
     \label{fig:S3_drylab}
 \end{figure*}
 
 \begin{figure*}[t]
     \centering
     \includegraphics[width=0.84\textwidth]{figS4_docking_pocket_2x2.pdf}
-    \caption{Auxiliary $2\times 2$ 3D atomic docking pocket interaction maps (AutoDock Vina 1.2.7; single-compound prioritization only, not clinical proof).}
+    \caption{Auxiliary $2\times 2$ 2D projected ligand--residue contact schematics derived from AutoDock Vina 1.2.7 3D poses (single-compound prioritization only, not clinical proof).}
     \label{fig:S4_docking}
 \end{figure*}
 

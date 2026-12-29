@@ -39,7 +39,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from scipy.stats import wilcoxon
 
-ROOT = Path("/Users/rainzy/tcm-comm-hgt")
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1])))
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -899,8 +899,14 @@ def main():
         np.savez_compressed(cpath_cs, **mech_cs_ranks)
 
     # Load frozen B2 and B2_untrunc on CS-74 & 5-Fold 297 for exact paired comparison
-    z12 = np.load(ROOT / "submission_package/09_Code_Release_Clean/results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz")
-    z13 = np.load(ROOT / "submission_package/09_Code_Release_Clean/results/stage13_round3_revision/stage13b_b2_untrunc_ranks_int16.npz")
+    z12_p = ROOT / "results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz"
+    if not z12_p.exists():
+        z12_p = ROOT / "submission_package/09_Code_Release_Clean/results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz"
+    z13_p = ROOT / "results/stage13_round3_revision/stage13b_b2_untrunc_ranks_int16.npz"
+    if not z13_p.exists():
+        z13_p = ROOT / "submission_package/09_Code_Release_Clean/results/stage13_round3_revision/stage13b_b2_untrunc_ranks_int16.npz"
+    z12 = np.load(z12_p)
+    z13 = np.load(z13_p)
     z14 = np.load(R14_DIR / "stage14b_5fold_cv_297_ranks_int16.npz")
     b2_cs_ranks = z12["linear1l_cold_start__B2_WholeFull"]
     b2u_cs_ranks = z13["b2_untrunc__cold_start"]

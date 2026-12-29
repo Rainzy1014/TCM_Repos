@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import time
 from collections import defaultdict
 from pathlib import Path
@@ -46,7 +47,7 @@ from stage6_unified_master_eval import compute_herb_knn_scores, get_formula_herb
 from stage7c_holistic_decomposition import FlexibleLinearHGT
 from train_benchmark import sample_bpr_bce_batch, set_seed
 
-ROOT = Path("/Users/rainzy/tcm-comm-hgt")
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1])))
 PROC_DIR = ROOT / "data/processed"
 OUT_DIR = ROOT / "results/stage14_multi_reviewer_revision"
 CACHE_DIR = OUT_DIR / "stage14b_cache"
@@ -584,7 +585,10 @@ def main():
         np.savez_compressed(stf_cpath, ranks=stf_orig_ranks)
 
     stf_orig_metrics = eval_summary_from_ranks(stf_orig_ranks, p_to_row, orig_cs)
-    z1 = np.load(ROOT / "submission_package/09_Code_Release_Clean/results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz")
+    z1_p = ROOT / "results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz"
+    if not z1_p.exists():
+        z1_p = ROOT / "submission_package/09_Code_Release_Clean/results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz"
+    z1 = np.load(z1_p)
     b2_orig_ranks = z1["linear1l_cold_start__B2_WholeFull"]
     b2_orig_pf = eval_per_formula_ndcg10_from_ranks(b2_orig_ranks, p_to_row, orig_cs)
     stf_orig_pf = eval_per_formula_ndcg10_from_ranks(stf_orig_ranks, p_to_row, orig_cs)

@@ -12,10 +12,11 @@ Export copyright-safe, model-blinded human-audit workbooks for the public GitHub
 
 import csv
 import json
+import os
 import random
 from pathlib import Path
 
-ROOT = Path("/Users/rainzy/tcm-comm-hgt")
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1])))
 R14 = ROOT / "results/stage14_multi_reviewer_revision"
 R15 = ROOT / "results/stage15_v12_revision"
 R15.mkdir(parents=True, exist_ok=True)

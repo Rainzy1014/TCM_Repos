@@ -64,6 +64,7 @@ R12 = ROOT / "results" / "stage12_round2_revision"
 R13 = ROOT / "results" / "stage13_round3_revision"
 R14 = ROOT / "results" / "stage14_multi_reviewer_revision"
 R15 = ROOT / "results" / "stage15_v12_revision"
+R16 = ROOT / "results" / "stage16_v13_revision"
 PAPER = ROOT / "paper"
 
 PREPRINT_RE = re.compile(
@@ -593,21 +594,25 @@ def verify_structured_latex() -> None:
     if bib_keys != cited_keys or len(bib_keys) != 34:
         fail(f"BibTeX mismatch: bib={len(bib_keys)}, cited={len(cited_keys)}, diff={bib_keys ^ cited_keys}")
 
-    # 2. Structured row-level assertions on Main Table II (Full-width v1.2 Core Table)
+    # 2. Structured row-level assertions on Main Table II (v1.3 Cross-Architecture Matrix + M1-M5)
     m_t2 = re.search(r"\\label\{tab:unified_summary\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t2:
         fail("Could not parse Main Table II")
     t2 = m_t2.group(0)
     for row_key, expected_cells in [
-        ("B2} Whole-Formula", ["0.2548", "0.2620", "0.2535", "0.2738", "0.1952"]),
-        ("B2-untrunc", ["0.2584", "0.2604", "0.2524", "0.2757", "0.1952"]),
-        ("A1-cov-full", ["0.2263", "0.2318", "0.2129", "0.1915", "0.1838"]),
-        ("A1-untrunc", ["0.2214", "0.2251", "0.2118", "0.2054", "0.1824"]),
-        ("A2-AttnPool", ["0.2199", "0.2099", "0.2069", "0.2275", "0.1734"]),
-        ("A2-SetTransformer", ["0.1716", "0.1701", "0.1278", "0.1450"]),
-        ("B1-PureMech", ["0.2535", "0.2598"]),
-        ("B2-RolePerm", ["0.2563", "0.2812"]),
-        ("Herb-IDF kNN", ["0.2654", "0.2527", "0.2727", "0.1622"]),
+        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8909", "0.3423", "0.3362", "0.3352", "0.2272"]),
+        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.3437", "0.3416", "0.2297"]),
+        ("Ridge + \\texttt{A1-cov-full}", ["0.2967", "0.2954", "0.2872", "0.3191", "0.1869"]),
+        ("Ridge + \\texttt{A1-untrunc}", ["0.2934", "0.2918", "0.3372", "0.1852"]),
+        ("HGT + \\texttt{B2} Whole-Formula", ["0.2548", "0.2620", "0.9385", "0.2535", "0.2396", "0.2738", "0.1952"]),
+        ("HGT + \\texttt{A2-AttnPool}", [".2199", ".1716", ".2069", "0.1718"]),
+        ("ZeroMP-1L} + \\texttt{B2}", [".1613", ".1566", "0.1650"]),
+        ("Herb-IDF kNN} (Full-Train", ["0.2654", "0.2527", "0.2597", "0.2727", "0.1622"]),
+        ("M1}: Strict Pure Mech", [".3521", ".2472", "0.3346", "0.2234"]),
+        ("M2}: Pure Role Perm", [".3516", ".2552", "0.3426"]),
+        ("M3}: Pure Pair Perm", [".3564", ".2577", "0.3459"]),
+        ("M4}: Struct Only", [".3211", ".2293", "0.3128"]),
+        ("M5}: Cross-Formula", [".1931", ".2074", "0.1833"]),
     ]:
         line = next((l for l in t2.splitlines() if row_key in l), "")
         if not line or any(c not in line for c in expected_cells):
@@ -731,6 +736,75 @@ def verify_structured_latex() -> None:
         "Mechanism B1 0.2535 / RolePerm 0.2563 / UnkRole 0.2588; Warm B2 0.2925; Public Blinded 100+114)"
     )
 
+    # 2d. Verify Stage 16 (v1.3): Ridge cross-architecture matrix, ZeroMP/NoID, SD SetTransformer, Fresh Fam-5F <0.50, & Zero-Confound M1-M5!
+    fam_folds = json.loads((R16 / "fresh_family_grouped_5fold_seed101.json").read_text(encoding="utf-8"))
+    z16a = np.load(R16 / "stage16a_ridge_all_splits_ranks_int16.npz")
+    z16b = np.load(R16 / "stage16b_zeromp_sdsettf_fam5f_ranks_int16.npz")
+    z16c = np.load(R16 / "stage16c_clean_mech_hgt_ranks_int16.npz")
+
+    for mkey, exp_std, exp_sd, exp_tm in [
+        ("B2_WholeFull", 0.3512, 0.3423, 0.2272),
+        ("B2_untrunc", 0.3484, 0.3437, 0.2297),
+        ("A1_cov_full", 0.2967, 0.2954, 0.1869),
+        ("A1_untrunc", 0.2934, 0.2918, 0.1852),
+        ("Herb_IDF", 0.2675, 0.2466, 0.1478),
+        ("M1_StrictPureMech", 0.3521, 0.3346, 0.2234),
+        ("M2_PureRolePerm", 0.3516, 0.3426, 0.2281),
+        ("M3_PurePairPerm", 0.3564, 0.3459, 0.2253),
+        ("M4_StructOnly_NoMech", 0.3211, 0.3128, 0.2113),
+        ("M5_CrossFormulaMechSwap", 0.1931, 0.1833, 0.1361),
+    ]:
+        g_std = ndcg_oof(z16a[f"ridge_std5f__{mkey}"], folds)
+        g_sd = ndcg_oof(z16a[f"ridge_sd5f__{mkey}"], sd_folds)
+        g_tm = ndcg_oof(z16a[f"ridge_temp__{mkey}"], [sp_pub])
+        if abs(g_std - exp_std) > 0.0002 or abs(g_sd - exp_sd) > 0.0002 or abs(g_tm - exp_tm) > 0.0002:
+            fail(f"Stage 16A Ridge mismatch for {mkey}: std={g_std}/{exp_std}, sd={g_sd}/{exp_sd}, tm={g_tm}/{exp_tm}")
+
+    if abs(ndcg_oof(z16a["ridge_warm__B2_WholeFull"], [sp_warm]) - 0.2732) > 0.0002:
+        fail("Stage 16A Ridge Warm B2 mismatch")
+    if abs(ndcg_oof(z16a["ridge_fam5f_s101__B2_WholeFull"], fam_folds) - 0.3362) > 0.0002:
+        fail("Stage 16A Ridge Family-5F B2 mismatch")
+
+    for k16b, sp16b, exp16b in [
+        ("std5f__ZeroMP_B2", folds, 0.1613),
+        ("std5f__ZeroMP_A1cov", folds, 0.1579),
+        ("std5f__ZeroMP_NoID_B2", folds, 0.1566),
+        ("std5f__HGT_NoID_B2", folds, 0.2550),
+        ("warm__ZeroMP_B2", [sp_warm], 0.1309),
+        ("sd_oof_5fold__A2_SetTransformer", sd_folds, 0.1718),
+        ("fam5f_s101__HGT_B2", fam_folds, 0.2396),
+        ("fam5f_s101__HGT_A1cov", fam_folds, 0.1971),
+        ("fam5f_s101__ZeroMP_B2", fam_folds, 0.1650),
+        ("fam5f_s101__Herb_IDF_kNN", fam_folds, 0.2597),
+    ]:
+        got16b = ndcg_oof(z16b[k16b], sp16b)
+        if abs(got16b - exp16b) > 0.0002:
+            fail(f"Stage 16B mismatch for {k16b}: got {got16b}, exp {exp16b}")
+
+    for k16c, exp16c in [
+        ("M1_StrictPureMech", 0.2472),
+        ("M2_PureRolePerm", 0.2552),
+        ("M3_PurePairPerm", 0.2577),
+        ("M4_StructOnly_NoMech", 0.2293),
+        ("M5_CrossFormulaMechSwap", 0.2074),
+    ]:
+        got16c = ndcg_oof(z16c[f"std5f__{k16c}"], folds)
+        if abs(got16c - exp16c) > 0.0002:
+            fail(f"Stage 16C HGT mechanism mismatch for {k16c}: got {got16c}, exp {exp16c}")
+
+    # Portability & Completeness Audit: zero hardcoded /Users/ paths + stage8a present
+    if not (ROOT / "src" / "stage8a_herb_additive_text.py").exists():
+        fail("Missing src/stage8a_herb_additive_text.py in release package!")
+    for pyf in list((ROOT / "src").glob("*.py")) + list((ROOT / "pipeline").glob("*.py")) + list((ROOT / "paper").glob("*.py")):
+        if "/Users/" in pyf.read_text(encoding="utf-8"):
+            fail(f"Hardcoded host path '/Users/' found in {pyf.relative_to(ROOT)}!")
+
+    ok(
+        "Tier 2d: Stage 16 (v1.3) offline recomputation & portability PASSED "
+        "(Ridge 0.3512/0.3423/0.3362/0.2272; ZeroMP 0.1613/0.1309; SD SetTF 0.1718; "
+        "Fam5F HGT 0.2396 vs A1c 0.1971; Clean M1-M5 verified; 0 hardcoded /Users/ paths; stage8a included)"
+    )
+
     # 3. Structured row-level assertions on Table S8 (tab:S8_retro) — ALL 10 real random-30 + 5 showcase PMIDs!
     m_s8 = re.search(r"\\label\{tab:S8_retro\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s8:
@@ -756,8 +830,8 @@ def verify_structured_latex() -> None:
 
     # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III cells!
     m_t3 = re.search(r"\\label\{tab:main_bench\}.*?\\end\{tabular\}", main_tex, re.S)
-    if not m_t3 or "\\underline{0.9443}" not in m_t3.group(0) or "\\underline{0.9354}" in m_t3.group(0) or "0.2925" not in m_t3.group(0):
-        fail("Main Table III structured check (Warm 0.2925 & Temporal AUROC underline) failed!")
+    if not m_t3 or "\\underline{0.9443}" not in m_t3.group(0) or "\\underline{0.9354}" in m_t3.group(0) or "0.2925" not in m_t3.group(0) or "0.3520" not in m_t3.group(0) or "0.2285" not in m_t3.group(0):
+        fail("Main Table III structured check (Warm 0.2925, Ridge 0.3520/0.2285, Temporal AUROC underline) failed!")
     chk_txt = (ROOT / "CHECKSUMS.sha256").read_text(encoding="utf-8")
     if "__pycache__" in chk_txt or ".pyc" in chk_txt:
         fail("CHECKSUMS.sha256 contains unversioned .pyc / __pycache__ artifacts!")

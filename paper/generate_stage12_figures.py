@@ -7,6 +7,7 @@ stage12b_uniform_en_zero_drop.json):
 """
 
 import json
+import os
 from pathlib import Path
 
 import matplotlib
@@ -14,7 +15,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-ROOT = Path("/Users/rainzy/tcm-comm-hgt")
+ROOT = Path(os.environ.get("TCM_ROOT", str(Path(__file__).resolve().parents[1])))
 FIG_DIR = ROOT / "paper/figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 
