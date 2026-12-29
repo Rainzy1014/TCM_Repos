@@ -1,0 +1,2283 @@
+{
+  "runtime_sec": 8.5,
+  "device": "mps",
+  "disease_universe": {
+    "total": 1749,
+    "namespaces": {
+      "AmyCo": 14,
+      "DOID": 1168,
+      "ICD10": 566,
+      "OMIM": 1
+    },
+    "doid_count": 1168
+  },
+  "evidence_recovery": {
+    "n_pairs": 1744,
+    "total_listed_links": 2908,
+    "total_full_orig_links": 3268,
+    "total_full_union_links": 3662,
+    "recovered_beyond_5cap_orig": 360,
+    "recovered_beyond_80cap_union": 394,
+    "distinct_studies_listed": 2065,
+    "distinct_studies_full_union": 2576
+  },
+  "part15a_source_disjoint_5fold": {
+    "orig_5fold_full_id_test_overlap_pairs": 546,
+    "orig_5fold_full_id_test_overlap_formulas": 151,
+    "fold_overlap_logs": [
+      {
+        "fold": 0,
+        "n_test_formulas": 59,
+        "n_test_pairs": 350,
+        "n_test_pairs_overlapping_orig_train_full": 120,
+        "n_unique_test_studies": 623,
+        "n_shared_studies_stripped": 176,
+        "train_pairs_before": 1178,
+        "train_pairs_after": 1038,
+        "train_pairs_dropped": 140,
+        "train_pairs_kept_via_other_independent_study": 51,
+        "val_pairs_before": 216,
+        "val_pairs_after": 199,
+        "val_pairs_dropped": 17
+      },
+      {
+        "fold": 1,
+        "n_test_formulas": 59,
+        "n_test_pairs": 346,
+        "n_test_pairs_overlapping_orig_train_full": 118,
+        "n_unique_test_studies": 533,
+        "n_shared_studies_stripped": 107,
+        "train_pairs_before": 1135,
+        "train_pairs_after": 1033,
+        "train_pairs_dropped": 102,
+        "train_pairs_kept_via_other_independent_study": 45,
+        "val_pairs_before": 263,
+        "val_pairs_after": 239,
+        "val_pairs_dropped": 24
+      },
+      {
+        "fold": 2,
+        "n_test_formulas": 59,
+        "n_test_pairs": 349,
+        "n_test_pairs_overlapping_orig_train_full": 93,
+        "n_unique_test_studies": 593,
+        "n_shared_studies_stripped": 93,
+        "train_pairs_before": 1140,
+        "train_pairs_after": 1037,
+        "train_pairs_dropped": 103,
+        "train_pairs_kept_via_other_independent_study": 51,
+        "val_pairs_before": 255,
+        "val_pairs_after": 237,
+        "val_pairs_dropped": 18
+      },
+      {
+        "fold": 3,
+        "n_test_formulas": 60,
+        "n_test_pairs": 350,
+        "n_test_pairs_overlapping_orig_train_full": 113,
+        "n_unique_test_studies": 577,
+        "n_shared_studies_stripped": 144,
+        "train_pairs_before": 1176,
+        "train_pairs_after": 1060,
+        "train_pairs_dropped": 116,
+        "train_pairs_kept_via_other_independent_study": 66,
+        "val_pairs_before": 218,
+        "val_pairs_after": 198,
+        "val_pairs_dropped": 20
+      },
+      {
+        "fold": 4,
+        "n_test_formulas": 60,
+        "n_test_pairs": 349,
+        "n_test_pairs_overlapping_orig_train_full": 102,
+        "n_unique_test_studies": 620,
+        "n_shared_studies_stripped": 158,
+        "train_pairs_before": 1131,
+        "train_pairs_after": 1030,
+        "train_pairs_dropped": 101,
+        "train_pairs_kept_via_other_independent_study": 61,
+        "val_pairs_before": 264,
+        "val_pairs_after": 225,
+        "val_pairs_dropped": 39
+      }
+    ],
+    "pooled": {
+      "B2_WholeFull": {
+        "oof_297_ndcg10": 0.25353,
+        "fold_mean_ndcg10": 0.253445,
+        "fold_sd_ndcg10": 0.023769,
+        "fold_mean_auroc_all1749": 0.930258,
+        "fold_mean_auroc_doid1168": 0.925489,
+        "per_fold_ndcg10": [
+          0.2319,
+          0.2543,
+          0.2488,
+          0.2931,
+          0.2392
+        ]
+      },
+      "B2_untrunc": {
+        "oof_297_ndcg10": 0.252403,
+        "fold_mean_ndcg10": 0.252327,
+        "fold_sd_ndcg10": 0.023145,
+        "fold_mean_auroc_all1749": 0.930189,
+        "fold_mean_auroc_doid1168": 0.925278,
+        "per_fold_ndcg10": [
+          0.2307,
+          0.2553,
+          0.2484,
+          0.29,
+          0.2371
+        ]
+      },
+      "A1_cov_full": {
+        "oof_297_ndcg10": 0.212876,
+        "fold_mean_ndcg10": 0.212872,
+        "fold_sd_ndcg10": 0.02018,
+        "fold_mean_auroc_all1749": 0.927338,
+        "fold_mean_auroc_doid1168": 0.922042,
+        "per_fold_ndcg10": [
+          0.2088,
+          0.2011,
+          0.2276,
+          0.2385,
+          0.1884
+        ]
+      },
+      "A1_untrunc": {
+        "oof_297_ndcg10": 0.211823,
+        "fold_mean_ndcg10": 0.211802,
+        "fold_sd_ndcg10": 0.027283,
+        "fold_mean_auroc_all1749": 0.928949,
+        "fold_mean_auroc_doid1168": 0.922649,
+        "per_fold_ndcg10": [
+          0.2183,
+          0.194,
+          0.2169,
+          0.2508,
+          0.1791
+        ]
+      },
+      "A2_AttnPool": {
+        "oof_297_ndcg10": 0.206877,
+        "fold_mean_ndcg10": 0.206792,
+        "fold_sd_ndcg10": 0.015579,
+        "fold_mean_auroc_all1749": 0.932762,
+        "fold_mean_auroc_doid1168": 0.92364,
+        "per_fold_ndcg10": [
+          0.1955,
+          0.198,
+          0.2017,
+          0.2339,
+          0.2048
+        ]
+      },
+      "TwoTower_B2": {
+        "oof_297_ndcg10": 0.152734,
+        "fold_mean_ndcg10": 0.15264,
+        "fold_sd_ndcg10": 0.023529,
+        "fold_mean_auroc_all1749": 0.952828,
+        "fold_mean_auroc_doid1168": 0.929737,
+        "per_fold_ndcg10": [
+          0.1358,
+          0.1351,
+          0.1593,
+          0.1909,
+          0.1421
+        ]
+      },
+      "Herb_IDF_kNN": {
+        "oof_297_ndcg10": 0.252673,
+        "fold_mean_ndcg10": 0.25244,
+        "fold_sd_ndcg10": 0.048457,
+        "fold_mean_auroc_all1749": 0.945193,
+        "fold_mean_auroc_doid1168": 0.918728,
+        "per_fold_ndcg10": [
+          0.2195,
+          0.2351,
+          0.2335,
+          0.3383,
+          0.2358
+        ]
+      }
+    },
+    "contrasts": {
+      "B2_vs_B2_untrunc": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.25353,
+          "b_mean": 0.252403,
+          "diff": 0.001127,
+          "ci95": [
+            -0.003393,
+            0.005612
+          ],
+          "wilcoxon_p": 0.2846468902938277,
+          "wins": 99,
+          "ties": 117,
+          "losses": 81
+        },
+        "fold_wins_of_5": 4
+      },
+      "B2_vs_A1_cov_full": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.25353,
+          "b_mean": 0.212876,
+          "diff": 0.040654,
+          "ci95": [
+            0.029199,
+            0.052466
+          ],
+          "wilcoxon_p": 5.4434308853767094e-12,
+          "wins": 169,
+          "ties": 57,
+          "losses": 71
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_A1_untrunc": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.25353,
+          "b_mean": 0.211823,
+          "diff": 0.041707,
+          "ci95": [
+            0.029465,
+            0.054224
+          ],
+          "wilcoxon_p": 2.4893726844551645e-10,
+          "wins": 156,
+          "ties": 61,
+          "losses": 80
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_A2_AttnPool": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.25353,
+          "b_mean": 0.206877,
+          "diff": 0.046653,
+          "ci95": [
+            0.031295,
+            0.062135
+          ],
+          "wilcoxon_p": 6.936327998770675e-10,
+          "wins": 164,
+          "ties": 58,
+          "losses": 75
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_TwoTower_B2": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.25353,
+          "b_mean": 0.152734,
+          "diff": 0.100796,
+          "ci95": [
+            0.078475,
+            0.123715
+          ],
+          "wilcoxon_p": 3.2635256803123624e-16,
+          "wins": 179,
+          "ties": 57,
+          "losses": 61
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_Herb_IDF_kNN": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.25353,
+          "b_mean": 0.252673,
+          "diff": 0.000857,
+          "ci95": [
+            -0.018129,
+            0.019392
+          ],
+          "wilcoxon_p": 0.38987329765201706,
+          "wins": 129,
+          "ties": 58,
+          "losses": 110
+        },
+        "fold_wins_of_5": 4
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "all1749": {
+          "B2_WholeFull": {
+            "Recall@10": 0.252091,
+            "Recall@20": 0.395632,
+            "NDCG@10": 0.231853,
+            "MRR": 0.342261,
+            "AUPRC": 0.186935,
+            "AUROC": 0.919127
+          },
+          "B2_untrunc": {
+            "Recall@10": 0.247779,
+            "Recall@20": 0.394223,
+            "NDCG@10": 0.230749,
+            "MRR": 0.347623,
+            "AUPRC": 0.185501,
+            "AUROC": 0.918754
+          },
+          "A1_cov_full": {
+            "Recall@10": 0.228343,
+            "Recall@20": 0.394107,
+            "NDCG@10": 0.208803,
+            "MRR": 0.319027,
+            "AUPRC": 0.172734,
+            "AUROC": 0.913891
+          },
+          "A1_untrunc": {
+            "Recall@10": 0.248132,
+            "Recall@20": 0.392321,
+            "NDCG@10": 0.21826,
+            "MRR": 0.31588,
+            "AUPRC": 0.174083,
+            "AUROC": 0.91465
+          },
+          "A2_AttnPool": {
+            "Recall@10": 0.192821,
+            "Recall@20": 0.348752,
+            "NDCG@10": 0.19546,
+            "MRR": 0.325749,
+            "AUPRC": 0.166277,
+            "AUROC": 0.917518
+          },
+          "TwoTower_B2": {
+            "Recall@10": 0.142704,
+            "Recall@20": 0.296493,
+            "NDCG@10": 0.135839,
+            "MRR": 0.224071,
+            "AUPRC": 0.124218,
+            "AUROC": 0.943874
+          },
+          "Herb_IDF_kNN": {
+            "Recall@10": 0.24206,
+            "Recall@20": 0.415105,
+            "NDCG@10": 0.219501,
+            "MRR": 0.347015,
+            "AUPRC": 0.173047,
+            "AUROC": 0.934499
+          }
+        },
+        "doid1168": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.231853,
+            "NDCG@10_std": 0.006735,
+            "Recall@10": 0.252091,
+            "AUROC": 0.913377,
+            "AUPRC": 0.187196,
+            "n_formulas": 59
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.230749,
+            "NDCG@10_std": 0.004618,
+            "Recall@10": 0.247779,
+            "AUROC": 0.912654,
+            "AUPRC": 0.185748,
+            "n_formulas": 59
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.208803,
+            "NDCG@10_std": 0.002364,
+            "Recall@10": 0.228343,
+            "AUROC": 0.909474,
+            "AUPRC": 0.173021,
+            "n_formulas": 59
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.21826,
+            "NDCG@10_std": 0.012593,
+            "Recall@10": 0.248132,
+            "AUROC": 0.909208,
+            "AUPRC": 0.174364,
+            "n_formulas": 59
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.19546,
+            "NDCG@10_std": 0.007896,
+            "Recall@10": 0.192821,
+            "AUROC": 0.909804,
+            "AUPRC": 0.166515,
+            "n_formulas": 59
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.135839,
+            "NDCG@10_std": 0.005204,
+            "Recall@10": 0.142704,
+            "AUROC": 0.916847,
+            "AUPRC": 0.124228,
+            "n_formulas": 59
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.219501,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.24206,
+            "AUROC": 0.902901,
+            "AUPRC": 0.173067,
+            "n_formulas": 59
+          }
+        }
+      },
+      {
+        "fold": 1,
+        "all1749": {
+          "B2_WholeFull": {
+            "Recall@10": 0.312381,
+            "Recall@20": 0.497221,
+            "NDCG@10": 0.254251,
+            "MRR": 0.336865,
+            "AUPRC": 0.212331,
+            "AUROC": 0.929852
+          },
+          "B2_untrunc": {
+            "Recall@10": 0.325731,
+            "Recall@20": 0.502154,
+            "NDCG@10": 0.255285,
+            "MRR": 0.326543,
+            "AUPRC": 0.211374,
+            "AUROC": 0.930163
+          },
+          "A1_cov_full": {
+            "Recall@10": 0.252978,
+            "Recall@20": 0.418698,
+            "NDCG@10": 0.201083,
+            "MRR": 0.287481,
+            "AUPRC": 0.173036,
+            "AUROC": 0.92759
+          },
+          "A1_untrunc": {
+            "Recall@10": 0.255659,
+            "Recall@20": 0.421878,
+            "NDCG@10": 0.193972,
+            "MRR": 0.280508,
+            "AUPRC": 0.166025,
+            "AUROC": 0.941099
+          },
+          "A2_AttnPool": {
+            "Recall@10": 0.278685,
+            "Recall@20": 0.42476,
+            "NDCG@10": 0.198032,
+            "MRR": 0.256172,
+            "AUPRC": 0.169001,
+            "AUROC": 0.932027
+          },
+          "TwoTower_B2": {
+            "Recall@10": 0.194822,
+            "Recall@20": 0.391083,
+            "NDCG@10": 0.135068,
+            "MRR": 0.189263,
+            "AUPRC": 0.119343,
+            "AUROC": 0.957224
+          },
+          "Herb_IDF_kNN": {
+            "Recall@10": 0.311735,
+            "Recall@20": 0.422569,
+            "NDCG@10": 0.235114,
+            "MRR": 0.323098,
+            "AUPRC": 0.187187,
+            "AUROC": 0.946729
+          }
+        },
+        "doid1168": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.254251,
+            "NDCG@10_std": 0.014644,
+            "Recall@10": 0.312381,
+            "AUROC": 0.926476,
+            "AUPRC": 0.212618,
+            "n_formulas": 59
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.255285,
+            "NDCG@10_std": 0.01121,
+            "Recall@10": 0.325731,
+            "AUROC": 0.926578,
+            "AUPRC": 0.211662,
+            "n_formulas": 59
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.201083,
+            "NDCG@10_std": 0.030172,
+            "Recall@10": 0.252978,
+            "AUROC": 0.92314,
+            "AUPRC": 0.173313,
+            "n_formulas": 59
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.193972,
+            "NDCG@10_std": 0.047339,
+            "Recall@10": 0.255659,
+            "AUROC": 0.932694,
+            "AUPRC": 0.166209,
+            "n_formulas": 59
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.198032,
+            "NDCG@10_std": 0.022606,
+            "Recall@10": 0.278685,
+            "AUROC": 0.924182,
+            "AUPRC": 0.169242,
+            "n_formulas": 59
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.135068,
+            "NDCG@10_std": 0.008357,
+            "Recall@10": 0.194822,
+            "AUROC": 0.935978,
+            "AUPRC": 0.119347,
+            "n_formulas": 59
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.235114,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.311735,
+            "AUROC": 0.92093,
+            "AUPRC": 0.187198,
+            "n_formulas": 59
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "all1749": {
+          "B2_WholeFull": {
+            "Recall@10": 0.322086,
+            "Recall@20": 0.483964,
+            "NDCG@10": 0.248814,
+            "MRR": 0.339042,
+            "AUPRC": 0.202181,
+            "AUROC": 0.934251
+          },
+          "B2_untrunc": {
+            "Recall@10": 0.301788,
+            "Recall@20": 0.481543,
+            "NDCG@10": 0.24841,
+            "MRR": 0.348944,
+            "AUPRC": 0.208894,
+            "AUROC": 0.935346
+          },
+          "A1_cov_full": {
+            "Recall@10": 0.293926,
+            "Recall@20": 0.482774,
+            "NDCG@10": 0.227586,
+            "MRR": 0.299354,
+            "AUPRC": 0.191639,
+            "AUROC": 0.933793
+          },
+          "A1_untrunc": {
+            "Recall@10": 0.27399,
+            "Recall@20": 0.458898,
+            "NDCG@10": 0.216915,
+            "MRR": 0.292018,
+            "AUPRC": 0.187293,
+            "AUROC": 0.934247
+          },
+          "A2_AttnPool": {
+            "Recall@10": 0.265754,
+            "Recall@20": 0.429384,
+            "NDCG@10": 0.201702,
+            "MRR": 0.279716,
+            "AUPRC": 0.169268,
+            "AUROC": 0.951319
+          },
+          "TwoTower_B2": {
+            "Recall@10": 0.20558,
+            "Recall@20": 0.388641,
+            "NDCG@10": 0.159278,
+            "MRR": 0.256714,
+            "AUPRC": 0.13602,
+            "AUROC": 0.956081
+          },
+          "Herb_IDF_kNN": {
+            "Recall@10": 0.310966,
+            "Recall@20": 0.481964,
+            "NDCG@10": 0.23349,
+            "MRR": 0.309963,
+            "AUPRC": 0.188916,
+            "AUROC": 0.949009
+          }
+        },
+        "doid1168": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.248814,
+            "NDCG@10_std": 0.011508,
+            "Recall@10": 0.322086,
+            "AUROC": 0.9303,
+            "AUPRC": 0.202606,
+            "n_formulas": 59
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.24841,
+            "NDCG@10_std": 0.008947,
+            "Recall@10": 0.301788,
+            "AUROC": 0.931029,
+            "AUPRC": 0.209336,
+            "n_formulas": 59
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.227586,
+            "NDCG@10_std": 0.012587,
+            "Recall@10": 0.293926,
+            "AUROC": 0.928814,
+            "AUPRC": 0.191967,
+            "n_formulas": 59
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.216915,
+            "NDCG@10_std": 0.007894,
+            "Recall@10": 0.27399,
+            "AUROC": 0.928284,
+            "AUPRC": 0.18759,
+            "n_formulas": 59
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.201702,
+            "NDCG@10_std": 0.037316,
+            "Recall@10": 0.265754,
+            "AUROC": 0.938336,
+            "AUPRC": 0.169386,
+            "n_formulas": 59
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.159278,
+            "NDCG@10_std": 0.006217,
+            "Recall@10": 0.20558,
+            "AUROC": 0.934506,
+            "AUPRC": 0.136026,
+            "n_formulas": 59
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.23349,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.310966,
+            "AUROC": 0.924448,
+            "AUPRC": 0.188942,
+            "n_formulas": 59
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "all1749": {
+          "B2_WholeFull": {
+            "Recall@10": 0.327512,
+            "Recall@20": 0.501545,
+            "NDCG@10": 0.293065,
+            "MRR": 0.426892,
+            "AUPRC": 0.240238,
+            "AUROC": 0.952409
+          },
+          "B2_untrunc": {
+            "Recall@10": 0.335152,
+            "Recall@20": 0.511714,
+            "NDCG@10": 0.290045,
+            "MRR": 0.419091,
+            "AUPRC": 0.238378,
+            "AUROC": 0.950844
+          },
+          "A1_cov_full": {
+            "Recall@10": 0.256579,
+            "Recall@20": 0.463512,
+            "NDCG@10": 0.238508,
+            "MRR": 0.38412,
+            "AUPRC": 0.202554,
+            "AUROC": 0.953396
+          },
+          "A1_untrunc": {
+            "Recall@10": 0.284624,
+            "Recall@20": 0.461343,
+            "NDCG@10": 0.250793,
+            "MRR": 0.371053,
+            "AUPRC": 0.207013,
+            "AUROC": 0.952995
+          },
+          "A2_AttnPool": {
+            "Recall@10": 0.252514,
+            "Recall@20": 0.434487,
+            "NDCG@10": 0.23392,
+            "MRR": 0.34861,
+            "AUPRC": 0.20272,
+            "AUROC": 0.952666
+          },
+          "TwoTower_B2": {
+            "Recall@10": 0.258678,
+            "Recall@20": 0.363636,
+            "NDCG@10": 0.190949,
+            "MRR": 0.263821,
+            "AUPRC": 0.147471,
+            "AUROC": 0.956479
+          },
+          "Herb_IDF_kNN": {
+            "Recall@10": 0.381216,
+            "Recall@20": 0.504238,
+            "NDCG@10": 0.338295,
+            "MRR": 0.46058,
+            "AUPRC": 0.265574,
+            "AUROC": 0.962701
+          }
+        },
+        "doid1168": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.293065,
+            "NDCG@10_std": 0.01977,
+            "Recall@10": 0.327512,
+            "AUROC": 0.946513,
+            "AUPRC": 0.240433,
+            "n_formulas": 60
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.290045,
+            "NDCG@10_std": 0.018848,
+            "Recall@10": 0.335152,
+            "AUROC": 0.945131,
+            "AUPRC": 0.238628,
+            "n_formulas": 60
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.238508,
+            "NDCG@10_std": 0.020995,
+            "Recall@10": 0.256579,
+            "AUROC": 0.945636,
+            "AUPRC": 0.202744,
+            "n_formulas": 60
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.250793,
+            "NDCG@10_std": 0.012124,
+            "Recall@10": 0.284624,
+            "AUROC": 0.946215,
+            "AUPRC": 0.207208,
+            "n_formulas": 60
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.23392,
+            "NDCG@10_std": 0.00902,
+            "Recall@10": 0.252514,
+            "AUROC": 0.944425,
+            "AUPRC": 0.202874,
+            "n_formulas": 60
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.190949,
+            "NDCG@10_std": 0.004815,
+            "Recall@10": 0.258678,
+            "AUROC": 0.93496,
+            "AUPRC": 0.147475,
+            "n_formulas": 60
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.338295,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.381216,
+            "AUROC": 0.944532,
+            "AUPRC": 0.26558,
+            "n_formulas": 60
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "all1749": {
+          "B2_WholeFull": {
+            "Recall@10": 0.270861,
+            "Recall@20": 0.406867,
+            "NDCG@10": 0.23924,
+            "MRR": 0.350822,
+            "AUPRC": 0.190358,
+            "AUROC": 0.915649
+          },
+          "B2_untrunc": {
+            "Recall@10": 0.267092,
+            "Recall@20": 0.411074,
+            "NDCG@10": 0.237145,
+            "MRR": 0.349215,
+            "AUPRC": 0.189856,
+            "AUROC": 0.915836
+          },
+          "A1_cov_full": {
+            "Recall@10": 0.212953,
+            "Recall@20": 0.373925,
+            "NDCG@10": 0.188382,
+            "MRR": 0.289468,
+            "AUPRC": 0.158162,
+            "AUROC": 0.908018
+          },
+          "A1_untrunc": {
+            "Recall@10": 0.195314,
+            "Recall@20": 0.378279,
+            "NDCG@10": 0.179071,
+            "MRR": 0.290403,
+            "AUPRC": 0.155589,
+            "AUROC": 0.901756
+          },
+          "A2_AttnPool": {
+            "Recall@10": 0.248849,
+            "Recall@20": 0.386635,
+            "NDCG@10": 0.204845,
+            "MRR": 0.309227,
+            "AUPRC": 0.16545,
+            "AUROC": 0.910278
+          },
+          "TwoTower_B2": {
+            "Recall@10": 0.140365,
+            "Recall@20": 0.317409,
+            "NDCG@10": 0.142068,
+            "MRR": 0.242155,
+            "AUPRC": 0.134183,
+            "AUROC": 0.950484
+          },
+          "Herb_IDF_kNN": {
+            "Recall@10": 0.253589,
+            "Recall@20": 0.37283,
+            "NDCG@10": 0.2358,
+            "MRR": 0.345943,
+            "AUPRC": 0.190776,
+            "AUROC": 0.933025
+          }
+        },
+        "doid1168": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.23924,
+            "NDCG@10_std": 0.007935,
+            "Recall@10": 0.270861,
+            "AUROC": 0.910781,
+            "AUPRC": 0.190664,
+            "n_formulas": 60
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.237145,
+            "NDCG@10_std": 0.009224,
+            "Recall@10": 0.267092,
+            "AUROC": 0.910999,
+            "AUPRC": 0.190162,
+            "n_formulas": 60
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.188382,
+            "NDCG@10_std": 0.01449,
+            "Recall@10": 0.212953,
+            "AUROC": 0.903144,
+            "AUPRC": 0.158496,
+            "n_formulas": 60
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.179071,
+            "NDCG@10_std": 0.012914,
+            "Recall@10": 0.195314,
+            "AUROC": 0.896846,
+            "AUPRC": 0.15594,
+            "n_formulas": 60
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.204845,
+            "NDCG@10_std": 0.011804,
+            "Recall@10": 0.248849,
+            "AUROC": 0.901452,
+            "AUPRC": 0.165697,
+            "n_formulas": 60
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.142068,
+            "NDCG@10_std": 0.001137,
+            "Recall@10": 0.140365,
+            "AUROC": 0.926396,
+            "AUPRC": 0.134187,
+            "n_formulas": 60
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.2358,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.253589,
+            "AUROC": 0.900827,
+            "AUPRC": 0.190793,
+            "n_formulas": 60
+          }
+        }
+      }
+    ]
+  },
+  "part15b_doid1168_retrain_5fold": {
+    "pooled": {
+      "B2_WholeFull": {
+        "oof_297_ndcg10": 0.261987,
+        "fold_mean_ndcg10": 0.261973,
+        "fold_sd_ndcg10": 0.022376,
+        "oof_297_auroc": 0.938457,
+        "oof_297_auprc": 0.213152,
+        "oof_297_recall10": 0.307596,
+        "fold_mean_auroc": 0.938476,
+        "per_fold_ndcg10": [
+          0.2534,
+          0.2573,
+          0.2712,
+          0.2941,
+          0.2339
+        ],
+        "per_fold_auroc": [
+          0.934,
+          0.9379,
+          0.9494,
+          0.9542,
+          0.9169
+        ]
+      },
+      "B2_untrunc": {
+        "oof_297_ndcg10": 0.260404,
+        "fold_mean_ndcg10": 0.260399,
+        "fold_sd_ndcg10": 0.019542,
+        "oof_297_auroc": 0.938412,
+        "oof_297_auprc": 0.212499,
+        "oof_297_recall10": 0.306519,
+        "fold_mean_auroc": 0.93843,
+        "per_fold_ndcg10": [
+          0.2505,
+          0.2602,
+          0.2691,
+          0.2871,
+          0.235
+        ],
+        "per_fold_auroc": [
+          0.9339,
+          0.9378,
+          0.949,
+          0.9541,
+          0.9173
+        ]
+      },
+      "A1_cov_full": {
+        "oof_297_ndcg10": 0.23183,
+        "fold_mean_ndcg10": 0.231848,
+        "fold_sd_ndcg10": 0.018901,
+        "oof_297_auroc": 0.936025,
+        "oof_297_auprc": 0.191621,
+        "oof_297_recall10": 0.271524,
+        "fold_mean_auroc": 0.936036,
+        "per_fold_ndcg10": [
+          0.2261,
+          0.234,
+          0.2408,
+          0.2546,
+          0.2037
+        ],
+        "per_fold_auroc": [
+          0.9323,
+          0.9344,
+          0.9447,
+          0.9525,
+          0.9163
+        ]
+      },
+      "A1_untrunc": {
+        "oof_297_ndcg10": 0.22515,
+        "fold_mean_ndcg10": 0.225124,
+        "fold_sd_ndcg10": 0.019863,
+        "oof_297_auroc": 0.937435,
+        "oof_297_auprc": 0.186686,
+        "oof_297_recall10": 0.26233,
+        "fold_mean_auroc": 0.937456,
+        "per_fold_ndcg10": [
+          0.2128,
+          0.2244,
+          0.2303,
+          0.2552,
+          0.2029
+        ],
+        "per_fold_auroc": [
+          0.9306,
+          0.9426,
+          0.9452,
+          0.9514,
+          0.9175
+        ]
+      },
+      "A2_AttnPool": {
+        "oof_297_ndcg10": 0.209933,
+        "fold_mean_ndcg10": 0.209872,
+        "fold_sd_ndcg10": 0.014651,
+        "oof_297_auroc": 0.938606,
+        "oof_297_auprc": 0.177921,
+        "oof_297_recall10": 0.246449,
+        "fold_mean_auroc": 0.938618,
+        "per_fold_ndcg10": [
+          0.1987,
+          0.2027,
+          0.21,
+          0.2351,
+          0.2028
+        ],
+        "per_fold_auroc": [
+          0.9309,
+          0.9371,
+          0.9514,
+          0.9474,
+          0.9262
+        ]
+      },
+      "A2_SetTransformer": {
+        "oof_297_ndcg10": 0.170054,
+        "fold_mean_ndcg10": 0.170006,
+        "fold_sd_ndcg10": 0.017595,
+        "oof_297_auroc": 0.949442,
+        "oof_297_auprc": 0.150286,
+        "oof_297_recall10": 0.208338,
+        "fold_mean_auroc": 0.949436,
+        "per_fold_ndcg10": [
+          0.157,
+          0.1606,
+          0.1782,
+          0.1972,
+          0.1569
+        ],
+        "per_fold_auroc": [
+          0.9412,
+          0.9489,
+          0.9565,
+          0.9552,
+          0.9453
+        ]
+      },
+      "TwoTower_B2": {
+        "oof_297_ndcg10": 0.164012,
+        "fold_mean_ndcg10": 0.163967,
+        "fold_sd_ndcg10": 0.017948,
+        "oof_297_auroc": 0.938807,
+        "oof_297_auprc": 0.13975,
+        "oof_297_recall10": 0.200121,
+        "fold_mean_auroc": 0.938791,
+        "per_fold_ndcg10": [
+          0.1582,
+          0.1549,
+          0.1653,
+          0.1939,
+          0.1474
+        ],
+        "per_fold_auroc": [
+          0.9285,
+          0.9416,
+          0.9415,
+          0.9436,
+          0.9387
+        ]
+      },
+      "Herb_IDF_kNN": {
+        "oof_297_ndcg10": 0.265423,
+        "fold_mean_ndcg10": 0.265232,
+        "fold_sd_ndcg10": 0.050034,
+        "oof_297_auroc": 0.93388,
+        "oof_297_auprc": 0.217861,
+        "oof_297_recall10": 0.304385,
+        "fold_mean_auroc": 0.933909,
+        "per_fold_ndcg10": [
+          0.2447,
+          0.2516,
+          0.2426,
+          0.354,
+          0.2333
+        ],
+        "per_fold_auroc": [
+          0.9288,
+          0.9348,
+          0.9466,
+          0.9511,
+          0.9082
+        ]
+      }
+    },
+    "contrasts": {
+      "B2_vs_B2_untrunc": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.260404,
+          "diff": 0.001584,
+          "ci95": [
+            -0.001531,
+            0.004792
+          ],
+          "wilcoxon_p": 0.18699874941761407,
+          "wins": 94,
+          "ties": 124,
+          "losses": 79
+        },
+        "fold_wins_of_5": 3
+      },
+      "B2_vs_A1_cov_full": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.23183,
+          "diff": 0.030157,
+          "ci95": [
+            0.018791,
+            0.041704
+          ],
+          "wilcoxon_p": 3.205419621539089e-07,
+          "wins": 155,
+          "ties": 58,
+          "losses": 84
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_A1_untrunc": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.22515,
+          "diff": 0.036837,
+          "ci95": [
+            0.024722,
+            0.049094
+          ],
+          "wilcoxon_p": 6.333407780961845e-09,
+          "wins": 163,
+          "ties": 56,
+          "losses": 78
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_A2_AttnPool": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.209933,
+          "diff": 0.052054,
+          "ci95": [
+            0.038054,
+            0.066306
+          ],
+          "wilcoxon_p": 6.643605885723736e-11,
+          "wins": 167,
+          "ties": 57,
+          "losses": 73
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_A2_SetTransformer": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.170054,
+          "diff": 0.091933,
+          "ci95": [
+            0.070761,
+            0.113437
+          ],
+          "wilcoxon_p": 1.2405106713004895e-15,
+          "wins": 179,
+          "ties": 56,
+          "losses": 62
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_TwoTower_B2": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.164012,
+          "diff": 0.097975,
+          "ci95": [
+            0.07547,
+            0.12073
+          ],
+          "wilcoxon_p": 2.695484445317412e-15,
+          "wins": 177,
+          "ties": 60,
+          "losses": 60
+        },
+        "fold_wins_of_5": 5
+      },
+      "B2_vs_Herb_IDF_kNN": {
+        "all_297": {
+          "n": 297,
+          "a_mean": 0.261987,
+          "b_mean": 0.265423,
+          "diff": -0.003436,
+          "ci95": [
+            -0.02309,
+            0.016146
+          ],
+          "wilcoxon_p": 0.8934640526349238,
+          "wins": 128,
+          "ties": 60,
+          "losses": 109
+        },
+        "fold_wins_of_5": 4
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "metrics": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.253351,
+            "NDCG@10_std": 0.013623,
+            "Recall@10": 0.277576,
+            "AUROC": 0.933965,
+            "AUPRC": 0.203006,
+            "n_formulas": 59
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.25055,
+            "NDCG@10_std": 0.013754,
+            "Recall@10": 0.273222,
+            "AUROC": 0.933892,
+            "AUPRC": 0.202927,
+            "n_formulas": 59
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.226149,
+            "NDCG@10_std": 0.008935,
+            "Recall@10": 0.237186,
+            "AUROC": 0.932287,
+            "AUPRC": 0.186638,
+            "n_formulas": 59
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.212835,
+            "NDCG@10_std": 0.010884,
+            "Recall@10": 0.222722,
+            "AUROC": 0.930634,
+            "AUPRC": 0.179574,
+            "n_formulas": 59
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.198737,
+            "NDCG@10_std": 0.007612,
+            "Recall@10": 0.213743,
+            "AUROC": 0.930894,
+            "AUPRC": 0.169525,
+            "n_formulas": 59
+          },
+          "A2_SetTransformer": {
+            "NDCG@10": 0.156997,
+            "NDCG@10_std": 0.00212,
+            "Recall@10": 0.198211,
+            "AUROC": 0.941202,
+            "AUPRC": 0.135296,
+            "n_formulas": 59
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.158245,
+            "NDCG@10_std": 0.004768,
+            "Recall@10": 0.182878,
+            "AUROC": 0.92851,
+            "AUPRC": 0.131231,
+            "n_formulas": 59
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.244702,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.259138,
+            "AUROC": 0.928815,
+            "AUPRC": 0.201411,
+            "n_formulas": 59
+          }
+        }
+      },
+      {
+        "fold": 1,
+        "metrics": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.257269,
+            "NDCG@10_std": 0.021347,
+            "Recall@10": 0.308785,
+            "AUROC": 0.93791,
+            "AUPRC": 0.212247,
+            "n_formulas": 59
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.260224,
+            "NDCG@10_std": 0.023165,
+            "Recall@10": 0.314698,
+            "AUROC": 0.937843,
+            "AUPRC": 0.214623,
+            "n_formulas": 59
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.234044,
+            "NDCG@10_std": 0.008822,
+            "Recall@10": 0.286327,
+            "AUROC": 0.934354,
+            "AUPRC": 0.190368,
+            "n_formulas": 59
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.224404,
+            "NDCG@10_std": 0.031836,
+            "Recall@10": 0.271974,
+            "AUROC": 0.942583,
+            "AUPRC": 0.183444,
+            "n_formulas": 59
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.202747,
+            "NDCG@10_std": 0.030847,
+            "Recall@10": 0.264352,
+            "AUROC": 0.937123,
+            "AUPRC": 0.172686,
+            "n_formulas": 59
+          },
+          "A2_SetTransformer": {
+            "NDCG@10": 0.160619,
+            "NDCG@10_std": 0.015073,
+            "Recall@10": 0.207645,
+            "AUROC": 0.948942,
+            "AUPRC": 0.145235,
+            "n_formulas": 59
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.154944,
+            "NDCG@10_std": 0.008527,
+            "Recall@10": 0.204368,
+            "AUROC": 0.941587,
+            "AUPRC": 0.131593,
+            "n_formulas": 59
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.251556,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.300329,
+            "AUROC": 0.934849,
+            "AUPRC": 0.20949,
+            "n_formulas": 59
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "metrics": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.271171,
+            "NDCG@10_std": 0.000987,
+            "Recall@10": 0.350404,
+            "AUROC": 0.949449,
+            "AUPRC": 0.21848,
+            "n_formulas": 59
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.269124,
+            "NDCG@10_std": 0.009675,
+            "Recall@10": 0.355373,
+            "AUROC": 0.94901,
+            "AUPRC": 0.215443,
+            "n_formulas": 59
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.240782,
+            "NDCG@10_std": 0.005645,
+            "Recall@10": 0.304714,
+            "AUROC": 0.944733,
+            "AUPRC": 0.204178,
+            "n_formulas": 59
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.230262,
+            "NDCG@10_std": 0.007321,
+            "Recall@10": 0.283117,
+            "AUROC": 0.945188,
+            "AUPRC": 0.196623,
+            "n_formulas": 59
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.209972,
+            "NDCG@10_std": 0.035933,
+            "Recall@10": 0.260482,
+            "AUROC": 0.951431,
+            "AUPRC": 0.178726,
+            "n_formulas": 59
+          },
+          "A2_SetTransformer": {
+            "NDCG@10": 0.178247,
+            "NDCG@10_std": 0.010926,
+            "Recall@10": 0.220444,
+            "AUROC": 0.956547,
+            "AUPRC": 0.160287,
+            "n_formulas": 59
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.165288,
+            "NDCG@10_std": 0.009656,
+            "Recall@10": 0.209281,
+            "AUROC": 0.941495,
+            "AUPRC": 0.142819,
+            "n_formulas": 59
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.242594,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.296436,
+            "AUROC": 0.946565,
+            "AUPRC": 0.20635,
+            "n_formulas": 59
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "metrics": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.294147,
+            "NDCG@10_std": 0.020316,
+            "Recall@10": 0.323884,
+            "AUROC": 0.954185,
+            "AUPRC": 0.243601,
+            "n_formulas": 60
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.287065,
+            "NDCG@10_std": 0.023633,
+            "Recall@10": 0.30907,
+            "AUROC": 0.954086,
+            "AUPRC": 0.240473,
+            "n_formulas": 60
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.254601,
+            "NDCG@10_std": 0.011359,
+            "Recall@10": 0.288306,
+            "AUROC": 0.952519,
+            "AUPRC": 0.211795,
+            "n_formulas": 60
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.255224,
+            "NDCG@10_std": 0.015762,
+            "Recall@10": 0.298446,
+            "AUROC": 0.951418,
+            "AUPRC": 0.209467,
+            "n_formulas": 60
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.235061,
+            "NDCG@10_std": 0.024488,
+            "Recall@10": 0.255008,
+            "AUROC": 0.947405,
+            "AUPRC": 0.201328,
+            "n_formulas": 60
+          },
+          "A2_SetTransformer": {
+            "NDCG@10": 0.197244,
+            "NDCG@10_std": 0.022429,
+            "Recall@10": 0.232389,
+            "AUROC": 0.955193,
+            "AUPRC": 0.166931,
+            "n_formulas": 60
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.193944,
+            "NDCG@10_std": 0.004292,
+            "Recall@10": 0.256426,
+            "AUROC": 0.943617,
+            "AUPRC": 0.154712,
+            "n_formulas": 60
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.353974,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.414842,
+            "AUROC": 0.951119,
+            "AUPRC": 0.275463,
+            "n_formulas": 60
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "metrics": {
+          "B2_WholeFull": {
+            "NDCG@10": 0.233929,
+            "NDCG@10_std": 0.008819,
+            "Recall@10": 0.277564,
+            "AUROC": 0.916873,
+            "AUPRC": 0.188331,
+            "n_formulas": 60
+          },
+          "B2_untrunc": {
+            "NDCG@10": 0.235034,
+            "NDCG@10_std": 0.008693,
+            "Recall@10": 0.280629,
+            "AUROC": 0.917321,
+            "AUPRC": 0.188953,
+            "n_formulas": 60
+          },
+          "A1_cov_full": {
+            "NDCG@10": 0.203666,
+            "NDCG@10_std": 0.014065,
+            "Recall@10": 0.241316,
+            "AUROC": 0.916288,
+            "AUPRC": 0.165233,
+            "n_formulas": 60
+          },
+          "A1_untrunc": {
+            "NDCG@10": 0.202894,
+            "NDCG@10_std": 0.020713,
+            "Recall@10": 0.235238,
+            "AUROC": 0.917455,
+            "AUPRC": 0.164314,
+            "n_formulas": 60
+          },
+          "A2_AttnPool": {
+            "NDCG@10": 0.202844,
+            "NDCG@10_std": 0.025113,
+            "Recall@10": 0.238649,
+            "AUROC": 0.926238,
+            "AUPRC": 0.167125,
+            "n_formulas": 60
+          },
+          "A2_SetTransformer": {
+            "NDCG@10": 0.156924,
+            "NDCG@10_std": 0.014902,
+            "Recall@10": 0.183021,
+            "AUROC": 0.945297,
+            "AUPRC": 0.143515,
+            "n_formulas": 60
+          },
+          "TwoTower_B2": {
+            "NDCG@10": 0.147415,
+            "NDCG@10_std": 0.003276,
+            "Recall@10": 0.147587,
+            "AUROC": 0.938746,
+            "AUPRC": 0.138169,
+            "n_formulas": 60
+          },
+          "Herb_IDF_kNN": {
+            "NDCG@10": 0.233332,
+            "NDCG@10_std": 0.0,
+            "Recall@10": 0.250227,
+            "AUROC": 0.908195,
+            "AUPRC": 0.195984,
+            "n_formulas": 60
+          }
+        }
+      }
+    ]
+  },
+  "part15c_mechanism_controls": {
+    "b2_orig_mean_len": 192.6,
+    "b2_perm_mean_len": 192.62,
+    "n_roles_permuted": 1282,
+    "n_syns_replaced": 1154,
+    "b2u_unk_changed_formulas": 12,
+    "b2u_unk_edges": 336,
+    "orig_cs_74": {
+      "CS_All466": {
+        "n_formulas": 74,
+        "n_pairs": 466,
+        "B2_WholeFull": 0.302258,
+        "B2_untrunc": 0.301249,
+        "B1_PureMech": 0.276095,
+        "B2_WholeFull_vs_B1_PureMech": {
+          "n": 74,
+          "a_mean": 0.302258,
+          "b_mean": 0.276095,
+          "diff": 0.026163,
+          "ci95": [
+            0.006156,
+            0.045872
+          ],
+          "wilcoxon_p": 0.002773855943678276,
+          "wins": 46,
+          "ties": 11,
+          "losses": 17
+        },
+        "B2_RolePerm": 0.292221,
+        "B2_WholeFull_vs_B2_RolePerm": {
+          "n": 74,
+          "a_mean": 0.302258,
+          "b_mean": 0.292221,
+          "diff": 0.010037,
+          "ci95": [
+            -0.010684,
+            0.030845
+          ],
+          "wilcoxon_p": 0.35536967461652025,
+          "wins": 34,
+          "ties": 11,
+          "losses": 29
+        },
+        "B2_untrunc_UnknownRole": 0.282117,
+        "B2_untrunc_vs_B2_untrunc_UnknownRole": {
+          "n": 74,
+          "a_mean": 0.301249,
+          "b_mean": 0.282117,
+          "diff": 0.019133,
+          "ci95": [
+            0.000532,
+            0.038057
+          ],
+          "wilcoxon_p": 0.028965976081500883,
+          "wins": 39,
+          "ties": 12,
+          "losses": 23
+        }
+      },
+      "CS_Strict164": {
+        "n_formulas": 58,
+        "n_pairs": 164,
+        "B2_WholeFull": 0.273779,
+        "B2_untrunc": 0.275711,
+        "B1_PureMech": 0.259783,
+        "B2_WholeFull_vs_B1_PureMech": {
+          "n": 58,
+          "a_mean": 0.273779,
+          "b_mean": 0.259783,
+          "diff": 0.013997,
+          "ci95": [
+            -0.013876,
+            0.040707
+          ],
+          "wilcoxon_p": 0.20406957184968633,
+          "wins": 26,
+          "ties": 19,
+          "losses": 13
+        },
+        "B2_RolePerm": 0.281182,
+        "B2_WholeFull_vs_B2_RolePerm": {
+          "n": 58,
+          "a_mean": 0.273779,
+          "b_mean": 0.281182,
+          "diff": -0.007403,
+          "ci95": [
+            -0.031092,
+            0.016225
+          ],
+          "wilcoxon_p": 0.1448028364102356,
+          "wins": 13,
+          "ties": 21,
+          "losses": 24
+        },
+        "B2_untrunc_UnknownRole": 0.267044,
+        "B2_untrunc_vs_B2_untrunc_UnknownRole": {
+          "n": 58,
+          "a_mean": 0.275711,
+          "b_mean": 0.267044,
+          "diff": 0.008667,
+          "ci95": [
+            -0.013156,
+            0.031065
+          ],
+          "wilcoxon_p": 0.5328863355717771,
+          "wins": 18,
+          "ties": 20,
+          "losses": 20
+        }
+      },
+      "CS_SameID149": {
+        "n_formulas": 54,
+        "n_pairs": 149,
+        "B2_WholeFull": 0.230231,
+        "B2_untrunc": 0.232847,
+        "B1_PureMech": 0.218228,
+        "B2_WholeFull_vs_B1_PureMech": {
+          "n": 54,
+          "a_mean": 0.230231,
+          "b_mean": 0.218228,
+          "diff": 0.012002,
+          "ci95": [
+            -0.018113,
+            0.041679
+          ],
+          "wilcoxon_p": 0.3381495433568489,
+          "wins": 23,
+          "ties": 18,
+          "losses": 13
+        },
+        "B2_RolePerm": 0.24103,
+        "B2_WholeFull_vs_B2_RolePerm": {
+          "n": 54,
+          "a_mean": 0.230231,
+          "b_mean": 0.24103,
+          "diff": -0.010799,
+          "ci95": [
+            -0.034471,
+            0.012942
+          ],
+          "wilcoxon_p": 0.11888994762557559,
+          "wins": 12,
+          "ties": 18,
+          "losses": 24
+        },
+        "B2_untrunc_UnknownRole": 0.228961,
+        "B2_untrunc_vs_B2_untrunc_UnknownRole": {
+          "n": 54,
+          "a_mean": 0.232847,
+          "b_mean": 0.228961,
+          "diff": 0.003886,
+          "ci95": [
+            -0.018668,
+            0.027256
+          ],
+          "wilcoxon_p": 0.8600672783795744,
+          "wins": 15,
+          "ties": 21,
+          "losses": 18
+        }
+      },
+      "CS_BothHuman17": {
+        "n_formulas": 14,
+        "n_pairs": 17,
+        "B2_WholeFull": 0.091046,
+        "B2_untrunc": 0.091904,
+        "B1_PureMech": 0.106647,
+        "B2_WholeFull_vs_B1_PureMech": {
+          "n": 14,
+          "a_mean": 0.091046,
+          "b_mean": 0.106647,
+          "diff": -0.015601,
+          "ci95": [
+            -0.039605,
+            0.007805
+          ],
+          "wilcoxon_p": 0.3125,
+          "wins": 2,
+          "ties": 8,
+          "losses": 4
+        },
+        "B2_RolePerm": 0.098134,
+        "B2_WholeFull_vs_B2_RolePerm": {
+          "n": 14,
+          "a_mean": 0.091046,
+          "b_mean": 0.098134,
+          "diff": -0.007088,
+          "ci95": [
+            -0.028936,
+            0.013345
+          ],
+          "wilcoxon_p": 0.4375,
+          "wins": 1,
+          "ties": 9,
+          "losses": 4
+        },
+        "B2_untrunc_UnknownRole": 0.096599,
+        "B2_untrunc_vs_B2_untrunc_UnknownRole": {
+          "n": 14,
+          "a_mean": 0.091904,
+          "b_mean": 0.096599,
+          "diff": -0.004695,
+          "ci95": [
+            -0.0342,
+            0.031327
+          ],
+          "wilcoxon_p": 0.8125,
+          "wins": 2,
+          "ties": 9,
+          "losses": 3
+        }
+      }
+    },
+    "five_fold_297": {
+      "B2_WholeFull": 0.254849,
+      "B2_untrunc": 0.258441,
+      "B1_PureMech": 0.253548,
+      "B2_WholeFull_vs_B1_PureMech": {
+        "n": 297,
+        "a_mean": 0.254849,
+        "b_mean": 0.253548,
+        "diff": 0.0013,
+        "ci95": [
+          -0.007228,
+          0.009731
+        ],
+        "wilcoxon_p": 0.5364804080715819,
+        "wins": 120,
+        "ties": 61,
+        "losses": 116
+      },
+      "B2_RolePerm": 0.256266,
+      "B2_WholeFull_vs_B2_RolePerm": {
+        "n": 297,
+        "a_mean": 0.254849,
+        "b_mean": 0.256266,
+        "diff": -0.001417,
+        "ci95": [
+          -0.006766,
+          0.00401
+        ],
+        "wilcoxon_p": 0.9430022610700349,
+        "wins": 110,
+        "ties": 75,
+        "losses": 112
+      },
+      "B2_untrunc_UnknownRole": 0.258775,
+      "B2_untrunc_vs_B2_untrunc_UnknownRole": {
+        "n": 297,
+        "a_mean": 0.258441,
+        "b_mean": 0.258775,
+        "diff": -0.000334,
+        "ci95": [
+          -0.001031,
+          0.000299
+        ],
+        "wilcoxon_p": 0.6189340103248357,
+        "wins": 18,
+        "ties": 257,
+        "losses": 22
+      },
+      "B1_vs_A1_cov_full": {
+        "n": 297,
+        "a_mean": 0.253548,
+        "b_mean": 0.22629,
+        "diff": 0.027258,
+        "ci95": [
+          0.014233,
+          0.040284
+        ],
+        "wilcoxon_p": 1.0827120630540562e-05,
+        "wins": 146,
+        "ties": 55,
+        "losses": 96
+      },
+      "RolePerm_vs_A1_cov_full": {
+        "n": 297,
+        "a_mean": 0.256266,
+        "b_mean": 0.22629,
+        "diff": 0.029976,
+        "ci95": [
+          0.01835,
+          0.041848
+        ],
+        "wilcoxon_p": 2.3654734185413969e-07,
+        "wins": 151,
+        "ties": 59,
+        "losses": 87
+      }
+    }
+  },
+  "part15d_audit_crosstab_354": {
+    "shared_pairs": 354,
+    "crosstab": {
+      "strict_orig__vs__strict_orig": 100,
+      "other_or_mod__vs__strict_orig": 23,
+      "other_or_mod__vs__other_or_mod": 108,
+      "strict_orig__vs__other_or_mod": 14,
+      "dual_wrong__vs__other_or_mod": 40,
+      "dual_wrong__vs__dual_wrong": 62,
+      "other_or_mod__vs__dual_wrong": 7
+    },
+    "n_strict_discordant": 37,
+    "discordant_records": [
+      {
+        "p_idx": 83,
+        "d_idx": 963,
+        "prescription_cn": "大黄牡丹汤",
+        "disease_name": "pancreatitis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|has_results/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:39287237|PMID:41475625"
+      },
+      {
+        "p_idx": 83,
+        "d_idx": 1131,
+        "prescription_cn": "大黄牡丹汤",
+        "disease_name": "colorectal cancer",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:41706148"
+      },
+      {
+        "p_idx": 135,
+        "d_idx": 295,
+        "prescription_cn": "四逆散",
+        "disease_name": "metabolic dysfunction-associated steatotic liver disease",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "combined/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:32242391|PMID:41508271"
+      },
+      {
+        "p_idx": 135,
+        "d_idx": 638,
+        "prescription_cn": "四逆散",
+        "disease_name": "major depressive disorder",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "combined/combined|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|human_clinical/human_clinical",
+        "evidence_ids": "PMID:36073608"
+      },
+      {
+        "p_idx": 229,
+        "d_idx": 649,
+        "prescription_cn": "龙胆泻肝汤",
+        "disease_name": "candidiasis",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:25011269"
+      },
+      {
+        "p_idx": 287,
+        "d_idx": 461,
+        "prescription_cn": "小建中汤",
+        "disease_name": "stomach cancer",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:40450920"
+      },
+      {
+        "p_idx": 288,
+        "d_idx": 1021,
+        "prescription_cn": "吴茱萸汤",
+        "disease_name": "migraine",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/modified_or_combined|animal_invivo/human_clinical",
+        "evidence_ids": "PMID:12205870|PMID:24754181|PMID:25815775|PMID:26711833|PMID:28741060"
+      },
+      {
+        "p_idx": 338,
+        "d_idx": 583,
+        "prescription_cn": "四君子汤",
+        "disease_name": "lung cancer",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "combined/combined|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:37738796|PMID:42126498"
+      },
+      {
+        "p_idx": 338,
+        "d_idx": 766,
+        "prescription_cn": "四君子汤",
+        "disease_name": "kidney cancer",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:41722251"
+      },
+      {
+        "p_idx": 338,
+        "d_idx": 888,
+        "prescription_cn": "四君子汤",
+        "disease_name": "lung adenocarcinoma",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "combined/combined|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:37738796"
+      },
+      {
+        "p_idx": 338,
+        "d_idx": 932,
+        "prescription_cn": "四君子汤",
+        "disease_name": "renal cell carcinoma",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:41722251"
+      },
+      {
+        "p_idx": 338,
+        "d_idx": 1131,
+        "prescription_cn": "四君子汤",
+        "disease_name": "colorectal cancer",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:35303006|PMID:37931831|PMID:39805797|PMID:42634094"
+      },
+      {
+        "p_idx": 345,
+        "d_idx": 849,
+        "prescription_cn": "保元汤",
+        "disease_name": "coronary artery disease",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:27924825|PMID:28875650"
+      },
+      {
+        "p_idx": 390,
+        "d_idx": 507,
+        "prescription_cn": "四物汤",
+        "disease_name": "osteoporosis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/substring_or_wrong|has_results/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:38763371|PMID:42976568"
+      },
+      {
+        "p_idx": 424,
+        "d_idx": 1006,
+        "prescription_cn": "炙甘草汤",
+        "disease_name": "congestive heart failure",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|protocol_or_registered/protocol_or_registered",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:33879223|PMID:37282921|PMID:42551665|PMID:42726082"
+      },
+      {
+        "p_idx": 449,
+        "d_idx": 1145,
+        "prescription_cn": "六味地黄丸",
+        "disease_name": "type 2 diabetes mellitus",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "combined/combined|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:27491224|PMID:28694663|PMID:31819371|PMID:35356938"
+      },
+      {
+        "p_idx": 479,
+        "d_idx": 804,
+        "prescription_cn": "芍药甘草汤",
+        "disease_name": "carcinoma",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:36602525"
+      },
+      {
+        "p_idx": 479,
+        "d_idx": 1069,
+        "prescription_cn": "芍药甘草汤",
+        "disease_name": "osteoarthritis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:31409761|PMID:35843413|PMID:39964979"
+      },
+      {
+        "p_idx": 479,
+        "d_idx": 1092,
+        "prescription_cn": "芍药甘草汤",
+        "disease_name": "neuropathy",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:35795847"
+      },
+      {
+        "p_idx": 494,
+        "d_idx": 477,
+        "prescription_cn": "肾气丸",
+        "disease_name": "hypertension",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|human_clinical/human_clinical",
+        "evidence_ids": "PMID:26051584|PMID:27245042"
+      },
+      {
+        "p_idx": 494,
+        "d_idx": 1080,
+        "prescription_cn": "肾气丸",
+        "disease_name": "bullous pemphigoid",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "combined/combined|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|human_clinical/human_clinical",
+        "evidence_ids": "PMID:17121036"
+      },
+      {
+        "p_idx": 496,
+        "d_idx": 507,
+        "prescription_cn": "济生肾气丸",
+        "disease_name": "osteoporosis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/combined|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:7877343"
+      },
+      {
+        "p_idx": 513,
+        "d_idx": 507,
+        "prescription_cn": "补肾活血汤",
+        "disease_name": "osteoporosis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:41088990|PMID:42275005|PMID:42385430|PMID:42958664"
+      },
+      {
+        "p_idx": 513,
+        "d_idx": 661,
+        "prescription_cn": "补肾活血汤",
+        "disease_name": "breast cancer",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:39651565"
+      },
+      {
+        "p_idx": 513,
+        "d_idx": 732,
+        "prescription_cn": "补肾活血汤",
+        "disease_name": "brain ischemia",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/substring_or_wrong|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:24968700"
+      },
+      {
+        "p_idx": 513,
+        "d_idx": 1069,
+        "prescription_cn": "补肾活血汤",
+        "disease_name": "osteoarthritis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "modified/modified|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:15270275|PMID:22528754|PMID:23256367"
+      },
+      {
+        "p_idx": 513,
+        "d_idx": 1112,
+        "prescription_cn": "补肾活血汤",
+        "disease_name": "degenerative disc disease",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:29457415|PMID:33752429|PMID:39701781|PMID:41504373|PMID:41614422"
+      },
+      {
+        "p_idx": 683,
+        "d_idx": 661,
+        "prescription_cn": "身痛逐瘀汤",
+        "disease_name": "breast cancer",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|invitro_insilico_or_review/invitro_insilico_or_review",
+        "evidence_ids": "PMID:42925169"
+      },
+      {
+        "p_idx": 717,
+        "d_idx": 1145,
+        "prescription_cn": "抵当汤",
+        "disease_name": "type 2 diabetes mellitus",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:29329611|PMID:40252433"
+      },
+      {
+        "p_idx": 841,
+        "d_idx": 599,
+        "prescription_cn": "茵陈蒿汤",
+        "disease_name": "cholestasis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/human_clinical",
+        "evidence_ids": "PMID:25849734|PMID:32975338|PMID:38583348|PMID:39914330"
+      },
+      {
+        "p_idx": 841,
+        "d_idx": 702,
+        "prescription_cn": "茵陈蒿汤",
+        "disease_name": "hepatitis B",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/combined|protocol_or_registered/has_results",
+        "stage14c_ev": "exact_original/exact_original|human_clinical/human_clinical",
+        "evidence_ids": "PMID:30813205|PMID:39461066"
+      },
+      {
+        "p_idx": 841,
+        "d_idx": 863,
+        "prescription_cn": "茵陈蒿汤",
+        "disease_name": "liver cancer",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:22803386|PMID:34104649|PMID:38704807|PMID:42276390"
+      },
+      {
+        "p_idx": 841,
+        "d_idx": 1040,
+        "prescription_cn": "茵陈蒿汤",
+        "disease_name": "liver carcinoma",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "original/original|review_or_insilico/review_or_insilico",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:34104649|PMID:38704807|PMID:42276390"
+      },
+      {
+        "p_idx": 843,
+        "d_idx": 512,
+        "prescription_cn": "三仁汤",
+        "disease_name": "familial hyperlipidemia",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:21434345"
+      },
+      {
+        "p_idx": 889,
+        "d_idx": 507,
+        "prescription_cn": "健固汤",
+        "disease_name": "osteoporosis",
+        "stage8_cat": "other_or_mod",
+        "stage14c_cat": "strict_orig",
+        "stage8_ev": "substring_or_wrong/original|has_results/has_results",
+        "stage14c_ev": "exact_original/exact_original|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:39800245|PMID:40578151|PMID:41084463"
+      },
+      {
+        "p_idx": 948,
+        "d_idx": 295,
+        "prescription_cn": "黄连温胆汤",
+        "disease_name": "metabolic dysfunction-associated steatotic liver disease",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/modified_or_combined|animal_invivo/animal_invivo",
+        "evidence_ids": "PMID:40892742|PMID:41810443"
+      },
+      {
+        "p_idx": 948,
+        "d_idx": 616,
+        "prescription_cn": "黄连温胆汤",
+        "disease_name": "abdominal obesity-metabolic syndrome 1",
+        "stage8_cat": "strict_orig",
+        "stage14c_cat": "other_or_mod",
+        "stage8_ev": "original/original|has_results/has_results",
+        "stage14c_ev": "exact_original/modified_or_combined|animal_invivo/animal_invivo",
+        "evidence_ids": "NCT07702669|PMID:40795588"
+      }
+    ]
+  },
+  "warm_1l_linear_b2_exact": {
+    "Recall@10": 0.402989,
+    "Recall@20": 0.555616,
+    "NDCG@10": 0.292529,
+    "MRR": 0.347048,
+    "AUPRC": 0.246707,
+    "AUROC": 0.966811
+  }
+}

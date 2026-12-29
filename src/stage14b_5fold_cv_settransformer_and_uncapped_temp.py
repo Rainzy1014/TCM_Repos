@@ -46,7 +46,7 @@ from stage6_unified_master_eval import compute_herb_knn_scores, get_formula_herb
 from stage7c_holistic_decomposition import FlexibleLinearHGT
 from train_benchmark import sample_bpr_bce_batch, set_seed
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path("/Users/rainzy/tcm-comm-hgt")
 PROC_DIR = ROOT / "data/processed"
 OUT_DIR = ROOT / "results/stage14_multi_reviewer_revision"
 CACHE_DIR = OUT_DIR / "stage14b_cache"
@@ -584,7 +584,7 @@ def main():
         np.savez_compressed(stf_cpath, ranks=stf_orig_ranks)
 
     stf_orig_metrics = eval_summary_from_ranks(stf_orig_ranks, p_to_row, orig_cs)
-    z1 = np.load(ROOT / "results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz")
+    z1 = np.load(ROOT / "submission_package/09_Code_Release_Clean/results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz")
     b2_orig_ranks = z1["linear1l_cold_start__B2_WholeFull"]
     b2_orig_pf = eval_per_formula_ndcg10_from_ranks(b2_orig_ranks, p_to_row, orig_cs)
     stf_orig_pf = eval_per_formula_ndcg10_from_ranks(stf_orig_ranks, p_to_row, orig_cs)
@@ -592,15 +592,19 @@ def main():
 
     # Evaluate A2_SetTransformer on Drop-102, Twin-T316, AND 100%-Audited CS-466 tiers!
     df_tw = pd.read_csv(ROOT / "results/stage8_holistic_proof/verified_twin_audit_all896.tsv", sep="\t")
-    cs_wrong102 = {(int(r.p_idx), int(r.d_idx)) for r in df_tw.itertuples(index=False)
-                   if r.qwen_formula == "wrong_formula_or_absent" and r.deepseek_formula == "wrong_formula_or_absent"}
-    cs_t316 = {(int(r.p_idx), int(r.d_idx)) for r in df_tw.itertuples(index=False)
-               if r.qwen_formula == "exact_original" and r.deepseek_formula == "exact_original"
-               and r.qwen_disease == "primary_target" and r.deepseek_disease == "primary_target"
+    df_tw_cs = df_tw[df_tw["splits"].astype(str).str.contains("cold_start")]
+    cs_wrong102 = {(int(r.p_idx), int(r.d_idx)) for r in df_tw_cs.itertuples(index=False)
+                   if r.qwen_formula == "substring_or_wrong" and r.deepseek_formula == "substring_or_wrong"}
+    cs_t316 = {(int(r.p_idx), int(r.d_idx)) for r in df_tw_cs.itertuples(index=False)
+               if str(r.consensus_valid_orig_only) == "True"
+               and str(r.consensus_valid_all) == "True"
                and r.qwen_evidence == "has_results" and r.deepseek_evidence == "has_results"}
+    assert len(cs_wrong102) == 102, f"Expected 102 dual-wrong Cold-Start pairs, got {len(cs_wrong102)}"
+    assert len(cs_t316) == 114, f"Expected 114 Cold-Start T316 pairs, got {len(cs_t316)}"
     df_466 = pd.read_csv(OUT_DIR / "cs466_full_verbatim_audit.tsv", sep="\t")
     cs466_emp = {(int(r.p_idx), int(r.d_idx)) for r in df_466.itertuples(index=False) if bool(r.dual_valid_empirical)}
     cs466_orig = {(int(r.p_idx), int(r.d_idx)) for r in df_466.itertuples(index=False) if bool(r.dual_orig_empirical)}
+    assert len(cs466_orig) == 164, f"Expected 164 CS-466 strict original pairs, got {len(cs466_orig)}"
 
     def sub_ndcg(ranks, keep_fn):
         sub_sp = {"train": orig_cs["train"], "val": orig_cs["val"],

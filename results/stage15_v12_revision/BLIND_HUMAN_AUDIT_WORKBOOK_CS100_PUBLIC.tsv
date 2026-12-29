@@ -1,0 +1,101 @@
+blind_id	cohort	formula_cn	disease_name	first_year	evidence_ids	direct_urls	human_formula_match	human_disease_match	human_evidence_type	human_notes
+CS_001	ColdStart_466_Stratified	芍药甘草汤	asthma	2023	PMID:36868437|PMID:39686413	https://pubmed.ncbi.nlm.nih.gov/36868437/ | https://pubmed.ncbi.nlm.nih.gov/39686413/				
+CS_002	ColdStart_466_Stratified	大黄牡丹汤	chronic kidney disease	2024	PMID:38213253	https://pubmed.ncbi.nlm.nih.gov/38213253/				
+CS_003	ColdStart_466_Stratified	肾气丸	hypertension	2015	PMID:26051584|PMID:27245042	https://pubmed.ncbi.nlm.nih.gov/26051584/ | https://pubmed.ncbi.nlm.nih.gov/27245042/				
+CS_004	ColdStart_466_Stratified	龙胆泻肝汤	autoimmune disease	2016	PMID:27485320|PMID:33493870	https://pubmed.ncbi.nlm.nih.gov/27485320/ | https://pubmed.ncbi.nlm.nih.gov/33493870/				
+CS_005	ColdStart_466_Stratified	茵陈蒿汤	liver cancer	2012	PMID:22803386|PMID:34104649|PMID:38704807|PMID:42276390	https://pubmed.ncbi.nlm.nih.gov/22803386/ | https://pubmed.ncbi.nlm.nih.gov/34104649/ | https://pubmed.ncbi.nlm.nih.gov/38704807/				
+CS_006	ColdStart_466_Stratified	黄连温胆汤	metabolic dysfunction-associated steatotic liver disease	2025	PMID:40892742|PMID:41810443	https://pubmed.ncbi.nlm.nih.gov/40892742/ | https://pubmed.ncbi.nlm.nih.gov/41810443/				
+CS_007	ColdStart_466_Stratified	黄土汤	ulcerative colitis	2021	PMID:34616145|PMID:41687943	https://pubmed.ncbi.nlm.nih.gov/34616145/ | https://pubmed.ncbi.nlm.nih.gov/41687943/				
+CS_008	ColdStart_466_Stratified	当归六黄汤	ovarian disease	2027	PMID:43025719	https://pubmed.ncbi.nlm.nih.gov/43025719/				
+CS_009	ColdStart_466_Stratified	牡蛎汤	epilepsy	2002	PMID:12230022|PMID:32442588|PMID:36739316|PMID:37479071	https://pubmed.ncbi.nlm.nih.gov/12230022/ | https://pubmed.ncbi.nlm.nih.gov/32442588/ | https://pubmed.ncbi.nlm.nih.gov/36739316/				
+CS_010	ColdStart_466_Stratified	清瘟败毒饮	myelodysplastic syndrome	2017	PMID:27933512	https://pubmed.ncbi.nlm.nih.gov/27933512/				
+CS_011	ColdStart_466_Stratified	六味地黄丸	retinal degeneration	2018	PMID:27170349	https://pubmed.ncbi.nlm.nih.gov/27170349/				
+CS_012	ColdStart_466_Stratified	玉屏风散	candidiasis	2022	PMID:34875251	https://pubmed.ncbi.nlm.nih.gov/34875251/				
+CS_013	ColdStart_466_Stratified	肾气丸	osteoporosis	1994	PMID:39910562|PMID:41501353|PMID:7877343	https://pubmed.ncbi.nlm.nih.gov/39910562/ | https://pubmed.ncbi.nlm.nih.gov/41501353/ | https://pubmed.ncbi.nlm.nih.gov/7877343/				
+CS_014	ColdStart_466_Stratified	清燥救肺汤	pulmonary fibrosis	2023	PMID:37694785|PMID:42869838	https://pubmed.ncbi.nlm.nih.gov/37694785/ | https://pubmed.ncbi.nlm.nih.gov/42869838/				
+CS_015	ColdStart_466_Stratified	当归六黄汤	type 1 diabetes mellitus	2015	PMID:26358493	https://pubmed.ncbi.nlm.nih.gov/26358493/				
+CS_016	ColdStart_466_Stratified	六味地黄丸	Parkinson's disease	2024	PMID:38350506	https://pubmed.ncbi.nlm.nih.gov/38350506/				
+CS_017	ColdStart_466_Stratified	补肾活血汤	degenerative disc disease	2017	PMID:29457415|PMID:33752429|PMID:39701781|PMID:41504373|PMID:41614422	https://pubmed.ncbi.nlm.nih.gov/29457415/ | https://pubmed.ncbi.nlm.nih.gov/33752429/ | https://pubmed.ncbi.nlm.nih.gov/39701781/				
+CS_018	ColdStart_466_Stratified	芍药甘草汤	ulcerative colitis	2023	PMID:37226187|PMID:39369520|PMID:41941988	https://pubmed.ncbi.nlm.nih.gov/37226187/ | https://pubmed.ncbi.nlm.nih.gov/39369520/ | https://pubmed.ncbi.nlm.nih.gov/41941988/				
+CS_019	ColdStart_466_Stratified	少腹逐瘀汤	endometriosis	2018	PMID:30200742|PMID:36164874|PMID:37382004|PMID:39099355|PMID:39929398	https://pubmed.ncbi.nlm.nih.gov/30200742/ | https://pubmed.ncbi.nlm.nih.gov/36164874/ | https://pubmed.ncbi.nlm.nih.gov/37382004/				
+CS_020	ColdStart_466_Stratified	三妙丸	rheumatoid arthritis	2023	PMID:37171005|PMID:39047412|PMID:39733801|PMID:41391371	https://pubmed.ncbi.nlm.nih.gov/37171005/ | https://pubmed.ncbi.nlm.nih.gov/39047412/ | https://pubmed.ncbi.nlm.nih.gov/39733801/				
+CS_021	ColdStart_466_Stratified	茵陈蒿汤	cholestasis	2015	PMID:25849734|PMID:32975338|PMID:38583348|PMID:39914330	https://pubmed.ncbi.nlm.nih.gov/25849734/ | https://pubmed.ncbi.nlm.nih.gov/32975338/ | https://pubmed.ncbi.nlm.nih.gov/38583348/				
+CS_022	ColdStart_466_Stratified	四君子汤	breast cancer	2022	PMID:35673907|PMID:41762480	https://pubmed.ncbi.nlm.nih.gov/35673907/ | https://pubmed.ncbi.nlm.nih.gov/41762480/				
+CS_023	ColdStart_466_Stratified	保元汤	familial hyperlipidemia	2019	PMID:31089408	https://pubmed.ncbi.nlm.nih.gov/31089408/				
+CS_024	ColdStart_466_Stratified	玉屏风散	chronic kidney disease	1988	PMID:25276984|PMID:3197228	https://pubmed.ncbi.nlm.nih.gov/25276984/ | https://pubmed.ncbi.nlm.nih.gov/3197228/				
+CS_025	ColdStart_466_Stratified	清络饮	rheumatoid arthritis	2026	PMID:42934105	https://pubmed.ncbi.nlm.nih.gov/42934105/				
+CS_026	ColdStart_466_Stratified	黄连温胆汤	Parkinson's disease	2022	NCT05001217	https://clinicaltrials.gov/study/NCT05001217				
+CS_027	ColdStart_466_Stratified	六味地黄丸	kidney disease	2010	PMID:20518312	https://pubmed.ncbi.nlm.nih.gov/20518312/				
+CS_028	ColdStart_466_Stratified	六君子汤	colorectal cancer	2023	PMID:37902327|PMID:39002822	https://pubmed.ncbi.nlm.nih.gov/37902327/ | https://pubmed.ncbi.nlm.nih.gov/39002822/				
+CS_029	ColdStart_466_Stratified	清瘟败毒饮	pneumonia	2005	PMID:16248241	https://pubmed.ncbi.nlm.nih.gov/16248241/				
+CS_030	ColdStart_466_Stratified	芍药甘草汤	restless legs syndrome	2020	PMID:33019415	https://pubmed.ncbi.nlm.nih.gov/33019415/				
+CS_031	ColdStart_466_Stratified	白虎汤	metabolic dysfunction-associated steatotic liver disease	2023	PMID:38035938	https://pubmed.ncbi.nlm.nih.gov/38035938/				
+CS_032	ColdStart_466_Stratified	小建中汤	stomach disease	2022	PMID:36122518|PMID:37453623|PMID:37602379	https://pubmed.ncbi.nlm.nih.gov/36122518/ | https://pubmed.ncbi.nlm.nih.gov/37453623/ | https://pubmed.ncbi.nlm.nih.gov/37602379/				
+CS_033	ColdStart_466_Stratified	钩藤饮	alcohol use disorder	2024	PMID:38552993	https://pubmed.ncbi.nlm.nih.gov/38552993/				
+CS_034	ColdStart_466_Stratified	四君子汤	pancreatic cancer	2025	PMID:41058947|PMID:42425789	https://pubmed.ncbi.nlm.nih.gov/41058947/ | https://pubmed.ncbi.nlm.nih.gov/42425789/				
+CS_035	ColdStart_466_Stratified	导痰汤	type 2 diabetes mellitus	2014	PMID:25566617|PMID:36440213|PMID:37984794|PMID:41573199|PMID:41995502	https://pubmed.ncbi.nlm.nih.gov/25566617/ | https://pubmed.ncbi.nlm.nih.gov/36440213/ | https://pubmed.ncbi.nlm.nih.gov/37984794/				
+CS_036	ColdStart_466_Stratified	抵当汤	chronic kidney disease	2025	PMID:41508079	https://pubmed.ncbi.nlm.nih.gov/41508079/				
+CS_037	ColdStart_466_Stratified	炙甘草汤	heart disease	2026	PMID:43045105	https://pubmed.ncbi.nlm.nih.gov/43045105/				
+CS_038	ColdStart_466_Stratified	三仁汤	metabolic dysfunction-associated steatotic liver disease	2023	PMID:37946471|PMID:41139758	https://pubmed.ncbi.nlm.nih.gov/37946471/ | https://pubmed.ncbi.nlm.nih.gov/41139758/				
+CS_039	ColdStart_466_Stratified	四逆散	brucellosis	1997	PMID:10322833	https://pubmed.ncbi.nlm.nih.gov/10322833/				
+CS_040	ColdStart_466_Stratified	补肾活血汤	Parkinson's disease	2011	PMID:21258896|PMID:22126770	https://pubmed.ncbi.nlm.nih.gov/21258896/ | https://pubmed.ncbi.nlm.nih.gov/22126770/				
+CS_041	ColdStart_466_Stratified	朱砂安神丸	hepatobiliary disease	2008	PMID:18720877	https://pubmed.ncbi.nlm.nih.gov/18720877/				
+CS_042	ColdStart_466_Stratified	四逆散	liver carcinoma	2015	PMID:26446078|PMID:33629564|PMID:40338446	https://pubmed.ncbi.nlm.nih.gov/26446078/ | https://pubmed.ncbi.nlm.nih.gov/33629564/ | https://pubmed.ncbi.nlm.nih.gov/40338446/				
+CS_043	ColdStart_466_Stratified	桃核承气汤	type 2 diabetes mellitus	1997	PMID:38387274|PMID:39520950|PMID:9863085	https://pubmed.ncbi.nlm.nih.gov/38387274/ | https://pubmed.ncbi.nlm.nih.gov/39520950/ | https://pubmed.ncbi.nlm.nih.gov/9863085/				
+CS_044	ColdStart_466_Stratified	清营汤	liver disease	2008	PMID:18720877	https://pubmed.ncbi.nlm.nih.gov/18720877/				
+CS_045	ColdStart_466_Stratified	黄连温胆汤	type 2 diabetes mellitus	2005	NCT07702669|PMID:16248239|PMID:29164155|PMID:30267370|PMID:34396760|PMID:36482532	https://clinicaltrials.gov/study/NCT07702669 | https://pubmed.ncbi.nlm.nih.gov/16248239/ | https://pubmed.ncbi.nlm.nih.gov/29164155/				
+CS_046	ColdStart_466_Stratified	芍药甘草汤	kidney disease	2027	PMID:43057498	https://pubmed.ncbi.nlm.nih.gov/43057498/				
+CS_047	ColdStart_466_Stratified	六味地黄丸	chronic kidney disease	2024	PMID:37579922	https://pubmed.ncbi.nlm.nih.gov/37579922/				
+CS_048	ColdStart_466_Stratified	小金丹	lung non-small cell carcinoma	2022	PMID:34952294	https://pubmed.ncbi.nlm.nih.gov/34952294/				
+CS_049	ColdStart_466_Stratified	四逆散	depressive disorder	2013	PMID:24660595|PMID:26286041|PMID:26975092|PMID:27608948|PMID:29552810	https://pubmed.ncbi.nlm.nih.gov/24660595/ | https://pubmed.ncbi.nlm.nih.gov/26286041/ | https://pubmed.ncbi.nlm.nih.gov/26975092/				
+CS_050	ColdStart_466_Stratified	补肾活血汤	endometriosis	2024	PMID:39617699	https://pubmed.ncbi.nlm.nih.gov/39617699/				
+CS_051	ColdStart_466_Stratified	玉屏风散	heart valve disease	2019	PMID:31872723	https://pubmed.ncbi.nlm.nih.gov/31872723/				
+CS_052	ColdStart_466_Stratified	玉屏风散	pulmonary fibrosis	2015	PMID:26411348	https://pubmed.ncbi.nlm.nih.gov/26411348/				
+CS_053	ColdStart_466_Stratified	朱砂安神丸	type 2 diabetes mellitus	2018	PMID:30267370	https://pubmed.ncbi.nlm.nih.gov/30267370/				
+CS_054	ColdStart_466_Stratified	抵当汤	colon cancer	2004	PMID:15257895	https://pubmed.ncbi.nlm.nih.gov/15257895/				
+CS_055	ColdStart_466_Stratified	甘露消毒丹	nephrotic syndrome	2022	PMID:35126899	https://pubmed.ncbi.nlm.nih.gov/35126899/				
+CS_056	ColdStart_466_Stratified	白头翁汤	ulcerative colitis	2012	NCT06421818|PMID:23174583|PMID:32489064|PMID:32891820|PMID:33578232|PMID:34951226	https://clinicaltrials.gov/study/NCT06421818 | https://pubmed.ncbi.nlm.nih.gov/23174583/ | https://pubmed.ncbi.nlm.nih.gov/32489064/				
+CS_057	ColdStart_466_Stratified	清营汤	hepatobiliary disease	2008	PMID:18720877	https://pubmed.ncbi.nlm.nih.gov/18720877/				
+CS_058	ColdStart_466_Stratified	清金化痰汤	pneumonia	2018	PMID:30717515|PMID:32627501	https://pubmed.ncbi.nlm.nih.gov/30717515/ | https://pubmed.ncbi.nlm.nih.gov/32627501/				
+CS_059	ColdStart_466_Stratified	牡蛎汤	myocardial infarction	2025	PMID:40461228|PMID:41814768	https://pubmed.ncbi.nlm.nih.gov/40461228/ | https://pubmed.ncbi.nlm.nih.gov/41814768/				
+CS_060	ColdStart_466_Stratified	四君子汤	muscular atrophy	2026	PMID:41796614	https://pubmed.ncbi.nlm.nih.gov/41796614/				
+CS_061	ColdStart_466_Stratified	六君子汤	ulcerative colitis	2023	PMID:37902327|PMID:41344517	https://pubmed.ncbi.nlm.nih.gov/37902327/ | https://pubmed.ncbi.nlm.nih.gov/41344517/				
+CS_062	ColdStart_466_Stratified	海藻玉壶汤	hypothyroidism	2016	PMID:28025523|PMID:35680037	https://pubmed.ncbi.nlm.nih.gov/28025523/ | https://pubmed.ncbi.nlm.nih.gov/35680037/				
+CS_063	ColdStart_466_Stratified	钩藤饮	hypertension	2005	PMID:16265991|PMID:18543391|PMID:21053621|PMID:22696374|PMID:24170632	https://pubmed.ncbi.nlm.nih.gov/16265991/ | https://pubmed.ncbi.nlm.nih.gov/18543391/ | https://pubmed.ncbi.nlm.nih.gov/21053621/				
+CS_064	ColdStart_466_Stratified	牡蛎汤	autoimmune disease	2026	PMID:42392800	https://pubmed.ncbi.nlm.nih.gov/42392800/				
+CS_065	ColdStart_466_Stratified	四君子汤	liver cancer	2026	PMID:41177238	https://pubmed.ncbi.nlm.nih.gov/41177238/				
+CS_066	ColdStart_466_Stratified	补肾方	colitis	2026	PMID:42667201	https://pubmed.ncbi.nlm.nih.gov/42667201/				
+CS_067	ColdStart_466_Stratified	麦门冬汤	squamous cell carcinoma	2026	PMID:42392725	https://pubmed.ncbi.nlm.nih.gov/42392725/				
+CS_068	ColdStart_466_Stratified	四君子汤	Parkinson's disease	2025	PMID:39667552	https://pubmed.ncbi.nlm.nih.gov/39667552/				
+CS_069	ColdStart_466_Stratified	导痰汤	polycystic ovary syndrome	2014	PMID:25566617|PMID:31574864|PMID:33137356|PMID:36440213|PMID:36465612	https://pubmed.ncbi.nlm.nih.gov/25566617/ | https://pubmed.ncbi.nlm.nih.gov/31574864/ | https://pubmed.ncbi.nlm.nih.gov/33137356/				
+CS_070	ColdStart_466_Stratified	肾气丸	bullous pemphigoid	2006	PMID:17121036	https://pubmed.ncbi.nlm.nih.gov/17121036/				
+CS_071	ColdStart_466_Stratified	大黄甘草汤	gastritis	1992	PMID:1301758	https://pubmed.ncbi.nlm.nih.gov/1301758/				
+CS_072	ColdStart_466_Stratified	养精种玉汤	primary ovarian insufficiency	2025	PMID:41325357	https://pubmed.ncbi.nlm.nih.gov/41325357/				
+CS_073	ColdStart_466_Stratified	玉屏风散	type 2 diabetes mellitus	2024	PMID:39041090	https://pubmed.ncbi.nlm.nih.gov/39041090/				
+CS_074	ColdStart_466_Stratified	六君子汤	familial hyperlipidemia	2025	PMID:41508247|PMID:41814771|PMID:42392777|PMID:42543324	https://pubmed.ncbi.nlm.nih.gov/41508247/ | https://pubmed.ncbi.nlm.nih.gov/41814771/ | https://pubmed.ncbi.nlm.nih.gov/42392777/				
+CS_075	ColdStart_466_Stratified	抵当汤	arteriosclerosis	2002	PMID:12776539	https://pubmed.ncbi.nlm.nih.gov/12776539/				
+CS_076	ColdStart_466_Stratified	济生肾气丸	osteoporosis	1994	PMID:7877343	https://pubmed.ncbi.nlm.nih.gov/7877343/				
+CS_077	ColdStart_466_Stratified	吴茱萸汤	migraine	1999	PMID:12205870|PMID:24754181|PMID:25815775|PMID:26711833|PMID:28741060	https://pubmed.ncbi.nlm.nih.gov/12205870/ | https://pubmed.ncbi.nlm.nih.gov/24754181/ | https://pubmed.ncbi.nlm.nih.gov/25815775/				
+CS_078	ColdStart_466_Stratified	导痰汤	infertility	2014	PMID:25566617	https://pubmed.ncbi.nlm.nih.gov/25566617/				
+CS_079	ColdStart_466_Stratified	黄连阿胶汤	type 2 diabetes mellitus	2018	PMID:30267370|PMID:34718103	https://pubmed.ncbi.nlm.nih.gov/30267370/ | https://pubmed.ncbi.nlm.nih.gov/34718103/				
+CS_080	ColdStart_466_Stratified	补肾活血汤	osteoporosis	2026	PMID:41088990|PMID:42275005|PMID:42385430|PMID:42958664	https://pubmed.ncbi.nlm.nih.gov/41088990/ | https://pubmed.ncbi.nlm.nih.gov/42275005/ | https://pubmed.ncbi.nlm.nih.gov/42385430/				
+CS_081	ColdStart_466_Stratified	白头翁汤	candidiasis	2015	PMID:26591532	https://pubmed.ncbi.nlm.nih.gov/26591532/				
+CS_082	ColdStart_466_Stratified	己椒苈黄丸	liver cancer	2025	PMID:39541255	https://pubmed.ncbi.nlm.nih.gov/39541255/				
+CS_083	ColdStart_466_Stratified	健固汤	osteoporosis	2025	PMID:39800245|PMID:40578151|PMID:41084463	https://pubmed.ncbi.nlm.nih.gov/39800245/ | https://pubmed.ncbi.nlm.nih.gov/40578151/ | https://pubmed.ncbi.nlm.nih.gov/41084463/				
+CS_084	ColdStart_466_Stratified	玉屏风散	pneumonia	2010	PMID:20082754|PMID:35782070	https://pubmed.ncbi.nlm.nih.gov/20082754/ | https://pubmed.ncbi.nlm.nih.gov/35782070/				
+CS_085	ColdStart_466_Stratified	保元汤	chronic obstructive pulmonary disease	2026	PMID:42543269	https://pubmed.ncbi.nlm.nih.gov/42543269/				
+CS_086	ColdStart_466_Stratified	四物汤	chronic kidney disease	2025	PMID:41027741	https://pubmed.ncbi.nlm.nih.gov/41027741/				
+CS_087	ColdStart_466_Stratified	玉屏风散	common cold	1993	PMID:8499730	https://pubmed.ncbi.nlm.nih.gov/8499730/				
+CS_088	ColdStart_466_Stratified	牡蛎汤	coronary artery disease	1986	PMID:3736100|PMID:39041141|PMID:40350958	https://pubmed.ncbi.nlm.nih.gov/3736100/ | https://pubmed.ncbi.nlm.nih.gov/39041141/ | https://pubmed.ncbi.nlm.nih.gov/40350958/				
+CS_089	ColdStart_466_Stratified	肾气丸	type 2 diabetes mellitus	2026	PMID:41501353	https://pubmed.ncbi.nlm.nih.gov/41501353/				
+CS_090	ColdStart_466_Stratified	玉屏风散	myocarditis	1990	PMID:2161712	https://pubmed.ncbi.nlm.nih.gov/2161712/				
+CS_091	ColdStart_466_Stratified	龙胆泻肝汤	polycystic ovary syndrome	1988	PMID:17058838|PMID:3412006	https://pubmed.ncbi.nlm.nih.gov/17058838/ | https://pubmed.ncbi.nlm.nih.gov/3412006/				
+CS_092	ColdStart_466_Stratified	黄连温胆汤	polycystic ovary syndrome	2022	PMID:36482532|PMID:37058016|PMID:42816162	https://pubmed.ncbi.nlm.nih.gov/36482532/ | https://pubmed.ncbi.nlm.nih.gov/37058016/ | https://pubmed.ncbi.nlm.nih.gov/42816162/				
+CS_093	ColdStart_466_Stratified	炙甘草汤	atrial fibrillation	2019	PMID:30632430|PMID:36098833	https://pubmed.ncbi.nlm.nih.gov/30632430/ | https://pubmed.ncbi.nlm.nih.gov/36098833/				
+CS_094	ColdStart_466_Stratified	六君子汤	lung cancer	2020	PMID:31970675|PMID:35178930|PMID:35294130|PMID:40258725	https://pubmed.ncbi.nlm.nih.gov/31970675/ | https://pubmed.ncbi.nlm.nih.gov/35178930/ | https://pubmed.ncbi.nlm.nih.gov/35294130/				
+CS_095	ColdStart_466_Stratified	牡蛎汤	attention deficit hyperactivity disorder	2026	PMID:43045106	https://pubmed.ncbi.nlm.nih.gov/43045106/				
+CS_096	ColdStart_466_Stratified	黄连温胆汤	abdominal obesity-metabolic syndrome 1	2023	NCT07702669|PMID:40795588	https://clinicaltrials.gov/study/NCT07702669 | https://pubmed.ncbi.nlm.nih.gov/40795588/				
+CS_097	ColdStart_466_Stratified	钩藤饮	essential hypertension	2013	PMID:24280468|PMID:25204193|PMID:29465596|PMID:32702871	https://pubmed.ncbi.nlm.nih.gov/24280468/ | https://pubmed.ncbi.nlm.nih.gov/25204193/ | https://pubmed.ncbi.nlm.nih.gov/29465596/				
+CS_098	ColdStart_466_Stratified	四物汤	rheumatoid arthritis	2025	PMID:41029156	https://pubmed.ncbi.nlm.nih.gov/41029156/				
+CS_099	ColdStart_466_Stratified	龙胆泻肝汤	hyperandrogenism	2006	PMID:17058838	https://pubmed.ncbi.nlm.nih.gov/17058838/				
+CS_100	ColdStart_466_Stratified	牡蛎汤	hypertension	1986	PMID:25204193|PMID:32627448|PMID:37282922|PMID:3736100|PMID:38812210	https://pubmed.ncbi.nlm.nih.gov/25204193/ | https://pubmed.ncbi.nlm.nih.gov/32627448/ | https://pubmed.ncbi.nlm.nih.gov/37282922/				

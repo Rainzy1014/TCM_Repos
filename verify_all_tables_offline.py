@@ -63,6 +63,7 @@ R11 = ROOT / "results" / "stage11_code_audit_revision"
 R12 = ROOT / "results" / "stage12_round2_revision"
 R13 = ROOT / "results" / "stage13_round3_revision"
 R14 = ROOT / "results" / "stage14_multi_reviewer_revision"
+R15 = ROOT / "results" / "stage15_v12_revision"
 PAPER = ROOT / "paper"
 
 PREPRINT_RE = re.compile(
@@ -570,13 +571,14 @@ def verify_structured_latex() -> None:
     main_tex = (PAPER / "main_jbhi.tex").read_text(encoding="utf-8")
     supp_tex = (PAPER / "supplementary_jbhi.tex").read_text(encoding="utf-8")
 
-    # 1. Hard ban on ALL 6 old mismatched PMIDs + stale pre-Round-3 values + bipartite misnomer!
+    # 1. Hard ban on ALL 6 old mismatched PMIDs + stale values + bipartite / 1,749-DOID misnomers!
     banned = [
         "23656615", "25077474", "35529055", "25651366", "21696487", "27239914",
         "-7.22", "1.91e-06", "0.3401", "0.5015", "0.4265", "0.2422", "0.2775",
         "12 vs.\\ 8", "38 vs.\\ 19", "10 vs.\\ 6", "10 vs.\\ 4", "18 vs.\\ 16 original",
         "bipartite pair-graph", "bipartite connected component", "bipartite component",
         "stage12b\\_frozen", "stage12b_frozen", "API-fix restored",
+        "1,749 DOID", "1,749-DOID", "1749 DOID", "Stage 14 Strengthening",
     ]
     for bad in banned:
         if bad in main_tex or bad in supp_tex:
@@ -588,22 +590,24 @@ def verify_structured_latex() -> None:
     bib_txt = (PAPER / "references.bib").read_text(encoding="utf-8")
     bib_keys = set(re.findall(r"@\w+\{([^,\s]+),", bib_txt))
     cited_keys = {k.strip() for m in re.finditer(r"\\cite[a-z]*\{([^}]+)\}", main_tex) for k in m.group(1).split(",")}
-    if bib_keys != cited_keys or len(bib_keys) != 33:
+    if bib_keys != cited_keys or len(bib_keys) != 34:
         fail(f"BibTeX mismatch: bib={len(bib_keys)}, cited={len(cited_keys)}, diff={bib_keys ^ cited_keys}")
 
-    # 2. Structured row-level assertions on Main Table II (5-col Stage 14 Core Table)
+    # 2. Structured row-level assertions on Main Table II (Full-width v1.2 Core Table)
     m_t2 = re.search(r"\\label\{tab:unified_summary\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t2:
         fail("Could not parse Main Table II")
     t2 = m_t2.group(0)
     for row_key, expected_cells in [
-        ("B2} Whole-Formula", ["0.3023", "0.2738", "0.2548", "0.1952"]),
-        ("B2-untrunc", ["0.3012", "0.2757", "0.2584", "0.1952"]),
-        ("A1-cov-full", ["0.2309", "0.1915", "0.2263", "0.1838"]),
-        ("A1-untrunc", ["0.2389", "0.2054", "0.2214", "0.1824"]),
-        ("A2-AttnPool", ["0.2417", "0.2275", "0.2199", "0.1734"]),
-        ("A2-SetTransformer", ["0.1652", "0.1278", "0.1716", "0.1450"]),
-        ("Herb-IDF kNN", ["0.2888", "0.2727", "0.2654", "0.1622"]),
+        ("B2} Whole-Formula", ["0.2548", "0.2620", "0.2535", "0.2738", "0.1952"]),
+        ("B2-untrunc", ["0.2584", "0.2604", "0.2524", "0.2757", "0.1952"]),
+        ("A1-cov-full", ["0.2263", "0.2318", "0.2129", "0.1915", "0.1838"]),
+        ("A1-untrunc", ["0.2214", "0.2251", "0.2118", "0.2054", "0.1824"]),
+        ("A2-AttnPool", ["0.2199", "0.2099", "0.2069", "0.2275", "0.1734"]),
+        ("A2-SetTransformer", ["0.1716", "0.1701", "0.1278", "0.1450"]),
+        ("B1-PureMech", ["0.2535", "0.2598"]),
+        ("B2-RolePerm", ["0.2563", "0.2812"]),
+        ("Herb-IDF kNN", ["0.2654", "0.2527", "0.2727", "0.1622"]),
     ]:
         line = next((l for l in t2.splitlines() if row_key in l), "")
         if not line or any(c not in line for c in expected_cells):
@@ -647,12 +651,85 @@ def verify_structured_latex() -> None:
         if abs(got_cv - exp_cv) > 0.0002 or abs(got_tm - exp_tm) > 0.0002:
             fail(f"Stage 14 recompute mismatch for {mkey}: cv={got_cv} (exp {exp_cv}), tm={got_tm} (exp {exp_tm})")
 
+    # Verify fixed Stage 14B SetTransformer legacy subset assertions
+    s14m = json.loads((R14 / "stage14b_master_results.json").read_text(encoding="utf-8"))
+    if abs(s14m["orig_cs_set_transformer"]["drop_102_ndcg10"] - 0.1477) > 0.0002 or abs(s14m["orig_cs_set_transformer"]["strict_t316_ndcg10"] - 0.1156) > 0.0002:
+        fail("Stage 14B SetTransformer Drop-102 / T316 assertion failed!")
+
     # Verify CS-466 100%-coverage verbatim audit counts
     with open(R14 / "cs466_full_verbatim_audit.tsv", encoding="utf-8") as f:
         cs466_rows = list(csv.DictReader(f, delimiter="\t"))
     if len(cs466_rows) != 466 or sum(r["dual_valid_empirical"] == "True" for r in cs466_rows) != 214 or sum(r["dual_orig_empirical"] == "True" for r in cs466_rows) != 164:
         fail("Stage 14C CS-466 audit count mismatch!")
-    ok("Tier 2b: Stage 14 offline recomputation PASSED (5-fold 297P CV, Uncapped Temporal 833P, & CS-466 214/164 audit)")
+    ok("Tier 2b: Stage 14 offline recomputation PASSED (5-fold 297P CV, Uncapped Temporal 833P, SetTF 0.1477/0.1156, CS-466 214/164)")
+
+    # 2c. Verify Stage 15 (v1.2): Disease namespaces, Source-Disjoint 5F, Pure 1,168-DOID 5F, Mechanism Controls, Warm B2, & Public Blinded Workbooks!
+    dis_rows = load_tsv(DATA / "diseases.tsv")
+    ns = Counter(r["doid"].split(":")[0] for r in dis_rows)
+    if dict(ns) != {"DOID": 1168, "ICD10": 566, "AmyCo": 14, "OMIM": 1}:
+        fail(f"Disease namespace breakdown mismatch: {dict(ns)}")
+
+    sd_folds = json.loads((R15 / "cold_start_5fold_source_disjoint_splits.json").read_text(encoding="utf-8"))
+    z15a = np.load(R15 / "stage15a_source_disjoint_5fold_ranks_int16.npz")
+    for mkey, exp_sd in [
+        ("B2_WholeFull", 0.2535), ("B2_untrunc", 0.2524), ("A1_cov_full", 0.2129),
+        ("A1_untrunc", 0.2118), ("A2_AttnPool", 0.2069), ("TwoTower_B2", 0.1527), ("Herb_IDF_kNN", 0.2527),
+    ]:
+        got_sd = ndcg_oof(z15a[f"sd_oof_5fold__{mkey}"], sd_folds)
+        if abs(got_sd - exp_sd) > 0.0002:
+            fail(f"Stage 15A Source-Disjoint mismatch for {mkey}: got {got_sd}, exp {exp_sd}")
+
+    z15b = np.load(R15 / "stage15b_doid1168_5fold_ranks_int16.npz")
+    doid_idx_arr = z15b["doid_indices"].tolist()
+    doid_map = {orig_d: pos for pos, orig_d in enumerate(doid_idx_arr)}
+    if len(doid_idx_arr) != 1168:
+        fail(f"Expected 1,168 DOID indices in Stage 15B, got {len(doid_idx_arr)}")
+    for mkey, exp_nd, exp_auc in [
+        ("B2_WholeFull", 0.2620, 0.9385), ("B2_untrunc", 0.2604, 0.9384),
+        ("A1_cov_full", 0.2318, 0.9360), ("A1_untrunc", 0.2251, 0.9374),
+        ("A2_AttnPool", 0.2099, 0.9386), ("A2_SetTransformer", 0.1701, 0.9494),
+        ("TwoTower_B2", 0.1640, 0.9388), ("Herb_IDF_kNN", 0.2654, 0.9339),
+    ]:
+        arr = z15b[f"doid1168_oof_5fold__{mkey}"]
+        nd_list, auc_list = [], []
+        for sp in folds:
+            for k, ds in sp["test"].items():
+                p_id = int(k)
+                ds_sub = [doid_map[d] for d in ds]
+                r = arr[:, p_to_row14[p_id], :]
+                pos_r = np.sort(r[:, ds_sub], axis=1)
+                m = len(ds_sub)
+                ideal = (1.0 / np.log2(2.0 + np.arange(min(10, m)))).sum()
+                nd_list.append(float(((pos_r < 10) / np.log2(2.0 + pos_r)).sum(axis=1).mean() / ideal))
+                neg_above = pos_r - np.arange(m)[None, :]
+                auc_list.append(float(1.0 - neg_above.mean() / (1168 - m)))
+        got_nd, got_auc = round(float(np.mean(nd_list)), 4), round(float(np.mean(auc_list)), 4)
+        if abs(got_nd - exp_nd) > 0.0002 or abs(got_auc - exp_auc) > 0.0002:
+            fail(f"Stage 15B Pure-DOID mismatch for {mkey}: nd={got_nd}/{exp_nd}, auc={got_auc}/{exp_auc}")
+
+    z15c = np.load(R15 / "stage15c_mechanism_controls_ranks_int16.npz")
+    for mkey, exp_m in [("B1_PureMech", 0.2535), ("B2_RolePerm", 0.2563), ("B2_untrunc_UnknownRole", 0.2588)]:
+        got_m = ndcg_oof(z15c[f"oof_5fold__{mkey}"], folds)
+        if abs(got_m - exp_m) > 0.0002:
+            fail(f"Stage 15C Mechanism mismatch for {mkey}: got {got_m}, exp {exp_m}")
+
+    z15w = np.load(R15 / "stage15_warm_linear1l_b2_ranks_int16.npz")
+    sp_warm = json.loads((DATA / "splits/warm.json").read_text(encoding="utf-8"))
+    got_wb2 = ndcg_oof(z15w["warm__1L_Linear_WholeFull_B2"], [sp_warm])
+    if abs(got_wb2 - 0.2925) > 0.0002:
+        fail(f"Stage 15 Warm 1L-Linear WholeFull B2 mismatch: got {got_wb2}, exp 0.2925")
+
+    cs100_pub = load_tsv(R15 / "BLIND_HUMAN_AUDIT_WORKBOOK_CS100_PUBLIC.tsv")
+    pri114_pub = load_tsv(R15 / "BLIND_HUMAN_AUDIT_PRIORITY_114_PUBLIC.tsv")
+    if len(cs100_pub) != 100 or len(pri114_pub) != 114 or "abstract_excerpts" in cs100_pub[0]:
+        fail("Public copyright-safe blinded workbook check failed!")
+    if list(R15.glob("*PRIVATE*")) or list(R14.glob("*PRIVATE*")):
+        fail("Private blinding key leaked into public release directory!")
+    ok(
+        "Tier 2c: Stage 15 (v1.2) offline recomputation PASSED "
+        "(1,168 DOID/581 non-DOID; Source-Disjoint 5F 0.2535 vs 0.2129; Pure-DOID 5F 0.2620/0.9385; "
+        "Mechanism B1 0.2535 / RolePerm 0.2563 / UnkRole 0.2588; Warm B2 0.2925; Public Blinded 100+114)"
+    )
 
     # 3. Structured row-level assertions on Table S8 (tab:S8_retro) — ALL 10 real random-30 + 5 showcase PMIDs!
     m_s8 = re.search(r"\\label\{tab:S8_retro\}.*?\\end\{tabular\}", supp_tex, re.S)
@@ -677,15 +754,15 @@ def verify_structured_latex() -> None:
         if tok not in s5_tbl:
             fail(f"Missing reconciled token {tok!r} in Table S5!")
 
-    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III Temporal AUROC underline!
+    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III cells!
     m_t3 = re.search(r"\\label\{tab:main_bench\}.*?\\end\{tabular\}", main_tex, re.S)
-    if not m_t3 or "\\underline{0.9443}" not in m_t3.group(0) or "\\underline{0.9354}" in m_t3.group(0):
-        fail("Main Table III Temporal AUROC second-best underline check failed!")
+    if not m_t3 or "\\underline{0.9443}" not in m_t3.group(0) or "\\underline{0.9354}" in m_t3.group(0) or "0.2925" not in m_t3.group(0):
+        fail("Main Table III structured check (Warm 0.2925 & Temporal AUROC underline) failed!")
     chk_txt = (ROOT / "CHECKSUMS.sha256").read_text(encoding="utf-8")
     if "__pycache__" in chk_txt or ".pyc" in chk_txt:
         fail("CHECKSUMS.sha256 contains unversioned .pyc / __pycache__ artifacts!")
 
-    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables II/III/S5/S8 exact; 33/33 BibTeX; 0 .pyc in CHECKSUMS)")
+    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables II/III/S5/S8 exact; 34/34 BibTeX; 0 stale strings; 0 .pyc)")
 
 
 def main() -> None:

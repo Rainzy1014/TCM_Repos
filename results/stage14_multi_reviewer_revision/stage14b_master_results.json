@@ -1,5 +1,5 @@
 {
-  "runtime_sec": 1890.4,
+  "runtime_sec": 5.1,
   "device": "mps",
   "orig_cs_set_transformer": {
     "overall": {
@@ -10,8 +10,8 @@
       "AUPRC": 0.151756,
       "AUROC": 0.96413
     },
-    "drop_102_ndcg10": 0.165249,
-    "strict_t316_ndcg10": 0.12722,
+    "drop_102_ndcg10": 0.1477,
+    "strict_t316_ndcg10": 0.115608,
     "cs466_emp_ndcg10": 0.126545,
     "cs466_orig_ndcg10": 0.127751,
     "b2_vs_set_transformer_all466": {
@@ -746,7 +746,7 @@
             "AUROC": 0.952129
           }
         },
-        "elapsed_sec": 276.8
+        "elapsed_sec": 0.1
       },
       {
         "fold": 1,
@@ -818,7 +818,7 @@
             "AUROC": 0.956157
           }
         },
-        "elapsed_sec": 292.5
+        "elapsed_sec": 0.1
       },
       {
         "fold": 2,
@@ -890,7 +890,7 @@
             "AUROC": 0.964064
           }
         },
-        "elapsed_sec": 269.9
+        "elapsed_sec": 0.1
       },
       {
         "fold": 3,
@@ -962,7 +962,7 @@
             "AUROC": 0.967138
           }
         },
-        "elapsed_sec": 284.5
+        "elapsed_sec": 0.1
       },
       {
         "fold": 4,
@@ -1034,58 +1034,8 @@
             "AUROC": 0.938082
           }
         },
-        "elapsed_sec": 281.8
+        "elapsed_sec": 0.1
       }
-    ],
-    "b2_untrunc_contrasts": {
-      "B2u_vs_A1_cov_full": {
-        "diff": 0.032151,
-        "ci95": [
-          0.020336,
-          0.044372
-        ],
-        "wilcoxon_p": 7.324308245348203e-09
-      },
-      "B2u_vs_A1_untrunc": {
-        "diff": 0.037078,
-        "ci95": [
-          0.024843,
-          0.049416
-        ],
-        "wilcoxon_p": 4.247763401450211e-10
-      },
-      "B2u_vs_A2_AttnPool": {
-        "diff": 0.038536,
-        "ci95": [
-          0.025023,
-          0.05231
-        ],
-        "wilcoxon_p": 7.914492971720059e-07
-      },
-      "B2u_vs_A2_SetTransformer": {
-        "diff": 0.086839,
-        "ci95": [
-          0.066269,
-          0.107721
-        ],
-        "wilcoxon_p": 7.8542278143469e-16
-      },
-      "B2u_vs_TwoTower_B2": {
-        "diff": 0.094427,
-        "ci95": [
-          0.07194,
-          0.117143
-        ],
-        "wilcoxon_p": 4.048624737621198e-15
-      },
-      "B2u_vs_Herb_IDF_kNN": {
-        "diff": -0.006982,
-        "ci95": [
-          -0.027138,
-          0.012842
-        ],
-        "wilcoxon_p": 0.9101367273883507
-      }
-    }
+    ]
   }
 }

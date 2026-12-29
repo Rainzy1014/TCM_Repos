@@ -1,64 +1,35 @@
-# CommTCM-LLM: Whole-Formula Representations for Multi-Herb Prescription Repositioning
+# Whole-Formula Versus Per-Herb Representations for Multi-Herb Prescription Repositioning
 
-Official curated code, benchmark data, frozen three-seed rankings (including 5-fold CV and rebuilt uncapped-Temporal rank packs), candidate lists, and evidence-audit release accompanying the IEEE JBHI manuscript:
-
-> **Whole-Formula Representations Improve Cold-Start Disease Ranking for Multi-Herb Prescription Repositioning: A Controlled Comparison and Retrospective Audit**  
-> Run Zhu (`rainzy1617234498@outlook.com`), Beijing University of Agriculture, Beijing 102206, China  
-> Release tag: `v1.1-jbhi-submission`
-
-![CommTCM-LLM Framework](assets/fig1_framework.png)
+**Curated Code, Frozen Three-Seed Rank Packs, Evidence Ledgers, & Offline Verification Suite**  
+Companion repository for the IEEE JBHI submission (*v1.2-jbhi-submission*):  
+> Run Zhu, *"Whole-Formula Versus Per-Herb Representations for Multi-Herb Prescription Repositioning: A Controlled Comparison and Retrospective Evidence Audit"*, Beijing University of Agriculture, Beijing 102206, China (`rainzy1617234498@outlook.com`).
 
 ---
 
 ## One-Command Offline Verification (Zero GPU, Zero Network, Zero API Keys)
 
+Requires only standard **Python 3 + NumPy**:
+
 ```bash
 python3 -B verify_all_tables_offline.py
 ```
 
-The release provides frozen three-seed rankings, 5-fold CV and rebuilt uncapped-Temporal rank packs, candidate lists, evidence ledgers, and an offline verification script (`verify_all_tables_offline.py`, standard Python 3 + NumPy) that independently recomputes selected ranking metrics (verified within 4-decimal table rounding / `2e-4` tolerance) and validates key evidence-audit results:
-
-1. **Tier 1 — Cryptographic Integrity & Verbatim Audit Ledgers:**
-   - Verifies SHA-256 checksums for every version-controlled release file (`CHECKSUMS.sha256`, generated strictly from `git ls-files` with zero cached bytecode).
-   - Direct scan of `5,176` serialized per-herb control texts (`0/5,176` missing canonical herbs) and untruncated `B2-untrunc` (`0/1,294` missing herbs, mean `202.3c`).
-   - 896-pair twin audit (`514`/`403`/`316`) AND **100%-coverage Cold-Start 466-pair verbatim audit (`results/stage14_multi_reviewer_revision/cs466_full_verbatim_audit.tsv`)**: `606` PMIDs + `11` NCTs, `0` API errors, $\kappa_{\text{emp}}=0.816$, $\kappa_{\text{orig}}=0.842$, yielding `378` drop-wrong-formula (`70P`), `214` dual-empirical (`62P`), and `164` strict unmodified-original empirical (`58P`) pairs.
-   - **Gen-1 Bilingual Study-Level Audit (`results/stage11_code_audit_revision/`):** `686` non-preprint candidate–record pairs (including `13` clinical trial registrations across `9` NCT IDs; `9` preprints excluded, `0` API errors, `301/301` exact literal quotes). WF vs. kNN unmodified original: EN `36 vs. 20` ($p=0.0231$), bilingual `50 vs. 27` (Holm `0.0143`), 20 uncapped formulas `25 vs. 8` ($p=0.0078$).
-   - **Gen-2 Dedicated Uniform 3-Source English Audit (`results/stage12_round2_revision/`):** `0/243` channel errors, `2,175` non-preprint records in dedicated Gen-2 cache (zero Gen-1 import, `0` API errors, `84/84` grounded; all per-herb comparisons $p>0.4$).
-   - **Stage 14A Uncapped PubMed Audit (`results/stage14_multi_reviewer_revision/`):** Full pagination across all 26 capped formulas (1986–2027) + removing the non-*in-silico* fallback filter (`0/1,744` pairs lost) expands the corpus to `1,911` pairs (`+167`: `157` $\le 2022$) and shifts `86/907` Temporal pairs to $\le 2022$ (`91/907` earliest Electronic/PubDate), yielding rebuilt uncapped Temporal (`949/129/833` pairs, `228` test formulas).
-
-2. **Tier 2 — Selected Offline Recomputation From Five `int16` 3-Seed Rank Packs:**
-   - `results/stage12_round2_revision/stage12_ranks_part1_cs_warm_int16.npz`
-   - `results/stage12_round2_revision/stage12_ranks_part2_temp_homol_tt_int16.npz`
-   - `results/stage13_round3_revision/stage13b_b2_untrunc_ranks_int16.npz`
-   - `results/stage14_multi_reviewer_revision/stage14b_5fold_cv_297_ranks_int16.npz` (**5-fold CV across all 297 formulas + `A2-SetTransformer`**)
-   - `results/stage14_multi_reviewer_revision/stage14b_uncapped_temporal_ranks_int16.npz` (**rebuilt uncapped Temporal 833 pairs**)
-   - Recomputes 5-fold 297-formula CV (`B2` `0.2548` / `B2-untrunc` `0.2584` beat all 4 per-herb controls `0.1716`–`0.2263` in 5/5 folds, $p \le 1.3\times 10^{-5}$; kNN `0.2654`, $p=0.637$), rebuilt uncapped Temporal (`B2`/`B2-untrunc` `0.1952` beat per-herb `0.1450`–`0.1838` and kNN `0.1622`, $p=0.0105$), original Cold-Start & 100%-audited CS-466 tiers (`0.3023` / `0.2597` / `0.2757`), Architecture$\times$Text DiD, undirected comparison graph, and disease-clustered PPI.
-
-3. **Tier 3 — Literal CNKI Quote Self-Test & Structured LaTeX Sync:**
-   - Verifies all `188/188` CNKI core-journal quotes as exact raw substrings (plus negative corruption self-test), checks `33/33` cited BibTeX entries, pure ASCII LaTeX, zero `.pyc` in `CHECKSUMS.sha256`, and cell-level sync of Tables II, III, S5, and S8.
-
-> **Scope Note:** All public Python scripts pass `py_compile` and AST undefined-name checks (reading API credentials solely from `LLM_API_KEY` / `LLM_API_BASE` environment variables). Full upstream retraining, certain plotting scripts, and raw English abstract quote verification rely on larger local datasets/caches not bundled in this curated release; optional raw English quote verification is supported via `--local-en-cache-dir <path>`.
+The verifier independently recomputes selected ranking metrics (within 4-decimal rounding / `2e-4` tolerance) and validates key evidence-audit and LaTeX table assertions across:
+- **Tier 1 (Integrity, Audits, Disease Namespaces, & Provenance):** SHA-256 checksums across all version-controlled release files (zero `.pyc`), direct scan of 5,176 per-herb texts (`0` missing canonical herbs) and `B2-untrunc` (`0/1,294` missing), exact disease namespace audit (`1,168 DOID + 566 ICD10 + 14 AmyCo + 1 OMIM = 1,749`), 896-pair 3-tier twin audit (`514/403/316`), 466-pair CS verbatim audit (`214/164`) & 354-pair cross-audit concordance (`100` shared, `37` discordant, `0` wrong$\leftrightarrow$strict flips), Gen-1 bilingual (`686` non-preprint pairs, `301/301` literal quotes, `0` API errors) & Gen-2 dedicated 3-source English (`2,175` records, `0/243` errors, zero Gen-1 import), and real `seed=2026` Table S8 live-verified PubMed provenance.
+- **Tier 2 (Selected Independent Recomputation Across All 9 Frozen `int16` 3-Seed Rank Packs):**
+  - Stages 12–13: Cold-Start, Warm, Homology `<0.35`, Temporal, Two-Tower, Herb-IDF kNN, `B2-untrunc`, Clean-Test (`Drop-102`, `T316`, `Unseen-D 0/32`), Formula-Size (`<=8` vs. `>8`), DiD, T316 graph components, and disease-clustered PPI sign-flip.
+  - Stage 14B: 5-fold 297-formula CV (`stage14b_5fold_cv_297_ranks_int16.npz`), rebuilt uncapped-PubMed Temporal (`stage14b_uncapped_temporal_ranks_int16.npz`), and fixed `SetTransformer` assertions (`Drop-102 = 0.1477`, `T316 = 0.1156`).
+  - Stage 15 (v1.2): **Evidence-Source-Disjoint 5-Fold Retraining** (`stage15a_source_disjoint_5fold_ranks_int16.npz`: `B2 0.2535` vs. `A1-cov 0.2129`, `kNN 0.2527`), **Pure 1,168-DOID Negative-Sampled 5-Fold Retraining** (`stage15b_doid1168_5fold_ranks_int16.npz`: `B2 0.2620`/AUROC `0.9385` vs. `A1-cov 0.2318`, `SetTF 0.1701`/AUROC `0.9494`, `kNN 0.2654`/AUROC `0.9339`), **Mechanism Controls** (`stage15c_mechanism_controls_ranks_int16.npz`: `B1_PureMech 0.2535`, `B2_RolePerm 0.2563`, `B2_untrunc_UnknownRole 0.2588`), and **Warm `1L-Linear WholeFull B2`** (`stage15_warm_linear1l_b2_ranks_int16.npz`: `0.2925` NDCG@10, `0.2467` AUPRC, `0.9668` AUROC).
+- **Tier 3 (Quote Grounding, Copyright-Safe Templates, & Structured LaTeX Assertions):** Strict literal CNKI quote check + negative corruption self-test, optional `--local-en-cache-dir` hook for raw English abstract verification, copyright-safe public blinded human-audit templates (`BLIND_HUMAN_AUDIT_WORKBOOK_CS100_PUBLIC.tsv` and `BLIND_HUMAN_AUDIT_PRIORITY_114_PUBLIC.tsv`; private keys excluded from the public repo), structured LaTeX table verification (Tables II, III, S5, S8), 34/34 BibTeX consistency (including Han et al., *Chin. Med.* 2024), and hard bans on stale PMIDs and the `1,749 DOID` misnomer.
 
 ---
 
-## Repository Structure
+## Repository Layout
+- `paper/` — Complete IEEE JBHI LaTeX source (`main_jbhi.tex`, `supplementary_jbhi.tex`, `references.bib`) and vector/300-DPI figures (`figures/`).
+- `data/processed/` — Compact graph tables (`prescriptions.tsv`, `herbs.tsv`, `diseases.tsv`, edge tables, `labels_prescription_disease_clinical.tsv`, official splits, `llm_roles_qwen4_max.jsonl`, and `stage11_fair_per_herb_controls_qwen4_max.pt`).
+- `results/` — Frozen `int16` 3-seed rank packs (`stage12`–`stage15`), complete uncapped study-ID recovery (`stage15_v12_revision/full_evidence_ids_all1744.tsv`), source-disjoint 5-fold splits, bilingual/English study ledgers, real `seed=2026` Table S8 audit, and copyright-safe blinded human-audit templates.
+- `pipeline/` & `src/` — Reference end-to-end data harvesting, LLM extraction, training, retraining, and audit scripts (`pipeline/01–04`, `src/stage2–15`).
+- `CHECKSUMS.sha256` — Complete SHA-256 manifest of all version-controlled files.
 
-```text
-TCM_Repos/
-├── verify_all_tables_offline.py   # Offline verification script (Python 3 + NumPy)
-├── CHECKSUMS.sha256               # Git-tracked SHA-256 manifest (zero .pyc)
-├── requirements.txt               # Python dependencies
-├── data/processed/                # Five-layer molecular graph TSVs, splits, & 0%-drop control texts
-├── pipeline/                      # Uncapped paginated harvesting & split construction scripts (01–04)
-├── src/                           # Core CommTCM-LLM models, training, & Stage 11–14 audit scripts
-├── results/                       # Curated final audit ledgers & 5 int16 3-seed rank packs
-├── paper/                         # IEEE JBHI LaTeX sources (main + supp, 33 refs, 8 PDF figures)
-├── paper_scripts/                 # Publication figure generation scripts (Fig. 1–4 & Fig. S3)
-└── assets/                        # README preview figures
-```
-
-![Equal-Budget Retrospective Audit](assets/fig5_equal_budget_repositioning.png)
-
-## License & Contact
-
-Released under the MIT License ([LICENSE](LICENSE)). For questions or reproducibility inquiries, please contact Run Zhu (`rainzy1617234498@outlook.com`).
+## Scope of Upstream Retraining
+While `verify_all_tables_offline.py` runs 100% offline using only files in this release, full upstream retraining from scratch and some figure-generation scripts require larger raw/local inputs outside this curated archive—specifically the local embedding tensors (`stage8_holistic_controls_qwen4_max.pt`, `stage13_b2_untrunc_qwen4_max.pt`, `stage15c_mechanism_controls_qwen4_max.pt`), raw PubMed/ClinicalTrials JSON caches (`data/raw/clinical_cache/`), and optional raw English abstract caches—all of which can be regenerated via the included `pipeline/01–04` and `src/stage2–15` reference scripts with an OpenAI-compatible LLM/embedding endpoint.
