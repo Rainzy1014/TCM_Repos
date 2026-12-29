@@ -153,7 +153,7 @@ def build_fig2():
     ax.invert_yaxis()
     ax.set_xlim(0.12, 0.435)
     ax.set_xlabel("Macro NDCG@10 (Standard 5-Fold CV, N=297)")
-    ax.set_title("B. Zero-Confound Mechanism Proof (M1-M5)")
+    ax.set_title("B. Zero-Confound Mechanism Decomposition (M1-M5)")
     ax.grid(axis="x", ls="--", alpha=0.32)
     ax.set_axisbelow(True)
     ax.legend(loc="lower right", frameon=True, facecolor="white", framealpha=0.95, fontsize=7.2)
