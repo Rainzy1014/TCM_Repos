@@ -37,7 +37,7 @@ All source databases, disease-namespace audits, uncapped evidence recovery, and 
 \begin{figure*}[t]
     \centering
     \includegraphics[width=0.68\textwidth]{figS1_dataset_profile.pdf}
-    \caption{Supplementary dataset profile. \textbf{A:} Log-scale entity and edge counts (1,749 disease nodes = 1,168 DOID + 581 non-DOID). \textbf{B:} Top-10 hub-herb skew led by \textit{Glycyrrhiza} (47.8\%). \textbf{C:} 1,744 literature/trial-recorded $(P,D)$ pairs across three tiers. \textbf{D:} Split pair counts.}
+    \caption{Supplementary dataset profile. \textbf{A:} Log-scale entity and edge counts (1,749 disease nodes = 1,168 DOID + 581 non-DOID). \textbf{B:} Top-10 hub-herb skew led by \textit{Glycyrrhiza} (47.8\%). \textbf{C:} 1,744 literature/trial-recorded $(P,D)$ pairs across three tiers. \textbf{D:} Legacy split pair counts (rebuilt uncapped 833-pair Temporal split in Main Table~III and Table~S2).}
     \label{fig:S1_dataset}
 \end{figure*}
 
@@ -111,32 +111,32 @@ Additional baselines (Warm/CS/Legacy-Temp NDCG@10): NetProx-PPI (0.0104/0.0149/0
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}l|cc|cc|cc|c|c|cccc@{}}
 \toprule
-\multirow{2}{*}{\textbf{Predictor + Representation}} & \multicolumn{2}{c|}{\textbf{Std.\ 5F (297$P$)}} & \multicolumn{2}{c|}{\textbf{Pure 1,168-DOID}} & \multicolumn{2}{c|}{\textbf{Src-Disj.\ 5F}} & \textbf{Fam.\ $<0.50$} & \textbf{Uncap.\ 1,911} & \multicolumn{4}{c}{\textbf{Stratified Uncapped Temporal (228$P$, 833 p.)}} \\
+\multirow{2}{*}{\textbf{Predictor + Representation}} & \multicolumn{2}{c|}{\textbf{Std.\ 5F (297$P$)}} & \multicolumn{2}{c|}{\textbf{Pure 1,168-DOID}} & \multicolumn{2}{c|}{\textbf{Src-Disj.\ 5F (1.7k)}} & \textbf{Fam.\ $<0.50$} & \textbf{Uncap.\ 1,911} & \multicolumn{4}{c}{\textbf{Stratified Uncapped Temporal (228$P$, 833 p.)}} \\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){10-13}
- & OOF NDCG & AP & NDCG & AUROC & OOF NDCG & AUROC & s101 / 3-rep & 5F (230$D$) & All 228 & Seen 156 & Unseen 72 & Neither 64 \\
+ & OOF NDCG & AP & NDCG & AUROC & OOF NDCG & AUROC & (s101)* & 5F (230$D$) & All 228 & Seen 156 & Unseen 72 & Neither 64 \\
 \midrule
-\textbf{Ridge + \texttt{B2} Whole-Formula} & \textbf{0.3512} & \textbf{0.2840} & \textbf{0.3512} & 0.8988 & 0.3423 & 0.8753 & .3367 / .3339 & 0.3580 & 0.2272 & 0.2485 & \textbf{0.1810} & \textbf{0.1807} \\
-Ridge + \texttt{B2-untrunc} (0\% Drop) & 0.3484 & 0.2823 & 0.3484 & 0.8976 & \textbf{0.3437} & 0.8741 & \textbf{.3375} / \textbf{.3359} & \textbf{0.3583} & \textbf{0.2297} & --- & --- & --- \\
-Ridge + \texttt{A1-cov} / \texttt{A1-untrunc} & .2967/.2934 & .238/.237 & .2967/.2934 & .887/.892 & .2954/.2918 & .867/.872 & .287/.290 / .283/.287 & .3084 / .3012 & .1869/.1852 & 0.2155 & 0.1249 & 0.1306 \\
+\textbf{Ridge + \texttt{B2} Whole-Formula} & \textbf{0.3512} & \textbf{0.2840} & \textbf{0.3512} & 0.8988 & 0.3423 & 0.8753 & 0.3367 & 0.3580 & 0.2272 & 0.2485 & \textbf{0.1810} & \textbf{0.1807} \\
+Ridge + \texttt{B2-untrunc} (0\% Drop) & 0.3484 & 0.2823 & 0.3484 & 0.8976 & \textbf{0.3437} & 0.8741 & \textbf{0.3375} & \textbf{0.3583} & \textbf{0.2297} & --- & --- & --- \\
+Ridge + \texttt{A1-cov} / \texttt{A1-untrunc} & .2967/.2934 & .238/.237 & .2967/.2934 & .887/.892 & .2954/.2918 & .867/.872 & .2872/.2901 & .3084 / .3012 & .1869/.1852 & 0.2155 & 0.1249 & 0.1306 \\
 Ridge + \texttt{A2-Mean} / \texttt{IDF} / \texttt{Graph\_PT} & .294/.268/.238 & .234/.214/.192 & .294/.268/.238 & .904/.791/.876 & .286/.247/.225 & .889/.763/.856 & .284/.235/.221 & --- / .2786 / --- & .176/.148/.144 & --- & --- & --- \\
 Ridge + \texttt{M1} / \texttt{M2} / \texttt{M3} (Strict) & .352/.352/.351 & .282/.284/.284 & .352/.352/.351 & .875/.896/.900 & .335/.343/.342 & .860/.873/.876 & .326/.336/.337 & --- & .223/.228/.231 & --- & --- & --- \\
-Ridge + \texttt{M4} (NoMacro) / \texttt{M5} (Scrub.) & .3211/.2299 & .256/.185 & .3211/.2299 & .905/.859 & .3128/.2282 & .884/.845 & .307/.219 / .305/.222 & --- & .2113/.1629 & --- & --- & --- \\
+Ridge + \texttt{M4} (NoMacro) / \texttt{M5} (Scrub.) & .3211/.2299 & .256/.185 & .3211/.2299 & .905/.859 & .3128/.2282 & .884/.845 & .3069/.2190 & --- & .2113/.1629 & --- & --- & --- \\
 \midrule
-\textbf{HGT + \texttt{B2}} / \texttt{B2-untrunc} & .2548 / .2584 & .209 / .212 & \textbf{.2620} / .2604 & .9385 / .9384 & \textbf{.2535} / .2524 & .9303 / .9302 & 0.2396 / --- & \textbf{0.2625} / --- & .1952 / .1952 & 0.2312 & 0.1173 & 0.1240 \\
-HGT + \texttt{A1-cov} / \texttt{A1-untrunc} & .2263 / .2214 & .189 / .185 & .2318 / .2251 & .9360 / .9374 & .2129 / .2118 & .9273 / .9289 & 0.1971 / --- & .2281 / .2237 & .1838 / .1824 & --- & --- & --- \\
+\textbf{HGT + \texttt{B2}} / \texttt{B2-untrunc} & .2548 / .2584 & .209 / .212 & \textbf{.2620} / .2604 & .9385 / .9384 & \textbf{.2535} / .2524 & .9303 / .9302 & 0.2396 & \textbf{0.2625} / --- & .1952 / .1952 & 0.2312 & 0.1173 & 0.1240 \\
+HGT + \texttt{A1-cov} / \texttt{A1-untrunc} & .2263 / .2214 & .189 / .185 & .2318 / .2251 & .9360 / .9374 & .2129 / .2118 & .9273 / .9289 & 0.1971 & .2281 / .2237 & .1838 / .1824 & --- & --- & --- \\
 HGT + \texttt{A2-Attn} / \texttt{SetTransformer} & .2199 / .1716 & .185 / .152 & .2099 / .1701 & .9386 / \textbf{.9494} & .2069 / 0.1718 & .9328 / \textbf{.9588} & --- & --- & .1734 / .1450 & --- & --- & --- \\
 HGT + \texttt{M1} / \texttt{M2} / \texttt{M3} (Strict) & .247/.255/.254 & .205/.210/.211 & --- & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
 HGT + \texttt{M4} (NoMacro) / \texttt{M5} (Scrub.) & .2293 / .2091 & .191 / .179 & --- & --- & --- & --- & --- & --- & --- & --- & --- & --- \\
-\texttt{ZeroMP-1L} (\texttt{B2}/\texttt{A1c}/\texttt{NoID}) & .161/.158/.157 & .139/.139/.136 & --- & --- & --- & --- & 0.1650 / --- & --- & --- & --- & --- & --- \\
+\texttt{ZeroMP-1L} (\texttt{B2}/\texttt{A1c}/\texttt{NoID}) & .161/.158/.157 & .139/.139/.136 & --- & --- & --- & --- & 0.1650 & --- & --- & --- & --- & --- \\
 \texttt{HGT-NoID B2} / \texttt{Two-Tower B2} & .2550 / .1640 & .214 / .137 & --- / .1640 & --- / .9388 & --- / .1527 & --- / .9528 & --- & --- & --- / .1340 & --- & --- & --- \\
-\texttt{Herb-IDF kNN} (Full-Train) & 0.2654 & 0.2179 & 0.2654 & 0.9339 & 0.2527 & 0.9452 & 0.2597 / --- & 0.2718 & 0.1622 & 0.1767 & 0.1306 & 0.1423 \\
+\texttt{Herb-IDF kNN} (Full-Train) & 0.2654 & 0.2179 & 0.2654 & 0.9339 & 0.2527 & 0.9452 & 0.2597 & 0.2718 & 0.1622 & 0.1767 & 0.1306 & 0.1423 \\
 \bottomrule
 \end{tabular}%
 }
 
 \vspace{2pt}
 \begin{minipage}{\textwidth}\raggedright\scriptsize
-\textbf{Family-Clustered \& Leave-Out-Giant-82:} 186-family bootstrap CIs (Std.\ 5F): Ridge \texttt{B2} vs.\ \texttt{A1-cov} [$+.0369,+.0790$], vs.\ \texttt{A1-unt} [$+.0405,+.0816$], vs.\ HGT \texttt{B2} $+.0964$ [$+.0751,+.1313$]; HGT \texttt{B2} vs.\ \texttt{A1-cov} [$+.0117,+.0394$], vs.\ \texttt{A1-unt} [$+.0198,+.0443$]. Leave-out-giant-82 ($215P$, folds 1--4 of s101): Ridge \texttt{B2} $0.3429$ (\texttt{B2u} $0.3435$, \texttt{M1} $0.3353$) vs.\ \texttt{A1-cov} $0.2956$ ($+0.0473$ [$+.0220,+.0728$], $p{=}2.2{\times}10^{-5}$) and \texttt{A1-unt} $0.3013$ ($+0.0415$ [$+.0153,+.0679$], $p{=}4.6{\times}10^{-4}$). \textbf{Uncapped 1,911-Pair Fixed-Fold 5F (230 DOIDs):} Ridge \texttt{B2} vs.\ \texttt{A1-cov} $+.0496$ ($p{=}3.6{\times}10^{-7}$), vs.\ \texttt{A1-unt} $+.0568$ [$+.0377,+.0761$] ($p{=}1.2{\times}10^{-9}$), vs.\ HGT \texttt{B2} $+.0954$ ($p{=}7.5{\times}10^{-16}$); HGT \texttt{B2} vs.\ \texttt{A1-cov} $+.0345$ ($p{=}4.8{\times}10^{-9}$), vs.\ \texttt{A1-unt} $+.0389$ ($p{=}1.2{\times}10^{-10}$), vs.\ kNN $-.0093$ ($p{=}0.574$). \textbf{Stratified Temporal (72 Train-Unseen):} HGT \texttt{B2} vs.\ kNN $-.0133$ ($p{=}0.491$); Ridge \texttt{B2} vs.\ HGT $+.0637$ ($p{=}0.044$), vs.\ \texttt{A1-cov} $+.0561$ ($p{=}0.051$), vs.\ kNN $+.0504$ [$-.0144,+.1174$] ($p{=}0.192$, higher point estimate). \textbf{Homology $<0.45$ (63 cl., 335 p.):} kNN 0.2508/0.9395, 1L-Linear 0.2220/0.9363, Ctrl MLP 0.1885/\textbf{0.9660}, CommTCM 0.1924/0.9653 (beats kNN AUROC $p{=}0.049$, not Ctrl MLP). \textbf{Diagnostic Sensitivity (Std.\ 5F):} Ridge $\lambda{\in}\{0.3,0.5,1.0,2.0,5.0\}$ gives $0.3405/0.3417/\mathbf{0.3512}/0.3506/0.3307$; graph kernels ($0.3467$/$0.3463$), diffusion ($0.3499$/$0.3479$), disease smoothing ($0.3510$), and full-1,749-column MSE HGT ($0.2319$, AUROC $0.9270$) vs.\ \texttt{ZeroMP-MSE} ($0.3095$, AUROC $0.8315$) did not exceed fixed-$\lambda$ \texttt{Ridge+B2}.
+*\textbf{Family $<0.50$ 3-Repeat Ridge Means (seeds 101/202/303, tie-aware):} \texttt{B2} 0.3339, \texttt{B2u} 0.3359, \texttt{A1-cov} 0.2825, \texttt{A1-unt} 0.2869, \texttt{A2-Mean} 0.2690, \texttt{IDF} 0.2417, \texttt{Graph\_PT} 0.2146, \texttt{M1} 0.3257, \texttt{M2} 0.3331, \texttt{M3} 0.3334, \texttt{M4} 0.3052, \texttt{M5} 0.2215. \texttt{Src-Disj.\ 5F} AUROC is evaluated over all 1,749 disease nodes (contrast with \texttt{Pure 1,168-DOID}). \textbf{Family-Clustered \& Leave-Out-Giant-82:} 186-family bootstrap CIs (Std.\ 5F): Ridge \texttt{B2} vs.\ \texttt{A1-cov} [$+.0369,+.0790$], vs.\ \texttt{A1-unt} [$+.0405,+.0816$], vs.\ HGT \texttt{B2} $+.0964$ [$+.0751,+.1313$]; HGT \texttt{B2} vs.\ \texttt{A1-cov} [$+.0117,+.0394$], vs.\ \texttt{A1-unt} [$+.0198,+.0443$]. Leave-out-giant-82 ($215P$, folds 1--4 of s101): Ridge \texttt{B2} $0.3429$ (\texttt{B2u} $0.3435$, \texttt{M1} $0.3353$) vs.\ \texttt{A1-cov} $0.2956$ ($+0.0473$ [$+.0220,+.0728$], $p{=}2.2{\times}10^{-5}$) and \texttt{A1-unt} $0.3013$ ($+0.0415$ [$+.0153,+.0679$], $p{=}4.6{\times}10^{-4}$). \textbf{Uncapped 1,911-Pair Fixed-Fold 5F (230 DOIDs):} Ridge \texttt{B2} vs.\ \texttt{A1-cov} $+.0496$ ($p{=}3.6{\times}10^{-7}$), vs.\ \texttt{A1-unt} $+.0568$ [$+.0377,+.0761$] ($p{=}1.2{\times}10^{-9}$), vs.\ HGT \texttt{B2} $+.0954$ ($p{=}7.5{\times}10^{-16}$); HGT \texttt{B2} vs.\ \texttt{A1-cov} $+.0345$ ($p{=}4.8{\times}10^{-9}$), vs.\ \texttt{A1-unt} $+.0389$ ($p{=}1.2{\times}10^{-10}$), vs.\ kNN $-.0093$ ($p{=}0.574$). \textbf{Stratified Temporal (72 Train-Unseen):} HGT \texttt{B2} vs.\ kNN $-.0133$ ($p{=}0.491$); Ridge \texttt{B2} vs.\ HGT $+.0637$ ($p{=}0.044$), vs.\ \texttt{A1-cov} $+.0561$ ($p{=}0.051$), vs.\ kNN $+.0504$ [$-.0144,+.1174$] ($p{=}0.192$, higher point estimate). \textbf{Homology $<0.45$ (63 cl., 335 p.):} kNN 0.2508/0.9395, 1L-Linear 0.2220/0.9363, Ctrl MLP 0.1885/\textbf{0.9660}, CommTCM 0.1924/0.9653 (beats kNN AUROC $p{=}0.049$, not Ctrl MLP). \textbf{Diagnostic Sensitivity (Std.\ 5F):} Ridge $\lambda{\in}\{0.3,0.5,1.0,2.0,5.0\}$ gives $0.3405/0.3417/\mathbf{0.3512}/0.3506/0.3307$; graph kernels ($0.3467$/$0.3463$), diffusion ($0.3499$/$0.3479$), disease smoothing ($0.3510$), and full-1,749-column MSE HGT ($0.2319$, AUROC $0.9270$) vs.\ \texttt{ZeroMP-MSE} ($0.3095$, AUROC $0.8315$) did not exceed fixed-$\lambda$ \texttt{Ridge+B2}.
 \end{minipage}
 \end{table*}
 
@@ -176,7 +176,7 @@ Warm-Comm \texttt{B2} vs.\ \texttt{A1-untrunc} & \textbf{+3.29} & 0.00006 & \tex
 \caption{Clinical/RCT+NCT Metadata Subsets, Cold-Disease (44 Unseen DOIDs, 184$P$, 408 Pairs), Recognition Stratification, \& 354-Pair Cross-Audit}
 \label{tab:S4_tiers_coldd}
 \scriptsize
-\setlength{\tabcolsep}{2.2pt}
+\setlength{\tabcolsep}{2.7pt}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}l|cc|cc|cc|cc|cc||cc|c@{}}
 \toprule
@@ -190,7 +190,7 @@ Vanilla HGT & 0.3013 & 0.1490 & 0.1981 & 0.1103 & 0.1832 & 0.0835 & 0.1677 & 0.0
 Stage 1 CommHGT (No LLM) & 0.3173 & 0.1740 & 0.3020 & 0.2009 & 0.2561 & 0.1325 & 0.1379 & 0.0761 & 0.0060 & 0.8261 & 0.2586 & 0.2056 & 0.2691 \\
 1L-Linear (+RoleBias, NoComm) & \textbf{0.5567} & \textbf{0.3581} & 0.3075 & 0.2053 & 0.2542 & 0.1707 & \textbf{0.2442} & \textbf{0.1682} & --- & --- & --- & --- & --- \\
 Ctrl MLP NoComm (Drop 0.35) & 0.4167 & 0.2329 & 0.3110 & 0.1867 & 0.2312 & 0.1228 & 0.1888 & 0.1173 & --- & --- & 0.2791 & 0.2060 & 0.2613 \\
-CommTCM-LLM (\texttt{ds} / \texttt{q4}, Full) & .487/.487 & .279/.284 & .314/\textbf{.333} & .203/.202 & .241/.244 & .131/.147 & .185/.174 & .119/.110 & .0105/.0104 & .8951/.8948 & .265/\textbf{.309} & .197/.223 & .263/.268 \\
+CommTCM-LLM (\texttt{ds} / \texttt{q4}, Full) & .487/.487 & .279/.284 & .314/\textbf{.333} & .203/.202 & .241/.244 & .131/.147 & .185/.174 & .119/.110 & .0104/.0104 & .8951/.8948 & .265/\textbf{.309} & .197/.223 & .263/.268 \\
 CommTCM-LLM (\texttt{ds} / \texttt{q4}, NoBias)* & --- & --- & --- & --- & --- & --- & --- & --- & \textbf{.0105}/.0105 & \textbf{.8954}/.8952 & --- & --- & --- \\
 \bottomrule
 \end{tabular}%

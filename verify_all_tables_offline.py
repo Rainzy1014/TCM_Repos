@@ -958,6 +958,10 @@ def verify_structured_latex() -> None:
     s17m = json.loads((R17 / "stage17_master_results.json").read_text(encoding="utf-8"))
     if abs(s17m["cold_disease_audit"]["ridge_b2"]["AUROC_tieaware"] - 0.4859) > 0.0002 or abs(s17m["tie_aware_ridge"]["std_5f_1749"]["B2_WholeFull"]["AUROC_tieaware"] - 0.9051) > 0.0002:
         fail("Stage 17 tie-aware AUROC summary check failed!")
+    # (5) Verify archived stage5a_exact_p2_temp.json Cold-Disease neural metrics (0.8954/0.8952/0.8951/0.8948 & 408 pairs)!
+    s5a_cd = json.loads((ROOT / "results" / "stage5a_exact_p2_temp.json").read_text(encoding="utf-8"))["cold_disease"]
+    if s5a_cd["n_test_pairs"] != 408 or abs(s5a_cd["CommTCM_LLM_DeepSeekV3_NoBias"]["AUROC"] - 0.8954) > 1e-4 or abs(s5a_cd["CommTCM_LLM_DeepSeekV3"]["AUPRC"] - 0.0104) > 1e-4 or abs(s5a_cd["CommTCM_LLM_DeepSeekV3"]["AUROC"] - 0.8951) > 1e-4:
+        fail(f"stage5a Cold-Disease archived JSON check failed: {s5a_cd}")
 
     ok(
         "Tier 2e: Stage 17 (v1.4) P0 fixes & unit tests PASSED "
@@ -980,10 +984,10 @@ def verify_structured_latex() -> None:
         if pmid not in s8_tbl:
             fail(f"Missing live-verified real PMID {pmid} in Table S8!")
 
-    # 4. Structured assertions on Table S4 (Cold-D 408p, NoBias 0.8954, tie-aware Ridge 0.4859 / kNN 0.4575) & Table S5
+    # 4. Structured assertions on Table S4 (Cold-D 408p, Full .0104/.0104, NoBias 0.8954, tie-aware Ridge 0.4859 / kNN 0.4575) & Table S5
     m_s4 = re.search(r"\\label\{tab:S4_tiers_coldd\}.*?\\end\{tabular\}", supp_tex, re.S)
-    if not m_s4 or "408p" not in m_s4.group(0) or "0.4859" not in m_s4.group(0) or "0.4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0):
-        fail("Supplementary Table S4 Cold-Disease 408p / tie-aware check failed!")
+    if not m_s4 or "408p" not in m_s4.group(0) or ".0104/.0104" not in m_s4.group(0) or "0.4859" not in m_s4.group(0) or "0.4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0):
+        fail("Supplementary Table S4 Cold-Disease 408p / .0104/.0104 / tie-aware check failed!")
 
     m_s5 = re.search(r"\\label\{tab:S5_stage9\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s5:
@@ -993,10 +997,10 @@ def verify_structured_latex() -> None:
         if tok not in s5_tbl:
             fail(f"Missing reconciled token {tok!r} in Table S5!")
 
-    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III (Uncapped 833p Temporal + tie-aware Ridge) cells!
+    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III (Uncapped 833p Temporal + exact CS A1 + tie-aware Ridge) cells!
     m_t3 = re.search(r"\\label\{tab:main_bench\}.*?\\end\{tabular\}", main_tex, re.S)
-    if not m_t3 or "833" not in m_t3.group(0) or "0.2925" not in m_t3.group(0) or "0.3520" not in m_t3.group(0) or "0.3569" not in m_t3.group(0) or "0.2272" not in m_t3.group(0) or "0.2297" not in m_t3.group(0) or "0.9451" not in m_t3.group(0) or "0.8683" not in m_t3.group(0) or "0.8898" not in m_t3.group(0):
-        fail("Main Table III structured check (Uncapped 833p Temporal, Warm 0.2925, tie-aware Ridge) failed!")
+    if not m_t3 or "833" not in m_t3.group(0) or ".1905/.1958" not in m_t3.group(0) or ".938/.938" not in m_t3.group(0) or "0.2925" not in m_t3.group(0) or "0.3520" not in m_t3.group(0) or "0.3569" not in m_t3.group(0) or "0.2272" not in m_t3.group(0) or "0.2297" not in m_t3.group(0) or "0.9451" not in m_t3.group(0) or "0.8683" not in m_t3.group(0) or "0.8898" not in m_t3.group(0):
+        fail("Main Table III structured check (Uncapped 833p Temporal, CS A1 .1905/.1958, Warm 0.2925, tie-aware Ridge) failed!")
     chk_txt = (ROOT / "CHECKSUMS.sha256").read_text(encoding="utf-8")
     if "__pycache__" in chk_txt or ".pyc" in chk_txt:
         fail("CHECKSUMS.sha256 contains unversioned .pyc / __pycache__ artifacts!")
