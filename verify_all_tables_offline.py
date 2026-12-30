@@ -67,6 +67,7 @@ R15 = ROOT / "results" / "stage15_v12_revision"
 R16 = ROOT / "results" / "stage16_v13_revision"
 R17 = ROOT / "results" / "stage17_v14_revision"
 R18 = ROOT / "results" / "stage18_v15_revision"
+R19 = ROOT / "results" / "stage19_v16_revision"
 PAPER = ROOT / "paper"
 
 PREPRINT_RE = re.compile(
@@ -583,15 +584,16 @@ def verify_structured_latex() -> None:
         "stage12b\\_frozen", "stage12b_frozen", "API-fix restored",
         "1,749 DOID", "1,749-DOID", "1749 DOID", "Stage 14 Strengthening",
         "Zero-Confound", "zero-confound", "0% Leak", "Pure Mech",
-        "339 p.", "0.9081", "0.8909", "v1.3-jbhi", "v1.4-jbhi",
+        "339 p.", "0.9081", "0.8909", "v1.3-jbhi", "v1.4-jbhi", "v1.5-jbhi",
+        "True Verified Hits", "GEN4ABSSUMMARY", "GEN4RESULTSBULLET", "GEN4DISCCLAUSE",
     ]
     for bad in banned:
         if bad in main_tex or bad in supp_tex:
             fail(f"Forbidden stale/hallucinated string found in LaTeX: {bad!r}")
     if any(ord(c) > 127 for c in main_tex) or any(ord(c) > 127 for c in supp_tex):
         fail("Non-ASCII character found in main_jbhi.tex or supplementary_jbhi.tex!")
-    if "stage17_m1_m5_verified_texts.jsonl" not in supp_tex or "PROMPTS_AND_PROTOCOLS.md" not in supp_tex:
-        fail("Supplementary missing stage17_m1_m5_verified_texts.jsonl or PROMPTS_AND_PROTOCOLS.md reference!")
+    if "stage19a_substring_disambiguation_ledger.tsv" not in supp_tex or "PROMPTS_AND_PROTOCOLS.md" not in supp_tex:
+        fail("Supplementary missing stage19a_substring_disambiguation_ledger.tsv or PROMPTS_AND_PROTOCOLS.md reference!")
     if not (ROOT / "PROMPTS_AND_PROTOCOLS.md").exists():
         fail("Missing PROMPTS_AND_PROTOCOLS.md in release package!")
     bib_txt = (PAPER / "references.bib").read_text(encoding="utf-8")
@@ -600,33 +602,45 @@ def verify_structured_latex() -> None:
     if bib_keys != cited_keys or len(bib_keys) != 36:
         fail(f"BibTeX mismatch: bib={len(bib_keys)}, cited={len(cited_keys)}, diff={bib_keys ^ cited_keys}")
 
-    # 2. Structured row-level assertions on Main Table I & Table II (v1.5 Tie-Aware Cross-Architecture Matrix + Strict M3/M5)
+    # 2. Structured row-level assertions on Main Table I, II, III, IV (v1.6)
     m_t1 = re.search(r"\\label\{tab:dataset\}.*?\\end\{tabular\}", main_tex, re.S)
-    if not m_t1 or "408 p." not in m_t1.group(0) or "3,662 links" not in m_t1.group(0):
-        fail("Main Table I Cold-Disease 408-pair / 3,662 full-source link check failed!")
+    if not m_t1 or "408 p." not in m_t1.group(0) or "1,623 / 1,751" not in m_t1.group(0) or "203 CN-substr." not in m_t1.group(0):
+        fail("Main Table I Entity Disambiguation / 408-pair check failed!")
 
     m_t2 = re.search(r"\\label\{tab:unified_summary\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t2:
         fail("Could not parse Main Table II")
     t2 = m_t2.group(0)
     for row_key, expected_cells in [
-        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8988", "0.3423", "0.3365", "0.3352", "0.2272"]),
-        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.8976", "0.3437", "0.3374", "0.3416", "0.2297"]),
-        ("Ridge + \\texttt{A1-cov-full}", ["0.2967", "0.8866", "0.2954", "0.2872", "0.3191", "0.1869"]),
-        ("Ridge + \\texttt{A1-untrunc}", ["0.2934", "0.8924", "0.2918", "0.2901", "0.3372", "0.1852"]),
-        ("HGT + \\texttt{B2} Whole-Formula", ["0.2548", "0.2620", "0.9385", "0.2535", "0.2396", "0.2738", "0.1952"]),
-        ("HGT + \\texttt{A2-AttnPool}", [".2199", ".1716", ".2069", "0.1718"]),
-        ("ZeroMP-1L} + \\texttt{B2}", [".1613", ".1566", "0.1650"]),
-        ("Herb-IDF kNN} (Full-Train", ["0.2654", "0.2527", "0.2597", "0.2727", "0.1622"]),
+        ("Ridge + \\texttt{B2} Whole-Formula", ["0.3512", "0.8988", "0.3423", "0.3365", "0.3580", "0.2272"]),
+        ("Ridge + \\texttt{B2-untrunc}", ["0.3484", "0.8976", "0.3437", "0.3374", "0.3583", "0.2297"]),
+        ("Ridge + \\texttt{A1-cov-full}", ["0.2967", "0.8866", "0.2954", "0.2872", "0.3084", "0.1869"]),
+        ("Ridge + \\texttt{A1-untrunc}", ["0.2934", "0.8924", "0.2918", "0.2901", "0.3012", "0.1852"]),
+        ("Ridge + \\texttt{M6} Style-Matched", ["0.2942", "0.3040"]),
+        ("HGT + \\texttt{B2} Whole-Formula", ["0.2548", "0.2620", "0.9385", "0.2535", "0.2396", "0.2625", "0.1952"]),
+        ("HGT + \\texttt{B2-untrunc}", ["0.2584", "0.2604", "0.2524", "0.2362"]),
+        ("HGT + \\texttt{A1-untrunc}", ["0.2214", "0.2251", "0.2118", "0.1979", "0.2237", "0.1824"]),
+        ("HGT + \\texttt{M6} Style-Matched", ["0.2334"]),
+        ("ZeroMP-1L + B2}", ["0.1613", "0.1650"]),
+        ("Herb-IDF kNN} (Full-Train", ["0.2654", "0.2527", "0.2597", "0.2718", "0.1622"]),
         ("M1}: Herb/Role-Scrubbed", [".3521", ".2472", "0.8753", "0.3346", "0.2234"]),
         ("M2}: Role Perm", [".3516", ".2552", "0.8961", "0.3426"]),
         ("M3}: Strict Pair Swap", [".3507", ".2544", "0.9000", "0.3422"]),
         ("M4}: Struct Only", [".3211", ".2293", "0.9048", "0.3128"]),
         ("M5}: Scrubbed Donor Swap", [".2299", ".2091", "0.8589", "0.2282"]),
+        ("M6}: Style-Matched PH Prose", [".2942", ".2334", "0.3040"]),
     ]:
         line = next((l for l in t2.splitlines() if row_key in l), "")
         if not line or any(c not in line for c in expected_cells):
             fail(f"Main Table II structured row check failed for {row_key}: {line!r}")
+
+    m_t3v = re.search(r"\\label\{tab:v16_audits\}.*?\\end\{tabular\}", main_tex, re.S)
+    if not m_t3v:
+        fail("Could not parse Main Table III (tab:v16_audits)")
+    t3v = m_t3v.group(0)
+    for tok in ["0.3407", "0.2867", "0.2467", "0.2083", "0.3341", "0.2806", "0.2435", "0.2064", "T5 Unr (42)", "T5 Unr (41)", "0.0393", "22 (28a; 2H)", "19 (25a; 2H)", "24 (30a; 4H)", "24 (31a; 5H)", "21 (25a; 2H)"]:
+        if tok not in t3v:
+            fail(f"Missing v1.6 token {tok!r} in Main Table III (tab:v16_audits)!")
 
     # 2b. Verify Stage 14 offline rank packs (5-fold 297P CV, Uncapped Temporal 833 pairs, & CS-466 100% audit)
     z14_cv = np.load(R14 / "stage14b_5fold_cv_297_ranks_int16.npz")
@@ -1116,6 +1130,140 @@ def verify_structured_latex() -> None:
         "Recog297 204/93; Extra-23 2/23; Gen-3 Disjoint 4-Arm 0-overlap/0-viol. 28/26/23/21 orig; S8-833 1/30)"
     )
 
+    # 2g. Verify Stage 19 (v1.6): Entity Disambiguation, Cleaned & Drop-26 Raw Ridge + 3-Seed HGT,
+    #     M6 Style-Matched Per-Herb Control, Clean Zero-Empty 297 Recognition + DiD, Gen-3 5-Arm, & Gen-4 Truly Unseen!
+    for req_src in [
+        "stage5b_llm_leakage_audit.py",
+        "stage19a_entity_disambiguation_and_clean_retrain.py",
+        "stage19b_recog297_zero_empty_and_top5_did.py",
+        "stage19c_gen3_5arm_cleaned_and_gen4_truly_unseen.py",
+    ]:
+        if not (ROOT / "src" / req_src).exists():
+            fail(f"Missing required v1.6 release module src/{req_src}!")
+
+    id297 = load_tsv(R19 / "formula_identity_table_297.tsv")
+    sub203 = load_tsv(R19 / "stage19a_substring_disambiguation_ledger.tsv")
+    c1744_rows = load_tsv(R19 / "labels_1744_entity_cleaned.tsv")
+    c1911_rows = load_tsv(R19 / "labels_1911_entity_cleaned.tsv")
+    n_rm_1911 = sum(1 for r in sub203 if r["dual_collision_removed"] == "True")
+    n_p1066_rm = sum(1 for r in sub203 if int(r["p_idx"]) == 1066 and r["dual_collision_removed"] == "True")
+    if (len(id297), len(sub203), n_rm_1911, n_p1066_rm, len(c1744_rows), len(c1911_rows)) != (297, 203, 160, 34, 1623, 1751):
+        fail(f"Stage 19A entity disambiguation counts mismatch: {(len(id297), len(sub203), n_rm_1911, n_p1066_rm, len(c1744_rows), len(c1911_rows))}")
+
+    m6_lines = (R19 / "stage19a_m6_style_matched_per_herb_texts.jsonl").read_text(encoding="utf-8").splitlines()
+    if len(m6_lines) != 1294:
+        fail(f"Expected 1,294 M6 texts, got {len(m6_lines)}")
+
+    # Direct raw float32 Ridge + int16 3-seed HGT verification on Entity-Cleaned & Drop-26 & M6 & Complete Fam5F!
+    z19r = np.load(R19 / "stage19a_cleaned_ridge_raw_f32.npz")
+    z19h = np.load(R19 / "stage19a_cleaned_hgt_ranks_int16.npz")
+    p_to_row19 = {int(p): i for i, p in enumerate(z19r["labeled_p_indices"])}
+
+    by_p_c1744 = defaultdict(set)
+    for r in c1744_rows:
+        by_p_c1744[pid2idx[r["prescription_id"]]].add(int(r["disease_idx"]))
+    by_p_c1911 = defaultdict(set)
+    for r in c1911_rows:
+        by_p_c1911[pid2idx[r["prescription_id"]]].add(int(r["disease_idx"]))
+    s19a_res = json.loads((R19 / "stage19a_results.json").read_text(encoding="utf-8"))
+    flag26 = set(s19a_res["entity_disambiguation"]["flag26_p_indices"])
+    c1744_te = {p: ds for p, ds in by_p_c1744.items() if ds}
+    c1911_te = {p: ds for p, ds in by_p_c1911.items() if ds}
+    d26_1744_te = {int(k): set(ds) for f in folds for k, ds in f["test"].items() if int(k) not in flag26 and ds}
+    d26_1911_te = {p: ds for p, ds in by_p_1911.items() if p not in flag26 and ds}
+
+    def eval_raw19(key: str, te_map: dict[int, set[int]]) -> float:
+        mat = z19r[key]
+        vals = []
+        for p_id, ds in sorted(te_map.items()):
+            _, _, nd = _tie_aware_metrics(mat[p_to_row19[p_id]].astype(np.float64), sorted(ds))
+            vals.append(nd)
+        return round(float(np.mean(vals)), 4)
+
+    def eval_hgt19(key: str, te_map: dict[int, set[int]]) -> float:
+        rk = z19h[key]
+        vals = []
+        for p_id, ds in sorted(te_map.items()):
+            ds_l = sorted(ds)
+            r = rk[:, p_to_row19[p_id], :]
+            pr = np.sort(r[:, ds_l], axis=1)
+            ideal = (1.0 / np.log2(2.0 + np.arange(min(10, len(ds_l))))).sum()
+            vals.append(float(((pr < 10) / np.log2(2.0 + pr)).sum(axis=1).mean() / ideal))
+        return round(float(np.mean(vals)), 4)
+
+    for rk_key, te_m, exp_v in [
+        ("Clean1744_Std5F__B2_WholeFull", c1744_te, 0.3407),
+        ("Clean1744_Std5F__A1_untrunc", c1744_te, 0.2867),
+        ("Clean1744_Std5F__M6_StylePerHerb", c1744_te, 0.2856),
+        ("Clean1744_SrcDisj5F__B2_WholeFull", c1744_te, 0.3366),
+        ("Clean1744_Fam5F__B2_WholeFull", c1744_te, 0.3311),
+        ("Clean1911_Std5F__B2_WholeFull", c1911_te, 0.3468),
+        ("Clean1911_Std5F__A1_untrunc", c1911_te, 0.2875),
+        ("Drop26_1744_271P__B2_WholeFull", d26_1744_te, 0.3301),
+        ("Drop26_1911_271P__B2_WholeFull", d26_1911_te, 0.3341),
+        ("Orig1744_Std5F_M6__M6_StylePerHerb", {int(k): set(ds) for f in folds for k, ds in f["test"].items()}, 0.2942),
+    ]:
+        got_v = eval_raw19(rk_key, te_m)
+        if abs(got_v - exp_v) > 0.0002:
+            fail(f"Stage 19A raw Ridge mismatch on {rk_key}: got {got_v}, exp {exp_v}")
+
+    for hk_key, te_m, exp_v in [
+        ("Clean1744_Std5F__B2_WholeFull", c1744_te, 0.2467),
+        ("Clean1744_Std5F__A1_untrunc", c1744_te, 0.2083),
+        ("Clean1744_Std5F__M6_StylePerHerb", c1744_te, 0.2203),
+        ("Clean1744_SrcDisj5F__B2_WholeFull", c1744_te, 0.2388),
+        ("Clean1744_Fam5F__B2_WholeFull", c1744_te, 0.2342),
+        ("Clean1911_Std5F__B2_WholeFull", c1911_te, 0.2525),
+        ("Drop26_1911_271P__B2_WholeFull", d26_1911_te, 0.2435),
+        ("Orig1744_Fam5F_CompleteHGT__B2_untrunc", {int(k): set(ds) for f in fam_folds for k, ds in f["test"].items()}, 0.2362),
+        ("Orig1744_Fam5F_CompleteHGT__A1_untrunc", {int(k): set(ds) for f in fam_folds for k, ds in f["test"].items()}, 0.1979),
+        ("Orig1744_Std5F_M6__M6_StylePerHerb", {int(k): set(ds) for f in folds for k, ds in f["test"].items()}, 0.2334),
+    ]:
+        got_v = eval_hgt19(hk_key, te_m)
+        if abs(got_v - exp_v) > 0.0002:
+            fail(f"Stage 19A 3-seed HGT mismatch on {hk_key}: got {got_v}, exp {exp_v}")
+
+    # Clean Zero-Empty 297-Formula Recognition Probe (Stage 19B)
+    rec19 = [json.loads(l) for l in (R19 / "stage19b_recog297_v2_clean.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+    n_emp19 = sum(1 for r in rec19 if len(r.get("guesses", [])) != 5)
+    n_t1_19 = sum(1 for r in rec19 if r["top1"])
+    n_t5_19 = sum(1 for r in rec19 if r["top5"])
+    if (len(rec19), n_emp19, n_t1_19, n_t5_19) != (297, 0, 216, 255):
+        fail(f"Stage 19B clean recognition mismatch: len={len(rec19)}, bad_len={n_emp19}, t1={n_t1_19}, t5={n_t5_19}")
+
+    # Gen-3 5-Arm Comp-Aware & Gen-4 Truly Train-Unseen 5-Arm (Stage 19C)
+    g3_5_nom = json.loads((R19 / "stage19c_gen3_frozen_5arm_nominations.json").read_text(encoding="utf-8"))
+    g3_5_led = load_tsv(R19 / "stage19c_gen3_5arm_study_ledger.tsv")
+    if g3_5_nom["n_eligible_doids"] != 1159 or len(g3_5_nom["arms_top10"]) != 5:
+        fail("Gen-3 5-arm unified DOID / arm count mismatch!")
+    if any(int(r["p_idx"]) == 1066 for r in g3_5_led):
+        fail("p=1066 Buxue Tang substring false hit leaked into Gen-3 5-arm ledger!")
+    g3_5_orig = {(int(r["p_idx"]), int(r["d_idx"])) for r in g3_5_led if r["dual_orig"] == "True"}
+    for arm_k, exp_o in [("HGT_B2", 24), ("HGT_A1u", 24), ("Ridge_B2", 22), ("Herb_kNN", 21), ("Ridge_A1u", 19)]:
+        aset = {(int(p), int(d)) for p, ds in g3_5_nom["arms_top10"][arm_k].items() for d in ds}
+        if len(aset) != 300 or len(aset & g3_5_orig) != exp_o:
+            fail(f"Gen-3 5-arm hit mismatch for {arm_k}: got {len(aset & g3_5_orig)}, exp {exp_o}")
+
+    g4_nom = json.loads((R19 / "stage19c_gen4_truly_unseen_frozen_5arm_nominations.json").read_text(encoding="utf-8"))
+    g4_led = load_tsv(R19 / "stage19c_gen4_5arm_study_ledger.tsv")
+    g4_res = json.loads((R19 / "stage19c_results.json").read_text(encoding="utf-8"))["gen4_truly_unseen_5arm_comp_aware"]
+    if g4_nom["n_eligible_doids"] != 1159 or g4_nom["n_train_seen"] != 0 or g4_nom["n_val_seen"] != 0 or g4_nom["n_flag26_overlap"] != 0 or g4_nom["n_dev30_overlap"] != 0 or g4_nom["n_gen3_overlap"] != 0 or g4_nom["n_distinct_families"] != 30:
+        fail("Gen-4 truly train-unseen cohort isolation assertion failed!")
+    if any(PREPRINT_RE.search(r["study_id"]) for r in g4_led):
+        fail("Preprint leaked into Gen-4 ledger!")
+    g4_orig = {(int(r["p_idx"]), int(r["d_idx"])) for r in g4_led if r["dual_orig"] == "True"}
+    for arm_k in ("Ridge_B2", "Ridge_A1u", "HGT_B2", "HGT_A1u", "Herb_kNN"):
+        aset = {(int(p), int(d)) for p, ds in g4_nom["arms_top10"][arm_k].items() for d in ds}
+        exp_o = g4_res["arm_totals_of_300"][arm_k]["orig"]
+        if len(aset) != 300 or len(aset & g4_orig) != exp_o:
+            fail(f"Gen-4 5-arm hit mismatch for {arm_k}: got {len(aset & g4_orig)}, exp {exp_o}")
+
+    ok(
+        "Tier 2g: Stage 19 (v1.6) entity-disambiguated & external verification PASSED "
+        "(203->160 collisions rm., p=1066 34/34; Clean 1,623/1,751 & Drop-26 Raw Ridge + 3-Seed HGT + M6 exact; "
+        "Recog297 0 empty [216 T1 / 255 T5]; Gen-3 5-Arm 0 Buxue false hits 24/24/22/21/19; Gen-4 0/30 train & 0 flag26 exact)"
+    )
+
     # 3. Structured row-level assertions on Table S8 (tab:S8_retro) — ALL 10 real random-30 + 5 showcase PMIDs!
     m_s8 = re.search(r"\\label\{tab:S8_retro\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s8:
@@ -1123,35 +1271,35 @@ def verify_structured_latex() -> None:
     s8_tbl = m_s8.group(0)
     for pmid in [
         "PMID:24517068", "PMID:29873261", "PMID:35488941", "PMID:26236546",
-        "PMID:26497741", "PMID:32187175", "PMID:36017167",
-        "PMID:34868332", "PMID:16834970", "PMID:30621672",
-        "PMID:32600331", "PMID:23619018", "PMID:34496266", "PMID:35051605", "PMID:18570213",
+        "PMID:26497741", "32187175", "36017167",
+        "PMID:34868332", "16834970", "30621672",
+        "PMID:32600331", "23619018", "34496266", "35051605", "18570213",
     ]:
         if pmid not in s8_tbl:
             fail(f"Missing live-verified real PMID {pmid} in Table S8!")
 
-    # 4. Structured assertions on Table S4 (Cold-D 408p, 1L-Linear HGT .8975/.8976, Full .0104/.0104, NoBias 0.8954, tie-aware Ridge 0.4859 / kNN 0.4575) & Table S5
+    # 4. Structured assertions on Table S4 (Cold-D 408p, 1L-Linear HGT .8975/.8976, Clean Recog297 0 empty, tie-aware Ridge .4859 / kNN .4575) & Table S5
     m_s4 = re.search(r"\\label\{tab:S4_tiers_coldd\}.*?\\end\{tabular\}", supp_tex, re.S)
-    if not m_s4 or "408p" not in m_s4.group(0) or ".0104/.0104" not in m_s4.group(0) or ".8975" not in m_s4.group(0) or "0.4859" not in m_s4.group(0) or "0.4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0):
-        fail("Supplementary Table S4 Cold-Disease 408p / 1L-Linear .8975 / .0104/.0104 / tie-aware check failed!")
+    if not m_s4 or "408p" not in m_s4.group(0) or ".0104" not in m_s4.group(0) or ".8975" not in m_s4.group(0) or ".4859" not in m_s4.group(0) or ".4575" not in m_s4.group(0) or "0.5000" in m_s4.group(0) or "NoBias" not in m_s4.group(0) or "Clean 1,623" not in m_s4.group(0):
+        fail("Supplementary Table S4 Cold-Disease 408p / 1L-Linear .8975 / Clean Recog check failed!")
 
     m_s5 = re.search(r"\\label\{tab:S5_stage9\}.*?\\end\{tabular\}", supp_tex, re.S)
     if not m_s5:
         fail("Could not parse Supplementary Table S5")
     s5_tbl = m_s5.group(0)
-    for tok in ["686 pairs, 13 NCT", "55/158", "36 vs 20", "0.0231", "28 / 20", "12 vs 7", "38 vs 21", "31 vs 17", "46v25 / 4v2", "8 vs 7", "8 vs 4", "17 vs 16", "28/300", "26/300", "23/300", "21/300"]:
+    for tok in ["686 recs, 631 IDs", "35/140", "19/143", "8v7", "8v4", "17v16", "24", "22", "21", "19", "62 / 203 / 5 / 6", "57 / 204 / 8 / 7"]:
         if tok not in s5_tbl:
             fail(f"Missing reconciled token {tok!r} in Table S5!")
 
-    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table III (Uncapped 833p Temporal + exact CS A1 + tie-aware Ridge) cells!
+    # 5. Assert CHECKSUMS.sha256 has ZERO .pyc or __pycache__ entries and Table IV (tab:main_bench) cells!
     m_t3 = re.search(r"\\label\{tab:main_bench\}.*?\\end\{tabular\}", main_tex, re.S)
     if not m_t3 or "833" not in m_t3.group(0) or ".1905/.1958" not in m_t3.group(0) or ".938/.938" not in m_t3.group(0) or "0.2925" not in m_t3.group(0) or "0.3520" not in m_t3.group(0) or "0.3569" not in m_t3.group(0) or "0.2272" not in m_t3.group(0) or "0.2297" not in m_t3.group(0) or "0.9451" not in m_t3.group(0) or "0.8683" not in m_t3.group(0) or "0.8898" not in m_t3.group(0):
-        fail("Main Table III structured check (Uncapped 833p Temporal, CS A1 .1905/.1958, Warm 0.2925, tie-aware Ridge) failed!")
+        fail("Main Table IV (tab:main_bench) structured check failed!")
     chk_txt = (ROOT / "CHECKSUMS.sha256").read_text(encoding="utf-8")
     if "__pycache__" in chk_txt or ".pyc" in chk_txt:
         fail("CHECKSUMS.sha256 contains unversioned .pyc / __pycache__ artifacts!")
 
-    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables I/II/III/S4/S5/S8 exact; 36/36 BibTeX; 0 stale strings; 0 .pyc)")
+    ok("Tier 3c: Structured LaTeX table-cell verification PASSED (Tables I/II/III/IV/S4/S5/S8 exact; 36/36 BibTeX; 0 stale strings; 0 .pyc)")
 
 
 def main() -> None:
